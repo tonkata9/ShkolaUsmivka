@@ -842,6 +842,252 @@ a {
   margin: 0;
 }
 
+/* Subjects displayed at the top (in header) */
+.lesson-subjects-top {
+  width: 100%;
+  text-align: center;
+  padding: 16px 12px;
+  margin: 0;
+}
+
+.subjects-label-top {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.subjects-list-top {
+  font-size: 15px;
+  color: var(--color-text);
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Grouped subjects layout */
+.subjects-grouped {
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.subject-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.subject-item {
+  display: inline-block;
+  padding: 8px 16px;
+  background: rgba(59, 130, 246, 0.08);
+  border-radius: 22px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text);
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.subject-item:hover {
+  background: rgba(59, 130, 246, 0.12);
+  transform: translateY(-1px);
+}
+
+/* Different colors for different subject categories */
+.subject-item.subject-primary {
+  background: rgba(59, 130, 246, 0.15);
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 9px 18px;
+}
+
+.subject-item.subject-primary:hover {
+  background: rgba(59, 130, 246, 0.22);
+}
+
+.subject-item.subject-secondary {
+  background: rgba(34, 197, 94, 0.15);
+  color: #16a34a;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 9px 18px;
+}
+
+.subject-item.subject-secondary:hover {
+  background: rgba(34, 197, 94, 0.22);
+}
+
+.subject-item.subject-tertiary {
+  background: rgba(245, 158, 11, 0.15);
+  color: #d97706;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 9px 18px;
+}
+
+.subject-item.subject-tertiary:hover {
+  background: rgba(245, 158, 11, 0.22);
+}
+
+/* Grade labels */
+.subject-grade {
+  display: block;
+  margin-top: 8px;
+  padding: 6px 16px;
+  background: rgba(15, 23, 42, 0.08);
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.subject-grade-inline {
+  display: inline-block;
+  padding: 5px 12px;
+  background: rgba(15, 23, 42, 0.1);
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-left: 8px;
+  vertical-align: middle;
+  letter-spacing: 0.3px;
+}
+
+/* Subject category (e.g., "Езици") */
+.subject-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 0;
+  padding: 16px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  width: 100%;
+  position: relative;
+}
+
+.subject-category:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(15, 23, 42, 0.15), transparent);
+}
+
+.category-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 3px 0;
+  opacity: 0.8;
+}
+
+/* Large category labels for main categories */
+.category-label-large {
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  color: var(--color-text) !important;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 8px 20px !important;
+  margin-bottom: 4px;
+  opacity: 1 !important;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(34, 197, 94, 0.1));
+  border-radius: 8px;
+  border: 2px solid rgba(15, 23, 42, 0.1);
+  width: 100%;
+  text-align: center;
+}
+
+/* Specific styling for each category type */
+.category-math-bel .category-label-large {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(59, 130, 246, 0.08));
+  border-color: rgba(59, 130, 246, 0.25);
+  color: #2563eb;
+}
+
+.category-science .category-label-large {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.15), rgba(34, 197, 94, 0.08));
+  border-color: rgba(34, 197, 94, 0.25);
+  color: #16a34a;
+}
+
+.category-languages .category-label-large {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(245, 158, 11, 0.08));
+  border-color: rgba(245, 158, 11, 0.25);
+  color: #d97706;
+}
+
+/* Online price styling */
+.price-online {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 12px;
+  margin-top: 12px;
+  border-top: 1px dashed rgba(15, 23, 42, 0.12);
+}
+
+.online-label {
+  font-size: 12px;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.online-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.online-price small {
+  font-size: 11px;
+  color: var(--color-muted);
+  font-weight: 500;
+  margin-left: 4px;
+}
+
+.subjects-description {
+  display: block;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.subjects-highlight {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 10px;
+  background: rgba(34, 197, 94, 0.1);
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
 .info-card h4 {
   margin: 0 0 16px 0;
   color: var(--color-text);
@@ -1047,6 +1293,12 @@ a {
   .grid, .pricing-grid { grid-template-columns: 1fr 1fr; }
   .kpis { grid-template-columns: 1fr 1fr 1fr; }
   .teachers-grid { grid-template-columns: 1fr 1fr; }
+  
+  /* Tablet: 2 columns for individual lessons */
+  #individual-prices .pricing-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    max-width: 900px !important;
+  }
   
   /* Tablet teacher cards */
   .teacher-card {
@@ -1323,6 +1575,104 @@ a {
   .individual-lesson-card .subjects-list {
     font-size: 13px;
     line-height: 1.5;
+  }
+  
+  .individual-lesson-card .lesson-subjects-top {
+    padding: 14px 12px;
+  }
+  
+  .individual-lesson-card .subjects-label-top {
+    font-size: 10px;
+    margin-bottom: 4px;
+  }
+  
+  .individual-lesson-card .subjects-list-top {
+    font-size: 12px;
+    line-height: 1.5;
+    gap: 6px 8px;
+  }
+  
+  .individual-lesson-card .subjects-grouped {
+    gap: 10px;
+  }
+  
+  .individual-lesson-card .subject-group {
+    gap: 6px 8px;
+  }
+  
+  .individual-lesson-card .subject-item {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+  
+  .individual-lesson-card .subject-item.subject-primary,
+  .individual-lesson-card .subject-item.subject-secondary,
+  .individual-lesson-card .subject-item.subject-tertiary {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+  
+  .individual-lesson-card .subject-grade {
+    font-size: 12px;
+    padding: 5px 14px;
+    margin-top: 6px;
+  }
+  
+  .individual-lesson-card .subject-grade-inline {
+    font-size: 11px;
+    padding: 4px 10px;
+    margin-left: 6px;
+  }
+  
+  .individual-lesson-card .category-label {
+    font-size: 11px;
+  }
+  
+  .individual-lesson-card .category-label-large {
+    font-size: 14px !important;
+    padding: 6px 16px !important;
+    letter-spacing: 1px;
+  }
+  
+  .individual-lesson-card .subject-category {
+    gap: 10px;
+    margin-top: 0;
+    padding: 12px 10px;
+  }
+  
+  .individual-lesson-card .subjects-grouped {
+    gap: 16px;
+  }
+  
+  .individual-lesson-card .price-online {
+    padding-top: 10px;
+    margin-top: 10px;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .individual-lesson-card .online-label {
+    font-size: 11px;
+  }
+  
+  .individual-lesson-card .online-price {
+    font-size: 15px;
+  }
+  
+  .individual-lesson-card .online-price small {
+    font-size: 10px;
+  }
+  
+  .individual-lesson-card .subjects-description {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  
+  .individual-lesson-card .subjects-highlight {
+    font-size: 11px;
+    padding: 3px 8px;
+    margin-top: 6px;
+    display: inline-block;
   }
   
   .individual-lesson-card .spacer {
