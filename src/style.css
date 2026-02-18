@@ -910,8 +910,8 @@ a {
   background: rgba(59, 130, 246, 0.15);
   color: #2563eb;
   font-weight: 600;
-  font-size: 16px;
-  padding: 9px 18px;
+  font-size: 15px;
+  padding: 7px 14px;
 }
 
 .subject-item.subject-primary:hover {
