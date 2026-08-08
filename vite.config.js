@@ -29,7 +29,7 @@ export default defineConfig({
 
         'math-4': './predmeti/math-4.html',
         'math-6': './predmeti/math-6.html',
-        'math-nvo': './predmeti/math-nvo.html',
+        'math-nvo': './predmeti/nvo_kursove.html',
         'bel-nvo': './predmeti/bel-nvo.html',
         'sastez-math': './predmeti/sastez-math.html',
         'su-math': './predmeti/su-math.html',
