@@ -1938,3 +1938,644 @@ a {
     font-size: 13px;
   }
 }
+
+/* NVO Landing Page */
+.nvo-hero {
+  padding: 80px 0 50px;
+}
+
+.nvo-hero .badge-little {
+  margin: 0 auto 20px;
+  display: inline-block;
+}
+
+.nvo-hero-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.nvo-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.nvo-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nvo-trust-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.nvo-check {
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+.nvo-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.nvo-step-card {
+  position: relative;
+  border-radius: 20px;
+  padding: 32px 24px 28px;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nvo-step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.12);
+}
+
+.nvo-step-number {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: #fff;
+  font-size: 18px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+}
+
+.nvo-step-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px auto 16px;
+}
+
+.nvo-icon-blue {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--color-primary);
+}
+
+.nvo-icon-green {
+  background: rgba(34, 197, 94, 0.12);
+  color: var(--color-secondary);
+}
+
+.nvo-step-card h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: var(--color-text);
+}
+
+.nvo-step-card p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.nvo-phone {
+  color: var(--color-primary);
+  font-weight: 800;
+  font-size: 17px;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.nvo-phone:hover {
+  color: var(--color-secondary);
+}
+
+.nvo-schedule-card {
+  border-radius: 22px;
+  padding: 32px;
+  margin-top: 20px;
+}
+
+.nvo-schedule-title {
+  text-align: center;
+  font-size: 24px;
+  margin: 0 0 24px;
+  color: var(--color-text);
+}
+
+.nvo-schedule-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.nvo-schedule-item {
+  text-align: center;
+  padding: 28px 20px;
+  border-radius: 20px;
+  transition: transform 0.2s ease;
+}
+
+.nvo-schedule-item:hover {
+  transform: translateY(-4px);
+}
+
+.nvo-schedule-subject {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.nvo-schedule-day {
+  font-size: 15px;
+  color: var(--color-muted);
+  margin-bottom: 4px;
+}
+
+.nvo-schedule-time {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.nvo-schedule-location {
+  text-align: center;
+  margin: 0 0 16px;
+  font-size: 16px;
+  color: var(--color-text);
+}
+
+.nvo-schedule-note {
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.nvo-register-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.nvo-register-intro {
+  max-width: 680px;
+  margin-bottom: 48px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.nvo-register-intro .section-title {
+  margin-top: 0;
+}
+
+.nvo-register-intro .course-description {
+  margin-top: 12px;
+}
+
+.nvo-register-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.nvo-register-section .nvo-timeline {
+  margin-bottom: 0;
+}
+
+.nvo-register-section .nvo-schedule-card {
+  margin-top: 0;
+}
+
+.nvo-cta-card {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #2563eb 100%);
+  border: none;
+  border-radius: 22px;
+  padding: 40px 32px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 20px 50px rgba(59, 130, 246, 0.3);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nvo-cta-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 60px rgba(59, 130, 246, 0.35);
+}
+
+.nvo-cta-card h3 {
+  margin: 0 0 20px;
+  font-size: 24px;
+  color: #fff;
+}
+
+.nvo-cta-icon {
+  margin-bottom: 16px;
+  opacity: 0.9;
+}
+
+.nvo-cta-card .btn-primary {
+  width: 100%;
+  justify-content: center;
+  background: #fff;
+  color: var(--color-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.nvo-cta-card .btn-primary:hover {
+  background: #f8fbff;
+  filter: none;
+}
+
+.nvo-cta-or {
+  margin: 20px 0 12px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.nvo-cta-contact {
+  margin: 0;
+  font-size: 18px;
+}
+
+.nvo-cta-contact a {
+  color: #fff;
+  font-weight: 700;
+  font-size: 22px;
+  transition: opacity 0.2s ease;
+}
+
+.nvo-cta-contact a:hover {
+  opacity: 0.85;
+}
+
+.nvo-format-split {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.nvo-format-aside {
+  position: sticky;
+  top: 90px;
+}
+
+.nvo-format-body {
+  min-width: 0;
+  padding-left: 1.5em;
+}
+
+.nvo-format-bullets {
+  margin: 0;
+  padding-left: 1.5em;
+  color: var(--color-muted);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.nvo-format-bullets li {
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+
+.nvo-format-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.nvo-format-bullets strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.nvo-text-green {
+  color: #16a34a;
+}
+
+.nvo-stats-card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+.nvo-stat {
+  text-align: center;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 14px;
+  font-size: 15px;
+  color: var(--color-muted);
+}
+
+.nvo-stat strong {
+  display: block;
+  font-size: 22px;
+  color: var(--color-primary);
+  margin-bottom: 2px;
+}
+
+.nvo-stat.nvo-text-green strong {
+  color: var(--color-secondary);
+}
+
+.nvo-campaigns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.nvo-campaign-card {
+  border-radius: 22px;
+  padding: 32px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nvo-campaign-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 56px rgba(15, 23, 42, 0.12);
+}
+
+.nvo-campaign-summer {
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.12) 0%, #fff 40%);
+  border-color: rgba(245, 158, 11, 0.25);
+}
+
+.nvo-campaign-autumn {
+  background: linear-gradient(180deg, rgba(59, 130, 246, 0.1) 0%, #fff 40%);
+  border-color: rgba(59, 130, 246, 0.25);
+}
+
+.nvo-campaign-card h3 {
+  margin: 12px 0 8px;
+  font-size: 22px;
+  color: var(--color-text);
+}
+
+.nvo-campaign-period {
+  color: var(--color-muted);
+  font-size: 15px;
+  margin: 0 0 20px;
+}
+
+.nvo-campaign-badge-amber {
+  background: rgba(245, 158, 11, 0.15);
+  color: #b45309;
+}
+
+.nvo-campaign-price {
+  text-align: center;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 18px;
+  margin-bottom: 20px;
+  border: 1px solid var(--color-border);
+}
+
+.nvo-price-main {
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.nvo-price-bgn {
+  font-size: 18px;
+  color: var(--color-muted);
+  margin: 6px 0 12px;
+}
+
+.nvo-price-per {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 6px;
+}
+
+.nvo-price-hourly {
+  font-size: 14px;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.nvo-campaign-benefits {
+  font-size: 15px;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.nvo-campaign-benefits ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+}
+
+.nvo-campaign-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.nvo-check-green {
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+.nvo-badge-green {
+  background: rgba(34, 197, 94, 0.15);
+  color: #065f46;
+  margin-top: 16px;
+}
+
+.nvo-campaign-desc {
+  font-size: 15px;
+  color: var(--color-muted);
+  line-height: 1.55;
+  margin: 0 0 16px;
+}
+
+.nvo-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.nvo-why-card {
+  text-align: center;
+  padding: 32px 24px;
+  border-radius: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nvo-why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.1);
+}
+
+.nvo-why-icon {
+  font-size: 36px;
+  margin-bottom: 14px;
+}
+
+.nvo-why-card h4 {
+  margin: 0;
+  font-size: 17px;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.nvo-title-left {
+  text-align: left;
+  font-size: 32px;
+}
+
+.nvo-desc-no-margin {
+  margin-bottom: 0;
+}
+
+.nvo-campaign-cta {
+  margin-top: 40px;
+}
+
+.nvo-final-cta {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  margin-top: 20px;
+}
+
+.nvo-final-cta .section-title,
+.nvo-final-cta .section-subtitle {
+  color: #fff;
+}
+
+.nvo-final-cta .section-subtitle {
+  opacity: 0.9;
+}
+
+.nvo-final-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.nvo-btn-light {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  color: #fff;
+  backdrop-filter: blur(4px);
+}
+
+.nvo-btn-light:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: #fff;
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .nvo-timeline {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .nvo-register-split,
+  .nvo-format-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .nvo-format-aside {
+    position: static;
+    max-width: 400px;
+  }
+
+  .nvo-campaigns {
+    grid-template-columns: 1fr;
+  }
+
+  .nvo-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .nvo-hero {
+    padding: 60px 0 40px;
+  }
+
+  .nvo-hero-badges {
+    gap: 8px;
+  }
+
+  .nvo-trust-badge {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  .nvo-schedule-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nvo-register-intro {
+    margin-bottom: 36px;
+    padding-bottom: 24px;
+  }
+
+  .nvo-register-flow {
+    gap: 32px;
+  }
+
+  .nvo-format-aside {
+    max-width: none;
+  }
+
+  .nvo-format-bullets {
+    font-size: 16px;
+  }
+
+  .nvo-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nvo-price-main {
+    font-size: 36px;
+  }
+
+  .nvo-final-cta {
+    padding: 60px 0;
+  }
+}
