@@ -2529,16 +2529,69 @@ a {
     position: static;
     max-width: 400px;
   }
-
+.nvo-campaign-discounts {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px dashed rgba(34, 197, 94, 0.3);
+}
+.nvo-discounts-label {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #16a34a;
+}
   .nvo-campaigns {
     grid-template-columns: 1fr;
   }
-
+.nvo-campaign-discounts ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
   .nvo-why-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+.nvo-campaign-discounts li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.5;
+  padding: 4px 0;
+}
+.nvo-price-group {
+  margin-bottom: 18px;
+}
 
+.nvo-price-group-label {
+  text-align: center;
+  margin: 0 0 8px;
+  padding-bottom: 10px;
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--color-muted);
+}
+
+.nvo-price-group-label-combo {
+  color: var(--color-primary);
+}
+
+.nvo-campaign-price-combo {
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.06), rgba(255, 255, 255, 0.9));
+}
+
+.nvo-price-group-combo .nvo-price-main {
+  color: var(--color-primary);
+}
 @media (max-width: 680px) {
   .nvo-hero {
     padding: 60px 0 40px;
