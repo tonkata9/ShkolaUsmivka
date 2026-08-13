@@ -2132,12 +2132,115 @@ a {
   color: var(--color-text);
 }
 
-.nvo-schedule-note {
-  margin: 0;
+/* .nvo-schedule-note {
+  margin: 20px auto 0;
+  max-width: 950px;
+  padding: 18px 24px;
+
   text-align: center;
-  font-size: 14px;
+  border-radius: 14px;
+
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 500;
+
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.06);
 }
 
+.nvo-schedule-note-title {
+  display: block;
+  margin-bottom: 6px;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.nvo-schedule-note-text {
+  display: block;
+}
+
+.nvo-schedule-note strong {
+  font-weight: 800;
+} */
+.note.info.nvo-schedule-note {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 24px auto 0;
+  max-width: 900px;
+  padding: 22px 28px;
+  text-align: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(34, 197, 94, 0.05));
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.nvo-schedule-note-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.nvo-schedule-note-text {
+  display: block;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-text);
+  max-width: 640px;
+}
+
+.nvo-schedule-note-text strong {
+  color: var(--color-text);
+}
+.nvo-entry-test-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 28px 32px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.06), rgba(59, 130, 246, 0.04));
+  border: 1px solid rgba(34, 197, 94, 0.16);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.nvo-entry-test-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(34, 197, 94, 0.14);
+  color: var(--color-secondary);
+}
+
+.nvo-entry-test-body h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  color: var(--color-text);
+}
+
+.nvo-entry-test-body p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+
+@media (max-width: 680px) {
+  .nvo-entry-test-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+  }
+}
 .nvo-register-split {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
