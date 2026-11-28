@@ -1,185 +1,169 @@
 <!doctype html>
 <html lang="bg">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Индивидуални уроци по български език – есе, преразказ, граматика и литературни анализи." />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5PGXS2HZ72"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5PGXS2HZ72');
-    </script>
-    <link rel="stylesheet" href="/src/style.css" />
-    <title>Български език – Индивидуални уроци</title>
+    {{> head
+      title="Български език – Индивидуални уроци"
+      description="Индивидуални уроци по български език – есе, преразказ, граматика и литературни анализи."
+    }}
   </head>
-  <body>
-    <header class="header">
-      <div class="container navbar">
-        <a class="brand" href="/"><span class="brand-logo"></span><span>Учебен център Усмивка</span></a>
-        <nav class="nav">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-<a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <a href="/kontakti.html" class="nav-cta btn btn-primary">Контакти</a>
-        </nav>
-        <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-menu" id="mobileMenu">
-        <div class="container">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-<a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Учители</a>
-          <div class="menu-cta">
-            <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
-          </div>
-        </div>
-      </div>
-    </header>
-    
+  <body class="bg-lang-page">
+    {{> navbar }}
+
     <main>
-      <section class="page-hero">
-        <div class="container">
-          <h1 class="section-title">Български език и литература</h1>
-          <span class="badge-little">Индивидуални уроци за ученици от 1 до 12 клас</span>
-
-         
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="course-overview">
-            <div class="course-main">
-              <h2>За курса</h2>
-              <p class="course-description">
-                Индивидуалните уроци по български език и литература в учебен център "Усмивка" са насочени към изграждане на устойчиви езикови умения и литературна грамотност. Нашият подход включва задълбочено изучаване на граматиката, развиване на писмени умения и анализ на литературни произведения.
-              </p>
-              
-              <div class="course-features">
-                <div class="feature-item">
-                  <div class="feature-icon">✍️</div>
-                  <div>
-                    <h4>Есе, преразказ и теза</h4>
-                    <p>Развиваме умения за структурирано писане, аргументация и творческо изразяване.</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">📖</div>
-                  <div>
-                    <h4>Граматика и правопис</h4>
-                    <p>Запълваме пропуски в граматичните знания и подобряваме правописа.</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🔍</div>
-                  <div>
-                    <h4>Четене с разбиране</h4>
-                    <p>Учим се да анализираме текстове и да извличаме ключова информация.</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">📞</div>
-                  <div>
-                    <h4>Редовна връзка с родителя</h4>
-                    <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
-                  </div>
-                </div>
-              </div>
+      <!-- 1. HERO С ПЛАВАЩИ КИРИЛСКИ БУКВИ -->
+      <section class="bel-hero">
+        <div class="container bel-hero-container">
+          <div class="bel-floating-letters" aria-hidden="true">
+            <div class="bel-letter-tile bel-letter-tile--1">
+              <span class="bel-letter-char">А</span>
             </div>
-            
-           <div class="course-sidebar">
-              
-
-                <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
-              </div>
-              
-              <div class="info-card">
-                <h4>Формат на занятията</h4>
-                <ul>
-                  <li>В центровете ни</li>
-                  <li>Онлайн</li>
-                  <li>В дома на ученика (по договаряне)</li>
-                </ul>
-              </div>
+            <div class="bel-letter-tile bel-letter-tile--2">
+              <span class="bel-letter-char">Б</span>
             </div>
+            <div class="bel-letter-tile bel-letter-tile--3">
+              <span class="bel-letter-char">Ъ</span>
+            </div>
+            <div class="bel-letter-tile bel-letter-tile--4">
+              <span class="bel-letter-char">Я</span>
+            </div>
+            <div class="bel-letter-tile bel-letter-tile--5">
+              <span class="bel-letter-char">Ѫ</span>
+            </div>
+          </div>
+
+          <div class="bel-hero-inner">
+            <span class="bel-kicker">Учебен център „Усмивка“ • Български език и литература</span>
+            <h1 class="bel-hero-title">Български език и литература</h1>
+            <div class="bel-hero-subtitle">Индивидуални уроци за ученици от 1 до 12 клас</div>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 2. ЗА КУРСА + SIDEBAR КАРТОН -->
+      <section class="bel-section">
+        <div class="container bel-overview">
+          <div>
+            <h2 class="bel-section-heading">За курса</h2>
+            <p class="bel-lead-text">
+              Индивидуалните уроци по български език и литература в учебен център "Усмивка" са насочени към изграждане на устойчиви езикови умения и литературна грамотност. Нашият подход включва задълбочено изучаване на граматиката, развиване на писмени умения и анализ на литературни произведения.
+            </p>
+
+            <div class="bel-features-grid">
+              <article class="bel-feature-card">
+                <h4>Есе, преразказ и теза</h4>
+                <p>Развиваме умения за структурирано писане, аргументация и творческо изразяване.</p>
+              </article>
+
+              <article class="bel-feature-card">
+                <h4>Граматика и правопис</h4>
+                <p>Запълваме пропуски в граматичните знания и подобряваме правописа.</p>
+              </article>
+
+              <article class="bel-feature-card">
+                <h4>Четене с разбиране</h4>
+                <p>Учим се да анализираме текстове и да извличаме ключова информация.</p>
+              </article>
+
+              <article class="bel-feature-card">
+                <h4>Редовна връзка с родителя</h4>
+                <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="bel-sidebar">
+            <div class="bel-index-card">
+              <div class="bel-index-card-header">
+                <h4>Формат на занятията</h4>
+                <span class="bel-index-code">1 – 12 кл.</span>
+              </div>
+              <div class="bel-index-card-body">
+                <ul class="bel-format-list">
+                  <li>
+                    <span class="bel-format-bullet">а)</span>
+                    <span>В центровете ни</span>
+                  </li>
+                  <li>
+                    <span class="bel-format-bullet">б)</span>
+                    <span>Онлайн</span>
+                  </li>
+                  <li>
+                    <span class="bel-format-bullet">в)</span>
+                    <span>В дома на ученика (по договаряне)</span>
+                  </li>
+                </ul>
+                <a class="bel-cta-btn" href="/kontakti.html">Запиши се</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 3. ОСНОВНИ КОМПОНЕНТИ НА КУРСА -->
+      <section class="bel-components">
         <div class="container">
-          <h2 class="section-title">Основни компоненти на курса</h2>
-          <div class="methodology-grid">
-            <div class="methodology-item">
+          <span class="bel-kicker">Програма</span>
+          <h2 class="bel-section-heading">Основни компоненти на курса</h2>
+
+          <div class="bel-components-grid">
+            <article class="bel-component-item">
+              <span class="bel-component-num">01</span>
               <h4>Граматика</h4>
               <p>Морфология, синтаксис, правопис и пунктуация; систематично запълване на пропуски в знанията</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="bel-component-item">
+              <span class="bel-component-num">02</span>
               <h4>Писмени умения</h4>
               <p>Есе, преразказ, рецензия; развиване на логическо мислене и аргументация</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="bel-component-item">
+              <span class="bel-component-num">03</span>
               <h4>Четене</h4>
               <p>Техники за бързо четене, разбиране на текста и извличане на ключова информация</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="bel-component-item">
+              <span class="bel-component-num">04</span>
               <h4>Литература</h4>
               <p>Анализ на художествени произведения и изучаване на литературни жанрове и автори</p>
-            </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 4. ЗА КОГО Е ПОДХОДЯЩ КУРСЪТ? -->
+      <section class="bel-audience">
         <div class="container">
-          <h2 class="section-title">За кого е подходящ курсът?</h2>
-          <div class="target-audience">
-            <div class="audience-group">
+          <span class="bel-kicker">Подходящ за</span>
+          <h2 class="bel-section-heading">За кого е подходящ курсът?</h2>
+
+          <div class="bel-audience-grid">
+            <article class="bel-audience-card">
               <h4>Ученици от 1. до 12. клас</h4>
               <p>За всички, които искат да подобрят българския си език и да се подготвят за изпити</p>
-            </div>
-            <div class="audience-group">
+            </article>
+
+            <article class="bel-audience-card">
               <h4>Кандидати за НВО/ДЗИ</h4>
               <p>За тези, които се подготвят за НВО или ДЗИ и искат да постигнат отличен резултат</p>
-            </div>
-            <div class="audience-group">
+            </article>
+
+            <article class="bel-audience-card">
               <h4>Ученици с трудности</h4>
               <p>За ученици, които имат пропуски и нужда от допълнителна подкрепа</p>
-            </div>
-            <div class="audience-group">
+            </article>
+
+            <article class="bel-audience-card">
               <h4>Любители на литературата</h4>
               <p>За тези, които искат да задълбочат знанията си по литература и да развият аналитични умения</p>
-            </div>
+            </article>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="bottom">
-          <div>© <span id="year"></span> Учебен център Усмивка</div>
-          <div class="muted">Образование с отношение</div>
-        </div>
-      </div>
-    </footer>
-    
-    <script type="module" src="/src/main.js"></script>
+    {{> footer }}
   </body>
 </html>
-

@@ -1,61 +1,19 @@
 <!doctype html>
 <html lang="bg">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Индивидуални уроци по английски език в Учебен център Усмивка. Подготовка за международни сертификати FCE, CAE, IELTS. Нива A1-C1." />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5PGXS2HZ72"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5PGXS2HZ72');
-    </script>
-    <link rel="stylesheet" href="/src/style.css" />
-    <title>Английски език – Учебен център Усмивка</title>
+    {{> head
+      title="Английски език – Учебен център Усмивка"
+      description="Индивидуални уроци по английски език в Учебен център Усмивка. Подготовка за международни сертификати FCE, CAE, IELTS. Нива A1-C1."
+    }}
   </head>
   <body>
-    <header class="header">
-      <div class="container navbar">
-        <a class="brand" href="/">
-          <span class="brand-logo"></span>
-          <span>Учебен център Усмивка</span>
-        </a>
-        <nav class="nav" aria-label="Основно меню">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-<a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <a href="/kontakti.html" class="nav-cta btn btn-primary">Контакти</a>
-        </nav>
-        <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-menu" id="mobileMenu">
-        <div class="container">
-          <a href="/">Начало</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-         <a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Учители</a>
-          <a href="/kursove.html">Курсове</a>
-          <div class="menu-cta">
-            <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
-          </div>
-        </div>
-      </div>
-    </header>
+    {{> navbar }}
 
     <main>
       <section class="page-hero">
         <div class="container">
           <h1 class="section-title">Английски език</h1>
-          <span class="badge-little">Индивидуални уроци за по английски език за нива A1-C1</span>
+          <span class="badge-little">Индивидуални уроци по английски език за нива A1-C1</span>
         </div>
       </section>
 
@@ -113,10 +71,9 @@
                 <div class="price-option">
                   <div class="price-amount">34.5€ (67.48 лв)</div>
                   <div class="price-duration">за 90 минути</div>
-                </div> -->
-     
-                <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
-              </div>
+                </div>
+              </div> -->
+              <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
               
               <div class="info-card">
                 <h4>Формат на занятията</h4>
@@ -154,32 +111,8 @@
           </div>
         </div>
       </section>
-
-     
-
-     
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="top">
-          <div class="brand"><span class="brand-logo"></span><span>Учебен център Усмивка</span></div>
-          <div class="nav">
-            <a href="/">Начало</a>
-            <a href="/kursove.html">Курсове</a>
-            <a href="/tsenorazpis.html">Ценоразпис</a>
-  <a href="/maturi.html">Пробни изпити</a>
-            <a href="/uchiteli.html">Преподаватели</a>
-            <a href="/kontakti.html">Контакти</a>
-          </div>
-        </div>
-        <div class="bottom">
-          <div>© <span id="year"></span> Учебен център Усмивка</div>
-          <div class="muted">Образование с отношение</div>
-        </div>
-      </div>
-    </footer>
-
-    <script type="module" src="/src/main.js"></script>
+    {{> footer }}
   </body>
 </html>

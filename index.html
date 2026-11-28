@@ -1,168 +1,250 @@
 <!doctype html>
 <html lang="bg">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Учебен център Усмивка – модерни уроци и курсове по математика, български, английски и програмиране. Индивидуални и групови занятия за ученици и възрастни." />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5PGXS2HZ72"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5PGXS2HZ72');
-    </script>
-    <link rel="stylesheet" href="./src/style.css" />
-    <title>Учебен център Усмивка – Частни уроци и курсове</title>
+    {{> head
+      title="Учебен център Усмивка – Частни уроци и курсове"
+      description="Учебен център Усмивка – модерни уроци и курсове по математика, български, английски и програмиране. Индивидуални и групови занятия за ученици и възрастни."
+    }}
   </head>
-  <body>
-    <header class="header">
-      <div class="container navbar">
-        <a class="brand" href="/">
-          <span class="brand-logo"></span>
-          <span>Учебен център Усмивка</span>
-        </a>
-        <nav class="nav" aria-label="Основно меню">
-          <a href="/" data-nav="home">Начало</a>
-          <a href="./kursove.html" data-nav="classes">Курсове</a>
-          <a href="./tsenorazpis.html" data-nav="pricing">Ценоразпис</a>
-          <a href="/maturi.html" data-nav="maturi">Пробни изпити</a>
-          <a href="/uchiteli.html" data-nav="teachers">Преподаватели</a>
-          <a href="/kontakti.html" class="nav-cta btn btn-primary" data-nav="contact">Контакти</a>
-        </nav>
-        <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-              <div class="mobile-menu" id="mobileMenu">
-          <div class="container">
-            <a href="/">Начало</a>
-            <a href="/kursove.html">Курсове</a>
-            <a href="/tsenorazpis.html">Ценоразпис</a>
-            <a href="/maturi.html">Пробни изпити</a>
-            <a href="/uchiteli.html">Преподаватели</a>
-            <div class="menu-cta">
-              <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
-            </div>
-          </div>
-        </div>
-    </header>
+  <body class="home-page">
+    <div id="promo-bubble" class="promo-bubble">
+      <button class="close-btn" onclick="document.getElementById('promo-bubble').style.display='none'">&times;</button>
+      <p class="promo-text">🎁 Възползвайте се от <strong>безплатен</strong> пробен урок!</p>
+      <a href="/kontakti.html" class="promo-btn">Запазете място</a>
+    </div>
+
+    {{> navbar }}
 
     <main>
-      <section class="hero">
-        <div class="container hero-inner">
+      <!-- 1. HERO -->
+      <section class="home-hero">
+        <div class="container home-hero-grid">
           <div>
-            <h1>
-              Частни уроци и курсове за 
-              <br />
-              <span class="gradient-text">отлични резултати</span>
+            <h1 class="home-hero-title">
+              Частни уроци и курсове за
+              отлични резултати
             </h1>
-            <p>
+            <p class="home-hero-lead">
               В учебен център "Усмивка" комбинираме доказани учебни методи с иновативни подходи,
               за да постигнем увереност в обучението, нови знания и реални резултати – на изпит,
               в училище и в живота.
             </p>
-            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <div class="home-hero-actions">
               <a class="btn btn-primary" href="/tsenorazpis.html">Виж ценоразпис</a>
               <a class="btn" href="/kursove.html">Нашите курсове</a>
             </div>
-            
           </div>
-          <div>
-            <div class="hero-card">
-              <div class="grid">
-                <a class="card tinted-blue" href="/kursove.html#matematika-ind">
-                  <h3>Математика</h3>
-                  <p>Подготовка за НВО, ДЗИ, състезания и кандидат-студентски изпити.</p>
-                </a>
-                <a class="card tinted-green" href="/kursove.html#bel-ind">
-                  <h3>Български език</h3>
-                  <p>Подготовка за НВО, ДЗИ. Писане на есе, преразказ, теза. Граматика и литературни анализи.</p>
-                </a>
-                <a class="card tinted-amber" href="/kursove.html#angliiski-ind">
-                  <h3>Английски език</h3>
-                  <p>От A1 до C1, FCE, CAE, IELTS и разговорен английски.</p>
-                </a>
-                <a class="card tinted-purple" href="/kursove.html#nemski-ind">
-                  <h3>Немски език</h3>
-                  <p>А1–B1, комуникация и граматика с практични задачи.</p>
-                </a>
-                <a class="card" href="/kursove.html#ispanski-ind">
-                  <h3>Испански език</h3>
-                  <p>A1–B1: Комуникационни умения и граматика с упражнения.</p>
-                </a>
-                <a class="card" href="/kursove.html#sastez-math-ind">
-                  <h3>Състезателна математика</h3>
-                  <p>Задачи за 1–4 клас и подготовка за състезания.</p>
-                </a>
-              </div>
-            </div>
+
+          <div class="home-hero-media">
+            <img
+              src="/images/White Kids in Classroom with Teacher.png"
+              alt="Ученици и преподавател в Учебен център Усмивка"
+            />
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 2. ЗА НАС И НАШАТА ЦЕЛ -->
+      <section class="home-story">
         <div class="container">
-          <div class="section-header">
-            <span class="badge">За нас</span>
-            <p class="section-subtitle" style="font-size:18px">В учебен център "Усмивка" вярваме, че доброто образование е съчетание от знания, увереност и подкрепа.</p>
-          </div>
-          <div class="grid about-section" style="grid-template-columns: 1.1fr 0.9fr; align-items:center;">
+          <div class="home-about-row">
             <div>
-              <p class="description-home">Учебен център Усмивка се занимава професионално с преподаването на трудните, скучни и неразбираеми уроци от училище чрез забавен и увлекателен начин, съчетавайки традиционните методи на преподаване с нови иновативни такива. <br>Това създава една стимулираща обстановка, която премахва напрежението от училище и вдъхновява учениците за нови знания.</p>
-              <div class="spacer"></div>
+              <span class="home-kicker">За нас</span>
+              <h2 class="home-about-lead">
+                В учебен център "Усмивка" вярваме, че доброто образование е съчетание от знания, увереност и подкрепа.
+              </h2>
             </div>
-            <div class="about-image">
-              <img src="images/White Kids in Classroom with Teacher.png" style="border-radius:16px; border:1px solid var(--color-border); box-shadow: var(--shadow-1);">
+            <div>
+              <p class="home-about-text">
+                Учебен център Усмивка се занимава с преподаването на трудните, скучни и неразбираеми уроци от училище по забавен и увлекателен начин, съчетавайки традиционните методи на преподаване с нови иновативни такива.
+                <br /><br />
+                Това създава една стимулираща обстановка, която премахва напрежението от училище и вдъхновява учениците за нови знания.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-mission-row">
+            <div>
+              <span class="home-kicker">Нашата цел</span>
+              <h2 class="home-mission-title">Да превърнем ученето в увереност</h2>
+             
+            </div>
+            <div>
+              <p class="home-mission-text">
+                В учебен център "Усмивка" вярваме, че всеки ученик има уникални способности и свой собствен начин на учене. Нашата мисия е да създадем среда, в която учениците се чувстват подкрепени и мотивирани да постигат своите цели. Чрез персонализирания подход помагаме на учениците не само да добият нови знания, но и да развият критическо мислене, креативност и увереност в собствените си способности.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container center">
-          <span width="10px" class="badge">Нашата цел</span>
-          <h2 class="section-title section-divider" style="font-size:66px;">Да превърнем ученето в увереност</h2>
-          <p class="section-subtitle" style="font-size:18px" >Ние помагаме на учениците да откриват силните си страни, да запълнят пропуските си и да постигнат стабилни резултати както на изпити, така и в училище.</p>
-          <div class="spacer"></div>
-          <p class="description-home" style="max-width:800px; margin:0 auto; font-size:16px; line-height:1.6;">
-            В учебен център "Усмивка" вярваме, че всеки ученик има уникални способности и свой собствен начин на учене. Нашата мисия е да създадем среда, в която учениците се чувстват подкрепени и мотивирани да постигат своите цели. Чрез персонализирания подход и иновативните методи на нашите преподаватели помагаме на учениците не само да добият нови знания, но и да развият критическо мислене, креативност и увереност в собствените си способности.
-          </p>
+     
+      <!-- 4. КАКВО ПРЕДЛАГАМЕ (Редакционен списък без таблица) -->
+      <section class="home-offerings" aria-label="Какво предлагаме">
+        <div class="container home-offerings-grid">
+          <div class="home-offerings-intro">
+            <span class="home-kicker">Предмети и курсове</span>
+            <h2>Какво предлагаме:</h2>
+            <p>
+              Провеждаме системна подготовка по основните училищни предмети, специализирани курсове за НВО и ДЗИ, както и състезателна математика за малки ученици.
+            </p>
+            <a class="btn btn-primary" href="/kursove.html">Разгледай всички курсове</a>
+          </div>
+
+          <div class="home-offerings-stream">
+            <a class="home-stream-item" href="/predmeti/matematika.html">
+              <span class="home-stream-num">01</span>
+              <div class="home-stream-body">
+                <h3>Математика</h3>
+                <p>1–12 клас, НВО, ДЗИ и кандидат-студенти</p>
+              </div>
+              <span class="home-stream-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="home-stream-item" href="/predmeti/bel.html">
+              <span class="home-stream-num">02</span>
+              <div class="home-stream-body">
+                <h3>БЕЛ</h3>
+                <p>Граматика, преразказ, есе и подготовка за НВО и ДЗИ</p>
+              </div>
+              <span class="home-stream-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="home-stream-item" href="/predmeti/foreign-languages.html">
+              <span class="home-stream-num">03</span>
+              <div class="home-stream-body">
+                <h3>Чужди езици</h3>
+                <p>Английски, немски, испански и руски език (A1–B2)</p>
+              </div>
+              <span class="home-stream-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="home-stream-item" href="/predmeti/sastez-math.html">
+              <span class="home-stream-num">04</span>
+              <div class="home-stream-body">
+                <h3>Състезателна математика</h3>
+                <p>Логически задачи и подготовка за математически състезания</p>
+              </div>
+              <span class="home-stream-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="home-stream-item" href="/predmeti/himia.html">
+              <span class="home-stream-num">05</span>
+              <div class="home-stream-body">
+                <h3>Химия</h3>
+                <p>7–12 клас, неорганична и органична химия</p>
+              </div>
+              <span class="home-stream-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container center">
-          <h2 class="section-title">Готови ли сте да започнем?</h2>
-          <p class="section-subtitle">Свържете се с нас за безплатна консултация и персонален план.</p>
-          <div class="spacer"></div>
-          <a class="btn btn-primary" href="/kontakti.html">Заяви консултация</a>
+
+       <!-- 3. ФОРМАТИ (Нашите уроци) -->
+      <section class="home-formats">
+        <div class="container">
+          <div class="home-formats-head">
+            <span class="home-kicker">Нашите уроци</span>
+            <h2>Формат за всяка цел.</h2>
+           
+          </div>
+
+          <div class="home-formats-grid">
+            <article class="home-format-item">
+              <div>
+                <span class="home-format-num">01</span>
+                <h3>Групови уроци</h3>
+                <p>Малки групи до 6 ученика.</p>
+              </div>
+            </article>
+
+            <article class="home-format-item">
+              <div>
+                <span class="home-format-num">02</span>
+                <h3>Индивидуални</h3>
+                <p>Персонализиран фокус върху трудностите, целите и темпото на ученика.</p>
+              </div>
+            </article>
+
+            <article class="home-format-item">
+              <div>
+                <span class="home-format-num">03</span>
+                <h3>Онлайн</h3>
+                <p>Гъвкаво индивидуално обучение от всяко място с преподавател.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 5. ЛОКАЦИИ В СОФИЯ -->
+      <section class="home-locations">
+        <div class="container">
+          <div class="home-locations-head">
+            <div>
+              <span class="home-kicker">Къде да ни намерите</span>
+              <h2>Нашите учебни бази в София</h2>
+            </div>
+            <a class="btn" href="/kontakti.html">Контакти и карта</a>
+          </div>
+
+          <div class="home-locations-grid">
+            <div class="home-location-card">
+              <div>
+                <h3 class="home-location-title">ж.к. Банишора</h3>
+                <p class="home-location-address">ул. Софроний Врачански 62Б</p>
+              </div>
+              <a
+                class="home-location-link"
+                href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D1%83%D0%BB.+%D0%A1%D0%BE%D1%84%D1%80%D0%BE%D0%BD%D0%B8%D0%B9+%D0%92%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B8+62%D0%91"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Виж на картата</a>
+            </div>
+
+            <div class="home-location-card">
+              <div>
+                <h3 class="home-location-title">Оборище</h3>
+                <p class="home-location-address">бул. Евлоги и Христо Георгиеви 169</p>
+              </div>
+              <a
+                class="home-location-link"
+                href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D0%B1%D1%83%D0%BB.+%D0%95%D0%B2%D0%BB%D0%BE%D0%B3%D0%B8+%D0%B8+%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE+%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B8+169"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Виж на картата</a>
+            </div>
+
+            <div class="home-location-card">
+              <div>
+                <h3 class="home-location-title">ж.к. Стрелбище</h3>
+                <p class="home-location-address">ул. Твърдишки проход 93В</p>
+              </div>
+              <a
+                class="home-location-link"
+                href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D1%83%D0%BB.+%D0%A2%D0%B2%D1%8A%D1%80%D0%B4%D0%B8%D1%88%D0%BA%D0%B8+%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4+93%D0%92"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Виж на картата</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. ФИНАЛЕН CTA -->
+      <section class="home-cta-section">
+        <div class="container">
+          <div class="home-cta-box">
+            <h2>Готови ли сте да започнем?</h2>
+            <p>Свържете се с нас за безплатна консултация и персонален план.</p>
+            <a class="btn btn-primary" href="/kontakti.html">Заяви консултация</a>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="top">
-          <div class="brand"><span class="brand-logo"></span><span>Учебен център Усмивка</span></div>
-          <div class="nav">
-            <a href="/tsenorazpis.html">Ценоразпис</a>
-            <a href="/maturi.html">Пробни изпити</a>
-            <a href="/uchiteli.html">Преподаватели</a>
-            <a href="/kursove.html">Курсове</a>
-            <a href="/kontakti.html">Контакти</a>
-          </div>
-        </div>
-        <div class="bottom">
-          <div>© <span id="year"></span> Учебен център Усмивка</div>
-          <div class="muted">Образование с отношение</div>
-        </div>
-      </div>
-    </footer>
-<script type="module" src="./src/main.js"></script>
-
+    {{> footer }}
   </body>
-  </html>
+</html>

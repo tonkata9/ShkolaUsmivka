@@ -1,7 +1,17 @@
 import { defineConfig } from 'vite'
+import { resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import handlebars from 'vite-plugin-handlebars'
+
+const __dirname = fileURLToPath(new URL('.', import.meta.url))
 
 export default defineConfig({
   base: '/',
+  plugins: [
+    handlebars({
+      partialDirectory: resolve(__dirname, 'src/partials'),
+    }),
+  ],
   build: {
     rollupOptions: {
       input: {
@@ -26,7 +36,6 @@ export default defineConfig({
         'de-a2': './predmeti/de-a2.html',
         'en-a1': './predmeti/en-a1.html',
         'en-a2': './predmeti/en-a2.html',
-
         'math-4': './predmeti/math-4.html',
         'math-6': './predmeti/math-6.html',
         'math-nvo': './predmeti/nvo_kursove.html',

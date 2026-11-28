@@ -1,0 +1,44 @@
+:root {
+  /* Surfaces & Ink */
+  --color-bg: #fafaf8;              /* Warm off-white instead of cold blue-tint */
+  --color-surface: #ffffff;
+  --color-surface-alt: #f3f4f1;     /* Subtle neutral tint for callouts/alt sections */
+  --color-border: #e2e5ec;
+  --color-border-strong: #cbd2df;
+
+  --color-text: #182230;            /* Deep slate ink */
+  --color-muted: #526075;
+
+  /* Brand Palette (Restrained & Academic) */
+  --color-primary: #1e40af;         /* Deep academic blue */
+  --color-primary-hover: #1d3587;
+  --color-primary-soft: #eff4ff;
+
+  --color-secondary: #15803d;       /* Grounded forest green for availability/checks */
+  --color-secondary-soft: #eef9f1;
+
+  --color-accent: #b45309;          /* Warm amber for parent notes & exam tracks */
+  --color-accent-soft: #fef6ec;
+
+  /* Typography */
+  --font-sans: "Inter", "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.625rem;  /* 26px */
+  --text-3xl: 2.25rem;   /* 36px */
+  --text-4xl: 3rem;      /* 48px */
+
+  /* Shape & Elevation (Subtle, crisp shadows instead of heavy glows) */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-1: 0 6px 20px rgba(15, 23, 42, 0.06);
+
+  /* Layout */
+  --container-max: 1160px;
+  --header-height: 72px;
+}

@@ -1,136 +1,122 @@
 <!doctype html>
 <html lang="bg">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Индивидуални уроци по химия – неорганична, органична, аналитична химия и химични изчисления." />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5PGXS2HZ72"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5PGXS2HZ72');
-    </script>
-    <link rel="stylesheet" href="/src/style.css" />
-    <title>Химия – Индивидуални уроци</title>
+    {{> head
+      title="Химия – Индивидуални уроци"
+      description="Индивидуални уроци по химия – неорганична, органична, аналитична химия и химични изчисления."
+    }}
   </head>
-  <body>
-    <header class="header">
-      <div class="container navbar">
-        <a class="brand" href="/"><span class="brand-logo"></span><span>Учебен център Усмивка</span></a>
-        <nav class="nav">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-<a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <a href="/kontakti.html" class="nav-cta btn btn-primary">Контакти</a>
-        </nav>
-        <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-menu" id="mobileMenu">
-        <div class="container">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-<a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Учители</a>
-          <div class="menu-cta">
-            <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
-          </div>
-        </div>
-      </div>
-    </header>
-    
+  <body class="chem-page">
+    {{> navbar }}
+
     <main>
-      <section class="page-hero">
-        <div class="container">
-          <h1 class="section-title">Химия</h1>
-          <span class="badge-little"> Индивидуални уроци за ученици от 7 до 12 клас</span>
-
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="course-overview">
-            <div class="course-main">
-              <h2>За курса</h2>
-              <p class="course-description">
-                Индивидуалните уроци по химия в учебен център "Усмивка" са насочени към разбиране на химичните процеси и явления чрез систематично обучение, експерименти и практически примери. Нашият подход включва логическо мислене и развиване на аналитични умения.
-              </p>
-              
-              <div class="course-features">
-                <div class="feature-item">
-                  <div class="feature-icon">🧪</div>
-                  <div>
-                    <h4>Математиката и химията</h4>
-                    <p>Математиката и химията вървят ръка за ръка – от изчисляването на молове и концентрации до разбирането на енергийни баланси и скорости на реакции. 
-                      Чрез ясни обяснения и практически примери учениците откриват как формулите и сметките се превръщат в инструмент за разбиране на химичните процеси. 
-                      Така абстрактните числа добиват смисъл, а знанието се превръща в умение за приложение.</p>
-                  </div>
-                </div>
-                
-            
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🎯</div>
-                  <div>
-                    <h4>Редовна връзка с родителя</h4>
-                    <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">💡</div>
-                  <div>
-                    <h4>Практически приложения</h4>
-                    <p>Свързване на теорията с ежедневния живот и модерните технологии.</p>
-                  </div>
-                </div>
-              </div>
+      <!-- 1. HERO С ПЛАВАЩИ ЕЛЕМЕНТИ ОТ ПЕРИОДИЧНАТА ТАБЛИЦА -->
+      <section class="chem-hero">
+        <div class="container chem-hero-container">
+          <div class="chem-floating-elements" aria-hidden="true">
+            <div class="chem-pt-tile chem-pt-tile--1">
+              <span class="chem-pt-num">1</span>
+              <span class="chem-pt-sym">H</span>
+              <span class="chem-pt-name">Водород</span>
             </div>
-            
-           <div class="course-sidebar">
-             
-          
-                <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
-              </div>
-              
-              <div class="info-card">
-                <h4>Формат на занятията</h4>
-                <ul>
-                  <li>В центровете ни</li>
-                  <li>Онлайн</li>
-                  <li>В дома на ученика (по договаряне)</li>
-                </ul>
-              </div>
+            <div class="chem-pt-tile chem-pt-tile--2">
+              <span class="chem-pt-num">6</span>
+              <span class="chem-pt-sym">C</span>
+              <span class="chem-pt-name">Въглерод</span>
             </div>
+            <div class="chem-pt-tile chem-pt-tile--3">
+              <span class="chem-pt-num">8</span>
+              <span class="chem-pt-sym">O</span>
+              <span class="chem-pt-name">Кислород</span>
+            </div>
+            <div class="chem-pt-tile chem-pt-tile--4">
+              <span class="chem-pt-num">29</span>
+              <span class="chem-pt-sym">Cu</span>
+              <span class="chem-pt-name">Мед</span>
+            </div>
+            <div class="chem-pt-tile chem-pt-tile--5">
+              <span class="chem-pt-num">79</span>
+              <span class="chem-pt-sym">Au</span>
+              <span class="chem-pt-name">Злато</span>
+            </div>
+          </div>
+
+          <div class="chem-hero-inner">
+            <span class="chem-kicker">Учебен център „Усмивка“ • Химия</span>
+            <h1 class="chem-hero-title">Химия</h1>
+            <div class="chem-hero-subtitle">Индивидуални уроци за ученици от 7 до 12 клас</div>
           </div>
         </div>
       </section>
 
-    
+      <!-- 2. ЗА КУРСА + ЛАБОРАТОРЕН КАРТОН -->
+      <section class="chem-section">
+        <div class="container chem-overview">
+          <div>
+            <h2 class="chem-section-heading">За курса</h2>
+            <p class="chem-lead-text">
+              Индивидуалните уроци по химия в учебен център "Усмивка" са насочени към разбиране на химичните процеси и явления чрез систематично обучение, експерименти и практически примери. Нашият подход включва логическо мислене и развиване на аналитични умения.
+            </p>
 
-      
+            <div class="chem-modules">
+              <article class="chem-module-card chem-module-card--primary">
+                <h4>Математиката и химията</h4>
+                <p>
+                  Математиката и химията вървят ръка за ръка – от изчисляването на молове и концентрации до разбирането на енергийни баланси и скорости на реакции. Чрез ясни обяснения и практически примери учениците откриват как формулите и сметките се превръщат в инструмент за разбиране на химичните процеси. Така абстрактните числа добиват смисъл, а знанието се превръща в умение за приложение.
+                </p>
+              </article>
+
+              <div class="chem-bond-connector" aria-hidden="true">
+                <span class="chem-bond-node"></span>
+              </div>
+
+              <div class="chem-modules-row">
+                <article class="chem-module-card">
+                  <h4>Редовна връзка с родителя</h4>
+                  <p>
+                    Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.
+                  </p>
+                </article>
+
+                <article class="chem-module-card">
+                  <h4>Практически приложения</h4>
+                  <p>
+                    Свързване на теорията с ежедневния живот и модерните технологии.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <aside class="chem-sidebar">
+            <div class="chem-index-card">
+              <div class="chem-index-card-header">
+                <h4>Формат на занятията</h4>
+                <span class="chem-index-code">7 – 12 кл.</span>
+              </div>
+              <div class="chem-index-card-body">
+                <ul class="chem-format-list">
+                  <li>
+                    <span class="chem-format-bullet">а)</span>
+                    <span>В центровете ни</span>
+                  </li>
+                  <li>
+                    <span class="chem-format-bullet">б)</span>
+                    <span>Онлайн</span>
+                  </li>
+                  <li>
+                    <span class="chem-format-bullet">в)</span>
+                    <span>В дома на ученика (по договаряне)</span>
+                  </li>
+                </ul>
+                <a class="chem-cta-btn" href="/kontakti.html">Запиши се</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="bottom">
-          <div>© <span id="year"></span> Учебен център Усмивка</div>
-          <div class="muted">Образование с отношение</div>
-        </div>
-      </div>
-    </footer>
-    
-    <script type="module" src="/src/main.js"></script>
+    {{> footer }}
   </body>
 </html>
-

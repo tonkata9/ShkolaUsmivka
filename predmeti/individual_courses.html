@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    {{> head
+      title="Индивидуални уроци – Учебен център Усмивка"
+      description="Индивидуални уроци и курсове по математика, български език и литература, химия, физика и чужди езици в Учебен център Усмивка."
+    }}
+  </head>
+  <body class="courses-page">
+    {{> navbar }}
+
+    <main>
+      <!-- 1. HERO -->
+      <section class="dir-hero">
+        <div class="container">
+          <h1 class="dir-hero-title">Индивидуални уроци</h1>
+        </div>
+      </section>
+
+      <!-- 2. ДВУКОЛОНЕН РЕДАКЦИОНЕН КАТАЛОГ -->
+      <section class="dir-section" id="ind">
+        <div class="container">
+          <div class="dir-layout">
+            <!-- Лява колона: Описание и телефон -->
+            <aside class="dir-aside">
+              <h2 class="dir-section-title">Персонален план за всеки ученик</h2>
+              <p class="dir-section-lead">
+                Индивидуалните уроци се провеждат в нашите центрове, онлайн или в дома на ученика. 
+              </p>
+
+              <div class="dir-contact-note">
+                <span class="dir-contact-label">Директна връзка</span>
+                <a class="dir-contact-phone" href="tel:0886327582">0886327582</a>
+                <a class="dir-contact-link" href="/kontakti.html">Изпрати онлайн запитване</a>
+              </div>
+            </aside>
+
+            <!-- Дясна колона: Каталог с предмети (без номерация) -->
+            <div class="dir-index-list">
+              <a class="dir-row" href="/predmeti/matematika.html">
+                <div class="dir-row-body">
+                  <h3>Математика</h3>
+                </div>
+                <span class="dir-row-action">Разгледай &rarr;</span>
+              </a>
+
+              <a class="dir-row" href="/predmeti/bel.html">
+                <div class="dir-row-body">
+                  <h3>Български език и литература</h3>
+                </div>
+                <span class="dir-row-action">Разгледай &rarr;</span>
+              </a>
+
+              <a class="dir-row" href="/predmeti/himia.html">
+                <div class="dir-row-body">
+                  <h3>Химия</h3>
+                </div>
+                <span class="dir-row-action">Разгледай &rarr;</span>
+              </a>
+
+              <a class="dir-row" href="/predmeti/fizika.html">
+                <div class="dir-row-body">
+                  <h3>Физика</h3>
+                </div>
+                <span class="dir-row-action">Разгледай &rarr;</span>
+              </a>
+
+              <a class="dir-row" href="/predmeti/foreign-languages.html">
+                <div class="dir-row-body">
+                  <h3>Чужди езици</h3>
+                  <p class="dir-row-sub">испански &middot; немски &middot; английски </p>
+                </div>
+                <span class="dir-row-action">Разгледай &rarr;</span>
+              </a>
+
+              <a class="dir-row" href="/predmeti/su-math.html">
+                <div class="dir-row-body">
+                  <h3>Кандидатстудентски за Математика (СУ и ТУ)</h3>
+                </div>
+                <span class="dir-row-action">Разгледай &rarr;</span>
+              </a>
+
+              <a class="dir-row" href="/predmeti/sastez-math.html">
+                <div class="dir-row-body">
+                  <h3>Състезателна математика 1-7 клас</h3>
+                </div>
+                <span class="dir-row-action">Разгледай &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Финална редакционна лента -->
+          <div class="dir-footer-strip">
+            <p>Желаете да проверите таксите или да запазите пробен урок?</p>
+            <div class="dir-footer-actions">
+              <a class="dir-btn-solid" href="/tsenorazpis.html">Виж ценоразпис</a>
+              <a class="dir-btn-outline" href="/kontakti.html">Запиши се</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    {{> footer }}
+  </body>
+</html>

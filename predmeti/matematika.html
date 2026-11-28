@@ -1,157 +1,120 @@
 <!doctype html>
 <html lang="bg">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Индивидуални уроци по математика – всички нива, НВО, ДЗИ, кандидатстудентски." />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5PGXS2HZ72"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5PGXS2HZ72');
-    </script>
-    <link rel="stylesheet" href="/src/style.css" />
-    <title>Математика – Индивидуални уроци</title>
+    {{> head
+      title="Математика – Индивидуални уроци"
+      description="Индивидуални уроци по математика – всички нива, НВО, ДЗИ, кандидатстудентски."
+    }}
   </head>
-  <body>
-    <header class="header">
-      <div class="container navbar">
-        <a class="brand" href="/"><span class="brand-logo"></span><span>Учебен център Усмивка</span></a>
-        <nav class="nav">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-<a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <a href="/kontakti.html" class="nav-cta btn btn-primary">Контакти</a>
-        </nav>
-        <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-menu" id="mobileMenu">
-        <div class="container">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-<a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Учители</a>
-          <div class="menu-cta">
-            <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
-          </div>
-        </div>
-      </div>
-    </header>
-    
+  <body class="math-page">
+    {{> navbar }}
+
     <main>
-      <section class="page-hero">
+      <!-- 1. HERO -->
+      <section class="math-hero">
         <div class="container">
-          <h1 class="section-title">Математика</h1>
-          <span class="badge-little">Индивидуални уроци за ученици от 1 до 12 клас</span>
-         
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="course-overview">
-            <div class="course-main">
-              <h2>За курса</h2>
-              <p class="course-description">
-                Индивидуалните уроци по математика в учебен център "Усмивка" са насочени към изграждане на трайни математически умения и увереност при решаване на задачи. Нашият подход превежда сложните математически концепции на разбираем език чрез примери и задачи от реалния свят, така че учениците да могат да разберат смисъла им по-лесно.
-              </p>
-              <div class="course-features">
-                <div class="feature-item">
-                  <div class="feature-icon">📚</div>
-                  <div>
-                    <h4>Учебно съдържание</h4>
-                    <p>Покриваме всички теми от училищната програма с ясни обяснения и множество примери</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">📞</div>
-                  <div>
-                    <h4>Редовна връзка с родителя</h4>
-                    <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🏆</div>
-                  <div>
-                    <h4>STEM задачи</h4>
-                    <p>Развиване на умения за решаване на проблеми в областта на науката, технологиите, инженерството и математиката</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🔍</div>
-                  <div>
-                    <h4>Запълване на пропуски</h4>
-                    <p>Идентифицираме и запълваме пропуски в знанията за изграждане на солидна основа</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-           <div class="course-sidebar">
-              
-             
-                <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
-              </div>
-              
-              <div class="info-card">
-                <h4>Формат на занятията</h4>
-                <ul>
-                  <li>В центровете ни</li>
-                  <li>Онлайн</li>
-                  <li>В дома на ученика (по договаряне)</li>
-                </ul>
-              </div>
-            </div>
+          <div class="math-hero-inner">
+            <h1 class="math-hero-title">Математика</h1>
+            <div class="math-hero-subtitle">Индивидуални уроци за ученици от 1 до 12 клас</div>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 2. ЗА КУРСА + КАРТОН ЗА ЗАПИСВАНЕ -->
+      <section class="math-section">
+        <div class="container math-overview">
+          <div>
+            <h2 class="math-section-heading">За курса</h2>
+            <p class="math-lead-text">
+              Индивидуалните уроци по математика в учебен център "Усмивка" са насочени към изграждане на трайни математически умения и увереност при решаване на задачи. Нашият подход превежда сложните математически концепции на разбираем език чрез примери и задачи от реалния свят, така че учениците да могат да разберат смисъла им по-лесно.
+            </p>
+
+            <div class="math-matrix">
+              <article class="math-matrix-cell">
+                <div class="math-cell-head">
+                  <span class="math-roman">I. Програма</span>
+                </div>
+                <h4>Учебно съдържание</h4>
+                <p>Покриваме всички теми от училищната програма с ясни обяснения и множество примери</p>
+              </article>
+
+              <article class="math-matrix-cell">
+                <div class="math-cell-head">
+                  <span class="math-roman">II. Комуникация</span>
+                </div>
+                <h4>Редовна връзка с родителя</h4>
+                <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
+              </article>
+
+              <article class="math-matrix-cell">
+                <div class="math-cell-head">
+                  <span class="math-roman">III. Приложение</span>
+                </div>
+                <h4>STEM задачи</h4>
+                <p>Развиване на умения за решаване на проблеми в областта на науката, технологиите, инженерството и математиката</p>
+              </article>
+
+              <article class="math-matrix-cell">
+                <div class="math-cell-head">
+                  <span class="math-roman">IV. Основа</span>
+                </div>
+                <h4>Запълване на пропуски</h4>
+                <p>Идентифицираме и запълваме пропуски в знанията за изграждане на солидна основа</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="math-sidebar">
+            <div class="math-index-card">
+              <div class="math-index-card-header">
+                <h4>Формат на занятията</h4>
+              </div>
+              <ul class="math-format-list">
+                <li>
+                  <span>В центровете ни</span>
+                </li>
+                <li>
+                  <span>Онлайн</span>
+                </li>
+                <li>
+                  <span>В дома на ученика (по договаряне)</span>
+                </li>
+              </ul>
+              <a class="math-cta-btn" href="/kontakti.html">Запиши се</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 3. МЕТОДИКА НА ОБУЧЕНИЕ -->
+      <section class="math-methodology">
         <div class="container">
-          <h2 class="section-title">Методика на обучение</h2>
-          <div class="methodology-grid">
-            <div class="methodology-item">
+          <span class="math-kicker">Подход</span>
+          <h2 class="math-section-heading">Методика на обучение</h2>
+
+          <div class="math-methodology-grid">
+            <article class="math-method-item">
+              <span class="math-method-num">01</span>
               <h4>Индивидуален подход</h4>
               <p>Всеки ученик получава персонализиран план за обучение, съобразен с неговите цели и темпо на учене</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="math-method-item">
+              <span class="math-method-num">02</span>
               <h4>Практически задачи</h4>
               <p>Фокус върху решаване на реални задачи и прилагане на теоретичните знания в практика</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="math-method-item">
+              <span class="math-method-num">03</span>
               <h4>Интерактивно обучение</h4>
               <p>Използване на модерни технологии и интерактивни методи за по-ефективно усвояване</p>
-            </div>
-         
+            </article>
           </div>
         </div>
       </section>
-
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="bottom">
-          <div>© <span id="year"></span> Учебен център Усмивка</div>
-          <div class="muted">Образование с отношение</div>
-        </div>
-      </div>
-    </footer>
-    
-    <script type="module" src="/src/main.js"></script>
+    {{> footer }}
   </body>
 </html>
-

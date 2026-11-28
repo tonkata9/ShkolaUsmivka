@@ -1,0 +1,451 @@
+/* =========================================
+   MATHEMATICS SUBJECT PAGE – EDITORIAL DRAFTING & NOTEBOOK
+   ========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap");
+
+.math-page {
+  --font-display: "Cormorant Garamond", "Lora", Georgia, serif;
+  --font-serif: "Lora", Georgia, serif;
+
+  --math-paper: #f7f4eb;
+  --math-paper-tint: #efeae0;
+  --math-ink: #132644;
+  --math-ink-soft: #3c4d69;
+  --math-crimson: #b83b2b;
+  --math-ochre: #c27828;
+  --math-rule: rgba(19, 38, 68, 0.16);
+  --math-rule-strong: rgba(19, 38, 68, 0.32);
+  --math-grid-minor: rgba(19, 38, 68, 0.045);
+  --math-grid-major: rgba(19, 38, 68, 0.085);
+
+  position: relative;
+  background-color: var(--math-paper);
+  background-image:
+    linear-gradient(to right, var(--math-grid-major) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--math-grid-major) 1px, transparent 1px),
+    linear-gradient(to right, var(--math-grid-minor) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--math-grid-minor) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+  background-position: -1px -1px;
+  color: var(--math-ink);
+}
+
+/* Червено поле отляво като в учебна тетрадка (на големи екрани) */
+.math-page::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: max(24px, calc((100vw - 1280px) / 2));
+  width: 1px;
+  background: rgba(184, 59, 43, 0.24);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.math-page main {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   1. HERO
+   ========================================= */
+
+.math-hero {
+  padding: 56px 0 48px;
+  border-bottom: 2px solid var(--math-ink);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 253, 248, 0.78) 0%,
+    rgba(247, 244, 235, 0.35) 100%
+  );
+}
+
+.math-hero-inner {
+  max-width: 780px;
+}
+
+.math-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--math-crimson);
+  margin-bottom: 14px;
+}
+
+.math-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1.5px;
+  background: var(--math-crimson);
+}
+
+.math-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 4.75rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  margin: 0 0 20px;
+  color: var(--math-ink);
+}
+
+.math-hero-subtitle {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  font-weight: 600;
+  color: var(--math-ink);
+  padding: 10px 0;
+  border-top: 1px solid var(--math-rule-strong);
+  border-bottom: 1px solid var(--math-rule-strong);
+}
+
+/* =========================================
+   2. ЗА КУРСА (АКАДЕМИЧНА ТАБЛИЦА + КАРТОН)
+   ========================================= */
+
+.math-section {
+  padding: 68px 0 76px;
+}
+
+.math-overview {
+  display: grid;
+  grid-template-columns: 1.48fr 0.72fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.math-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin: 0 0 20px;
+  color: var(--math-ink);
+}
+
+.math-lead-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.06rem, 1.4vw, 1.18rem);
+  line-height: 1.78;
+  color: var(--math-ink);
+  margin: 0 0 38px;
+  padding: 22px 0 24px;
+  border-top: 1px solid var(--math-rule-strong);
+  border-bottom: 1px solid var(--math-rule-strong);
+}
+
+/* 2x2 Разграфена матрица вместо еднакви бели кутии */
+.math-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1.5px solid var(--math-ink);
+  border-bottom: 1.5px solid var(--math-ink);
+  background: rgba(255, 253, 248, 0.72);
+}
+
+.math-matrix-cell {
+  padding: 28px 26px;
+  border-bottom: 1px solid var(--math-rule-strong);
+  transition: background-color 0.2s ease;
+}
+
+.math-matrix-cell:nth-child(odd) {
+  border-right: 1px solid var(--math-rule-strong);
+}
+
+.math-matrix-cell:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.math-matrix-cell:hover {
+  background: rgba(255, 253, 248, 0.98);
+}
+
+.math-cell-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.math-roman {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--math-crimson);
+}
+
+.math-symbol {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--math-ink);
+}
+
+.math-matrix-cell h4 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: var(--math-ink);
+}
+
+.math-matrix-cell p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--math-ink-soft);
+}
+
+/* Архивен картон вдясно (Sidebar) */
+.math-sidebar {
+  position: sticky;
+  top: 94px;
+}
+
+.math-index-card {
+  position: relative;
+  background: #fffdf8;
+  border: 1.5px solid var(--math-ink);
+  padding: 30px 26px 28px;
+  box-shadow: 7px 7px 0 var(--math-ink);
+}
+
+.math-index-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--math-rule-strong);
+}
+
+.math-index-card h4 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--math-ink);
+}
+
+.math-index-code {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--math-crimson);
+}
+
+.math-format-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 26px;
+}
+
+.math-format-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--math-rule-strong);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--math-ink);
+}
+
+.math-format-list li:last-child {
+  border-bottom: none;
+}
+
+.math-format-bullet {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--math-crimson);
+  flex-shrink: 0;
+}
+
+.math-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--math-ink);
+  color: #fffdf8;
+  border: 1.5px solid var(--math-ink);
+  border-radius: 2px;
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.math-cta-btn:hover {
+  background: var(--math-crimson);
+  border-color: var(--math-crimson);
+  color: #ffffff;
+}
+
+/* =========================================
+   3. МЕТОДИКА НА ОБУЧЕНИЕ (ТЪМНОСИНЯ ЧЕРТОЖНА ДЪСКА)
+   ========================================= */
+
+.math-methodology {
+  padding: 76px 0 88px;
+  background-color: var(--math-ink);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+  color: #f7f4eb;
+  border-top: 2px solid var(--math-ink);
+}
+
+.math-methodology .math-kicker {
+  color: #eab364;
+}
+
+.math-methodology .math-kicker::before {
+  background: #eab364;
+}
+
+.math-methodology .math-section-heading {
+  color: #fffdf8;
+  margin-bottom: 40px;
+}
+
+.math-methodology-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255, 253, 248, 0.24);
+  border-bottom: 1px solid rgba(255, 253, 248, 0.24);
+}
+
+.math-method-item {
+  padding: 34px 28px;
+  border-right: 1px solid rgba(255, 253, 248, 0.2);
+}
+
+.math-method-item:first-child {
+  padding-left: 0;
+}
+
+.math-method-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.math-method-num {
+  display: block;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #eab364;
+  margin-bottom: 16px;
+}
+
+.math-method-item h4 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #fffdf8;
+}
+
+.math-method-item p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: rgba(247, 244, 235, 0.82);
+}
+
+/* =========================================
+   TABLET & MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1180px) {
+  .math-page::before {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .math-overview {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .math-sidebar {
+    position: static;
+  }
+
+  .math-methodology-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .math-method-item {
+    padding: 26px 0;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 253, 248, 0.2);
+  }
+
+  .math-method-item:last-child {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .math-hero {
+    padding: 40px 0 38px;
+  }
+
+  .math-section,
+  .math-methodology {
+    padding: 48px 0;
+  }
+
+  .math-lead-text {
+    font-size: var(--text-base);
+    padding: 18px 0;
+    margin-bottom: 28px;
+  }
+
+  .math-matrix {
+    grid-template-columns: 1fr;
+  }
+
+  .math-matrix-cell {
+    padding: 22px 18px;
+  }
+
+  .math-matrix-cell:nth-child(odd) {
+    border-right: none;
+  }
+
+  .math-matrix-cell:nth-last-child(-n + 2) {
+    border-bottom: 1px solid var(--math-rule-strong);
+  }
+
+  .math-matrix-cell:last-child {
+    border-bottom: none;
+  }
+
+  .math-index-card {
+    padding: 24px 20px;
+    box-shadow: 5px 5px 0 var(--math-ink);
+  }
+}

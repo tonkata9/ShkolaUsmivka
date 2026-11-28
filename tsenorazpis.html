@@ -1,307 +1,190 @@
 <!doctype html>
 <html lang="bg">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Цени за индивидуални и групови уроци в Учебен център Усмивка. Промоции и пакети." />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5PGXS2HZ72"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5PGXS2HZ72');
-    </script>
-    <link rel="stylesheet" href="/src/style.css" />
-    <title>Ценоразпис – Учебен център Усмивка</title>
+    {{> head
+      title="Ценоразпис – Учебен център Усмивка"
+      description="Ценоразпис на индивидуалните и групови уроци в Учебен център Усмивка."
+    }}
   </head>
-  <body>
-    <header class="header">
-      <div class="container navbar">
-        <a class="brand" href="/">
-          <span class="brand-logo"></span>
-          <span>Учебен център Усмивка</span>
-        </a>
-        <nav class="nav" aria-label="Основно меню">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-          <a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <a href="/kontakti.html" class="nav-cta btn btn-primary">Контакти</a>
-        </nav>
-        <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-menu" id="mobileMenu">
-        <div class="container">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-          <a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <div class="menu-cta">
-            <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
-          </div>
-        </div>
-      </div>
-    </header>
+  <body class="pricing-page">
+    {{> navbar }}
 
     <main>
-      <section class="page-hero">
+      <!-- 1. ЗАГЛАВИЕ И БЪРЗА НАВИГАЦИЯ -->
+      <section class="rate-hero">
         <div class="container">
-          <h1 class="section-title">Ценоразпис</h1>
-          <div class="breadcrumbs">Начало / Ценоразпис</div>
+          <h1 class="rate-hero-title">Ценоразпис</h1>
+
+
         </div>
       </section>
 
-      <section class="section" id="individual-prices">
+      <!-- 2. ИНДИВИДУАЛНИ УРОЦИ -->
+      <section class="rate-section" id="individual-prices">
         <div class="container">
-          <div class="section-header">
-            <h2 class="split-title">Индивидуални уроци</h2>
-            <p class="section-subtitle">Цените важат и за онлайн обучение</p>
+          <div class="rate-section-header">
+            <h2 class="rate-section-title">Индивидуални уроци</h2>
           </div>
-          <div class="grid pricing-grid" style="grid-template-columns: repeat(3, 1fr); max-width: 1200px; margin: 0 auto;">
-            <div class="card price-card tinted-blue individual-lesson-card">
-              <div class="lesson-header">
-                <div class="lesson-subjects-top">
-                  <div class="subjects-list-top subjects-grouped">
-                    <div class="subject-category category-math-bel">
-                      <div class="category-label category-label-large">Математика и БЕЛ</div>
-                      <div class="subject-group">
-                        <span class="subject-grade">1–8 клас</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="price-section">
 
-  <!-- <div class="price-option">
-  <div style="font-size: 0.9rem; font-weight: 600; color: #666; margin-bottom: 8px;">
-    Посещение веднъж седмично
-</div>
-    <div class="price-main">
-      <span class="price-amount">25€</span>
-    
-    </div>
-    <div class="price-duration">60 минути</div>
-        <div class="price-main">
-      <span class="price-amount">35€</span>
-  
-    </div>
-    <div class="price-duration">90 минути</div>
-      <div class="price-online">
-    <span class="online-label">Онлайн:</span>
-    <span class="online-price">23€ </span>
-  </div>
-  </div> -->
-
-  <div class="price-option">
-<!-- <div style="font-size: 0.9rem; font-weight: 600; color: #666; margin-bottom: 8px;">
-    Посещение два пъти седмично
-</div> -->
-    <div class="price-main">
-      <span class="price-amount">23€</span>
-   
-    </div>
-    <div class="price-duration">60 минути</div>
-        <div class="price-main">
-      <span class="price-amount">32€</span>
-
-    </div>
-    <div class="price-duration">90 минути</div>
-  </div>
-
-  <div class="price-online">
-    <span class="online-label">Онлайн:</span>
-    <span class="online-price">21€ </span>
-  </div>
-
-</div>
-              <div class="hr"></div>
-              <div class="spacer"></div>
-              <a class="btn btn-primary" href="/kontakti.html">Заяви час</a>
+          <div class="rate-ledger">
+            <div class="rate-ledger-head" aria-hidden="true">
+              <span>Предмети и класове</span>
+              <span>60 мин.</span>
+              <span>90 мин.</span>
+              <span>Онлайн (60 мин.)</span>
+              <span>Записване</span>
             </div>
-            <div class="card price-card tinted-green individual-lesson-card">
-              <div class="lesson-header">
-                <div class="lesson-subjects-top">
-                  <div class="subjects-list-top subjects-grouped">
-                    <span class="subject-item subject-primary">Състезателна математика</span>
-                    <div class="subject-category category-math-bel">
-                      <div class="category-label category-label-large">Математика и БЕЛ</div>
-                      <div class="subject-group">
-                        <span class="subject-grade">9–12 кл.</span>
-                      </div>
-                    </div>
-                    <div class="subject-category category-science">
-                      <div class="category-label category-label-large">Химия и Физика</div>
-                      <div class="subject-group">
-          
-                        <span class="subject-grade">7-9 кл.</span>
-                      </div>
-                    </div>
-                    <div class="subject-category category-languages">
-                      <div class="category-label category-label-large">Езици</div>
-                      <span class="subject-grade">А1, А2</span>
-                      <div class="subject-group">
-                        
-                        <span class="subject-item subject-tertiary">Английски</span>
-                        <span class="subject-item subject-tertiary">Немски</span>
-                        <span class="subject-item subject-tertiary">Испански</span>
-                       
-                      </div>
-                    </div>
-                  </div>
+
+            <!-- РЕД 1: 1–7 КЛАС -->
+            <div class="rate-row">
+              <div class="rate-subjects-col">
+                <div class="rate-subject-line">
+                  <span class="rate-subject-title">Математика и БЕЛ</span>
+                  <span class="rate-grade-tag">1–10 клас</span>
+                </div>
+                <div class="rate-subject-line">
+                                    <span class="rate-subject-title">Английски език,немски език,испански език</span>
                 </div>
               </div>
-              <div class="price-section">
-                <div class="price-main">
-                  <span class="price-amount">25€ </span>
+
+              <div class="rate-price-cell">
+                <span class="rate-mobile-label">60 мин.</span>
+                <span class="rate-price-value">25€</span>
+              </div>
+
+              <div class="rate-price-cell">
+                <span class="rate-mobile-label">90 мин.</span>
+                <span class="rate-price-value">35€</span>
+              </div>
+
+              <div class="rate-price-cell rate-price-cell--online">
+                <span class="rate-mobile-label">Онлайн</span>
+                <span class="rate-price-value">23€</span>
+              </div>
+
+              <div class="rate-action-cell">
+                <a class="rate-book-btn" href="/kontakti.html">Заяви час</a>
+              </div>
+            </div>
+
+            <!-- РЕД 2: 8–12 КЛАС, СЪСТЕЗАТЕЛНА МАТЕМАТИКА, ПРИРОДНИ НАУКИ И ЕЗИЦИ А1–А2 -->
+            <div class="rate-row">
+              <div class="rate-subjects-col">
+                <div class="rate-subject-line">
+                  <span class="rate-subject-title">Състезателна математика</span>
+                </div>
+
+                <div class="rate-subject-line">
+                  <span class="rate-subject-title">Математика и БЕЛ</span>
+                  <span class="rate-grade-tag">11–12 кл.</span>
+                </div>
+
+                <div class="rate-subject-line">
+                  <span class="rate-subject-title">Химия и Физика</span>
+                  <span class="rate-grade-tag">7– кл.</span>
+                </div>
+     <div class="rate-subject-line">
+                  <span class="rate-subject-title">Кандидатстудентска подготовка</span>
+                </div>
                 
-                </div>
-                <div class="price-duration">60 минути</div>
-                <div class="price-alternative">
-                  <span class="alt-label">90 мин:</span>
-                  <span class="alt-price">35€ </span>
-                </div>
-                <div class="price-online">
-                  <span class="online-label">Онлайн:</span>
-                  <span class="online-price">23€ </span>
-                </div>
               </div>
-              <div class="hr"></div>
-              <div class="spacer"></div>
-              <a class="btn btn-primary" href="/kontakti.html">Заяви час</a>
-            </div>
-            <div class="card price-card tinted-purple individual-lesson-card">
-              <div class="lesson-header">
-                <div class="lesson-subjects-top">
-                  <div class="subjects-list-top subjects-grouped">
-                    <div class="subject-category category-math-bel">
 
-                      
-                      <span class="subject-item subject-primary">Кандидатстудентска <br/>математика</span>
-               
-                  </div>
-                    <div class="subject-category category-science">
-                      <div class="category-label category-label-large">Химия и Физика</div>
-                      <div class="subject-group">
-                        <span class="subject-grade">10–12 кл.</span>
-                      </div>
-                    </div>
-                    <div class="subject-category category-languages">
-                      <div class="category-label category-label-large">Езици</div>
-                      <span class="subject-grade">B1, B2</span>
-                      <div class="subject-group">
-                        <span class="subject-item subject-tertiary">Английски</span>
-                        <span class="subject-item subject-tertiary">Испански</span>
-                        <span class="subject-item subject-tertiary">Немски</span>
-                      </div>
-                    </div>
-                  
-                  </div>
-                </div>
+              <div class="rate-price-cell">
+                <span class="rate-mobile-label">60 мин.</span>
+                <span class="rate-price-value">30€</span>
               </div>
-              <div class="price-section">
-                <div class="price-main">
-                  <span class="price-amount">28€</span>
-                
-                </div>
-                <div class="price-duration">60 минути</div>
-                <div class="price-alternative">
-                  <span class="alt-label">90 мин:</span>
-                  <span class="alt-price">40€ </span>
-                </div>
-                <div class="price-online">
-                  <span class="online-label">Онлайн:</span>
-                  <span class="online-price">25€ </span>
-                </div>
+
+              <div class="rate-price-cell">
+                <span class="rate-mobile-label">90 мин.</span>
+                <span class="rate-price-value">45€</span>
               </div>
-              <div class="hr"></div>
-              <div class="spacer"></div>
-              <a class="btn btn-primary" href="/kontakti.html">Заяви час</a>
+
+              <div class="rate-price-cell rate-price-cell--online">
+                <span class="rate-mobile-label">Онлайн</span>
+                <span class="rate-price-value">25€</span>
+              </div>
+
+              <div class="rate-action-cell">
+                <a class="rate-book-btn" href="/kontakti.html">Заяви час</a>
+              </div>
+            </div>
+
+            
+        
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="group-prices">
+      <!-- 3. ГРУПОВИ УРОЦИ -->
+      <section class="rate-section rate-section--white" id="group-prices">
         <div class="container">
-          <div class="section-header">
-            <h2 class="split-title">Групови уроци</h2>
-            <p class="section-subtitle">Малки групи от 3–6 души</p>
+          <div class="rate-section-header">
+            <h2 class="rate-section-title">Групови уроци</h2>
           </div>
-          <div class="grid pricing-grid">
-            <div class="card price-card tinted-blue">
-              <h3>НВО 7 клас – БЕЛ</h3>
-              <p class="muted">Цена за 1 модул (9 занятия): <strong>230€</strong></p>
-              <a href="/predmeti/nvo_kursove.html" class="btn btn-outline">Към курса</a>
+
+          <div class="rate-group-list">
+            <div class="rate-group-item">
+              <div class="rate-group-details">
+                <h3>НВО 7 клас – БЕЛ</h3>
+                <p>Цена за 1 модул (9 занятия)</p>
+              </div>
+              <div class="rate-group-right">
+                <span class="rate-group-price">230€</span>
+                <a href="/predmeti/nvo_kursove.html" class="rate-course-link">Към курса</a>
+              </div>
             </div>
-            <div class="card price-card tinted-green">
-              <h3>НВО 7 клас – Математика</h3>
-              <p class="muted">Цена за 1 модул (9 занятия): <strong>230€ </strong></p>
-              <a href="/predmeti/nvo_kursove.html" class="btn btn-outline">Към курса</a>
+
+            <div class="rate-group-item">
+              <div class="rate-group-details">
+                <h3>НВО 7 клас – Математика</h3>
+                <p>Цена за 1 модул (9 занятия)</p>
+              </div>
+              <div class="rate-group-right">
+                <span class="rate-group-price">230€</span>
+                <a href="/predmeti/nvo_kursove.html" class="rate-course-link">Към курса</a>
+              </div>
             </div>
-            <!-- <div class="card price-card tinted-purple">
-              <h3>Математиката около нас – 6-ти клас</h3>
-              <p class="muted">Цена за модул (9 урока): <strong>230€</strong></p>
-              <a href="/predmeti/math-6.html" class="btn btn-outline">Към курса</a>
-            </div> -->
           </div>
         </div>
       </section>
 
-      <section class="section" id="contest-math">
+      <!-- 4. СЪСТЕЗАТЕЛНА МАТЕМАТИКА
+      <section class="rate-section rate-section--last" id="contest-math">
         <div class="container">
-          <div class="section-header">
-            <h2 class="split-title">Състезателна математика</h2>
-            <p class="section-subtitle">малки групи от 3-5 ученици</p>
+          <div class="rate-section-header">
+            <h2 class="rate-section-title">Състезателна математика</h2>
+            <p class="rate-section-subtitle">Малки групи от 3–5 ученици</p>
           </div>
-          <div class="grid pricing-grid">
-            <div class="card price-card tinted-purple">
-              <h3>3-ти клас</h3>
-              <p class="muted">Цена за модул (9 урока): <strong>255.65€</strong></p>
-              <a href="/predmeti/math-4.html" class="btn btn-outline">Към курса</a>
+
+          <div class="rate-group-list">
+            <div class="rate-group-item">
+              <div class="rate-group-details">
+                <h3>3-ти клас</h3>
+                <p>Цена за модул (9 урока)</p>
+              </div>
+              <div class="rate-group-right">
+                <span class="rate-group-price">255.65€</span>
+                <a href="/predmeti/math-4.html" class="rate-course-link">Към курса</a>
+              </div>
             </div>
-            <div class="card price-card tinted-blue">
-              <h3>4-ти клас</h3>
-              <p class="muted">Цена за модул (9 урока): <strong>255.65€</strong></p>
-              <a href="/predmeti/math-4.html" class="btn btn-outline">Към курса</a>
+
+            <div class="rate-group-item">
+              <div class="rate-group-details">
+                <h3>4-ти клас</h3>
+                <p>Цена за модул (9 урока)</p>
+              </div>
+              <div class="rate-group-right">
+                <span class="rate-group-price">255.65€</span>
+                <a href="/predmeti/math-4.html" class="rate-course-link">Към курса</a>
+              </div>
             </div>
           </div>
         </div>
-      </section>
-
-      
+      </section> -->
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="top">
-          <div class="brand"><span class="brand-logo"></span><span>Учебен център Усмивка</span></div>
-          <div class="nav">
-            <a href="/">Начало</a>
-            <a href="/kursove.html">Курсове</a>
-            <a href="/tsenorazpis.html">Ценоразпис</a>
-            <a href="/maturi.html">Пробни изпити</a>
-            <a href="/uchiteli.html">Преподаватели</a>
-            <a href="/kontakti.html">Контакти</a>
-          </div>
-        </div>
-        <div class="bottom">
-          <div>© <span id="year"></span> Учебен център Усмивка</div>
-          <div class="muted">Образование с отношение</div>
-        </div>
-      </div>
-    </footer>
-
-    <script type="module" src="/src/main.js"></script>
+    {{> footer }}
   </body>
-  </html>
-
-
+</html>

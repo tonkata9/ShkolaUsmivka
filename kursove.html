@@ -1,55 +1,13 @@
 <!doctype html>
 <html lang="bg">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Курсовете на Учебен център Усмивка – индивидуални и групови уроци по математика, БЕЛ, езици, природни науки и изпити." />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5PGXS2HZ72"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5PGXS2HZ72');
-    </script>
-    <link rel="stylesheet" href="/src/style.css" />
-    <title>Курсове – Учебен център Усмивка</title>
+    {{> head
+      title="Курсове – Учебен център Усмивка"
+      description="Курсове предлагани в Учебен център Усмивка"
+    }}
   </head>
   <body>
-    <header class="header">
-      <div class="container navbar">
-        <a class="brand" href="/">
-          <span class="brand-logo"></span>
-           <span>Учебен център Усмивка</span>
-        </a>
-        <nav class="nav" aria-label="Основно меню">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-          <a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <a href="/kontakti.html" class="nav-cta btn btn-primary">Контакти</a>
-        </nav>
-        <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-menu" id="mobileMenu">
-        <div class="container">
-          <a href="/">Начало</a>
-          <a href="/kursove.html">Курсове</a>
-          <a href="/tsenorazpis.html">Ценоразпис</a>
-          <a href="/maturi.html">Пробни изпити</a>
-          <a href="/uchiteli.html">Преподаватели</a>
-          <div class="menu-cta">
-            <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
-          </div>
-        </div>
-      </div>
-    </header>
+   {{> navbar }}
 
     <main>
       <section class="page-hero">
@@ -88,21 +46,22 @@
             <!-- <a class="card tinted-green" href="/predmeti/bel-nvo.html">
               <h3>БЕЛ – НВО 7. клас</h3>
             </a> -->
+             <a class="card tinted-blue" href="/predmeti/4_klas_nvo.html">
+              <h3>Подготовка за НВО след 4. клас</h3>
+            </a>
+        
+            <a class="card tinted-blue" href="/predmeti/de-a1.html">
+              <h3>Ранна подготовка за НВО 5. клас</h3>
+            </a>
+
+            <a class="card tinted-amber" href="/predmeti/en-a1.html">
+              <h3>Ранна подготовка за НВО 6. клас</h3>
+            </a>
+
             <a class="card tinted-blue" href="/predmeti/nvo_kursove.html">
               <h3>Математика и БЕЛ- НВО 7. клас</h3>
             </a>
-            <a class="card tinted-amber" href="/predmeti/en-a1.html">
-              <h3>Английски език – A1</h3>
-            </a>
-            <a class="card tinted-purple" href="/predmeti/en-a2.html">
-              <h3>Английски език – A2</h3>
-            </a>
-            <a class="card tinted-blue" href="/predmeti/de-a1.html">
-              <h3>Немски език – A1</h3>
-            </a>
-            <a class="card tinted-green" href="/predmeti/de-a2.html">
-              <h3>Немски език – A2</h3>
-            </a>
+
             <a class="card tinted-purple" href="/predmeti/math-4.html">
               <h3>Състезателна математика 3 и 4 клас</h3>
             </a>
@@ -125,27 +84,8 @@
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="top">
-          <div class="brand"><span class="brand-logo"></span><span>Учебен център Усмивка</span></div>
-          <div class="nav">
-            <a href="/">Начало</a>
-            <a href="/kursove.html">Курсове</a>
-            <a href="/tsenorazpis.html">Ценоразпис</a>
-            <a href="/maturi.html">Пробни изпити</a>
-            <a href="/uchiteli.html">Преподаватели</a>
-            <a href="/kontakti.html">Контакти</a>
-          </div>
-        </div>
-        <div class="bottom">
-          <div>© <span id="year"></span> Учебен център Усмивка</div>
-          <div class="muted">Образование с отношение</div>
-        </div>
-      </div>
-    </footer>
+        {{> footer }}
 
-    <script type="module" src="/src/main.js"></script>
   </body>
   </html>
 

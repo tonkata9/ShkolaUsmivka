@@ -1,0 +1,556 @@
+/* =========================================
+   HOMEPAGE – EDITORIAL ACADEMY DESIGN
+   ========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap");
+
+.home-page {
+  --font-display: "Lora", Georgia, "Times New Roman", serif;
+}
+
+/* Section Kicker – пропорционална редакционна рубрика */
+.home-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(1rem, 1.35vw, 1.15rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  margin-bottom: 18px;
+  line-height: 1.2;
+}
+
+.home-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 3px;
+  background: var(--color-accent);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+/* 1. HERO SECTION */
+.home-hero {
+  padding: 68px 0 64px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.home-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.home-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  margin: 0 0 20px;
+  color: var(--color-text);
+}
+
+.home-hero-title span {
+  color: var(--color-primary);
+  border-bottom: 3px solid var(--color-accent);
+  padding-bottom: 2px;
+}
+
+.home-hero-lead {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-muted);
+  margin: 0 0 28px;
+  max-width: 56ch;
+}
+
+.home-hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.home-hero-media img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: var(--shadow-1);
+  object-fit: cover;
+}
+
+/* 2. ABOUT & MISSION (Секция „За нас“ и „Нашата цел“) */
+.home-story {
+  padding: 104px 0;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.home-about-row {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 56px;
+  align-items: start;
+  padding-bottom: 76px;
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.home-about-lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.1vw, 2.45rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.home-about-text {
+  margin: 0;
+  font-size: 1.28rem;
+  line-height: 1.78;
+  color: var(--color-text);
+}
+
+.home-mission-row {
+  padding-top: 76px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.home-mission-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 4vw, 3.2rem);
+  line-height: 1.12;
+  color: var(--color-primary);
+  margin: 0 0 22px;
+}
+
+.home-mission-subtitle {
+  margin: 0;
+  font-size: 1.32rem;
+  line-height: 1.65;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.home-mission-text {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.78;
+  color: var(--color-text);
+}
+
+/* 3. FORMATS SECTION (Нашите уроци – Формат за всяка цел) */
+.home-formats {
+  padding: 84px 0;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.home-formats-head {
+  max-width: 680px;
+  margin-bottom: 48px;
+}
+
+.home-formats-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
+  margin: 0 0 14px;
+  color: var(--color-text);
+}
+
+.home-formats-head p {
+  margin: 0;
+  font-size: var(--text-lg);
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.home-formats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--color-border-strong);
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.home-format-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 32px 28px;
+  border-right: 1px solid var(--color-border);
+}
+
+.home-format-item:first-child {
+  padding-left: 0;
+}
+
+.home-format-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.home-format-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: 14px;
+}
+
+.home-format-item h3 {
+  font-size: 1.35rem;
+  margin: 0 0 10px;
+  color: var(--color-text);
+}
+
+.home-format-item p {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.home-format-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.home-format-link:hover {
+  color: var(--color-primary-hover);
+}
+
+/* 4. WHAT WE OFFER (Какво предлагаме – редакционен списък без таблица) */
+.home-offerings {
+  padding: 104px 0;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.home-offerings-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.home-offerings-intro h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.3rem, 3.8vw, 3.15rem);
+  line-height: 1.12;
+  margin: 0 0 22px;
+  color: var(--color-text);
+}
+
+.home-offerings-intro p {
+  margin: 0 0 34px;
+  font-size: 1.24rem;
+  line-height: 1.76;
+  color: var(--color-text);
+}
+
+.home-offerings-stream {
+  border-top: 2px solid var(--color-text);
+}
+
+.home-stream-item {
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 8px;
+  border-bottom: 1px solid var(--color-border-strong);
+  transition: padding-left 0.18s ease, background-color 0.18s ease;
+}
+
+.home-stream-item:hover {
+  padding-left: 16px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.home-stream-num {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.home-stream-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: var(--color-text);
+  transition: color 0.18s ease;
+}
+
+.home-stream-item:hover .home-stream-body h3 {
+  color: var(--color-primary);
+}
+
+.home-stream-body p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+.home-stream-arrow {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  transition: transform 0.18s ease;
+}
+
+.home-stream-item:hover .home-stream-arrow {
+  transform: translateX(5px);
+}
+
+/* 5. LOCATIONS DIRECTORY (Трите локации в София) */
+.home-locations {
+  padding: 80px 0;
+  background: var(--color-surface);
+}
+
+.home-locations-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.home-locations-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  margin: 0;
+}
+
+.home-locations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.home-location-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 24px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.home-location-card:hover {
+  border-color: var(--color-primary);
+}
+
+.home-location-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-text);
+  margin: 0 0 8px;
+}
+
+.home-location-address {
+  margin: 0 0 22px;
+  font-size: var(--text-base);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+.home-location-link {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.home-location-link:hover {
+  color: var(--color-primary-hover);
+}
+
+/* 6. FINAL CTA */
+.home-cta-section {
+  padding: 0 0 84px;
+  background: var(--color-surface);
+}
+
+.home-cta-box {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 52px 32px;
+  text-align: center;
+}
+
+.home-cta-box h2 {
+  font-family: var(--font-display);
+  color: #ffffff;
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  margin: 0 0 12px;
+}
+
+.home-cta-box p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--text-lg);
+  max-width: 540px;
+  margin: 0 auto 26px;
+}
+
+.home-cta-box .btn-primary {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--color-primary);
+  padding: 14px 28px;
+}
+
+.home-cta-box .btn-primary:hover {
+  background: var(--color-primary-soft);
+  border-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+/* =========================================
+   TABLET & MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .home-hero-grid,
+  .home-about-row,
+  .home-mission-row,
+  .home-offerings-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .home-hero-media {
+    max-width: 620px;
+  }
+
+  .home-formats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-format-item {
+    padding: 26px 0;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .home-format-item:last-child {
+    border-bottom: none;
+  }
+
+  .home-locations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-locations-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 680px) {
+  .home-kicker {
+    font-size: 0.95rem;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .home-kicker::before {
+    width: 22px;
+    height: 2.5px;
+  }
+
+  .home-hero {
+    padding: 40px 0 44px;
+  }
+
+  .home-hero-lead {
+    font-size: var(--text-base);
+  }
+
+  .home-hero-actions {
+    flex-direction: column;
+  }
+
+  .home-hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .home-story,
+  .home-offerings {
+    padding: 64px 0;
+  }
+
+  .home-formats,
+  .home-locations {
+    padding: 52px 0;
+  }
+
+  .home-about-row {
+    padding-bottom: 44px;
+  }
+
+  .home-mission-row {
+    padding-top: 44px;
+  }
+
+  .home-about-text,
+  .home-mission-subtitle,
+  .home-mission-text,
+  .home-offerings-intro p {
+    font-size: 1.125rem;
+  }
+
+  .home-stream-item {
+    grid-template-columns: 36px 1fr auto;
+    padding: 16px 4px;
+  }
+
+  .home-stream-item:hover {
+    padding-left: 8px;
+  }
+
+  .home-stream-body h3 {
+    font-size: 1.25rem;
+  }
+
+  .home-cta-section {
+    padding: 0 0 110px;
+  }
+
+  .home-cta-box {
+    padding: 38px 20px;
+  }
+
+  .home-cta-box .btn-primary {
+    width: 100%;
+    justify-content: center;
+  }
+}

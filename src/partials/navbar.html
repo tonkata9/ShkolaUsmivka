@@ -1,0 +1,81 @@
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="/">
+      <span class="brand-logo"></span>
+      <span>Учебен център Усмивка</span>
+    </a>
+
+    <nav class="nav" aria-label="Основно меню">
+      <a href="/" data-nav="home">Начало</a>
+
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-btn" type="button" aria-expanded="false">
+          Курсове
+          <span class="dropdown-arrow">⌄</span>
+        </button>
+
+        <div class="nav-dropdown-menu">
+          <a href="/predmeti/individual_courses.html">Индивидуални уроци</a>
+          <a href="/predmeti/group_courses.html">Групови уроци по БЕЛ и математика</a>
+          <a href="/predmeti/avtorski_kursove.html">Авторски курсове и школи</a>
+          <a href="/predmeti/nvo_kursove.html">Подготовка за НВО след 7. клас</a>
+        </div>
+      </div>
+
+      <a href="/tsenorazpis.html" data-nav="pricing">Ценоразпис</a>
+      <a href="/maturi.html" data-nav="maturi">Пробни изпити</a>
+      <a href="/uchiteli.html" data-nav="teachers">Преподаватели</a>
+      <a href="/kontakti.html" class="nav-cta btn btn-primary" data-nav="contact">Контакти</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Отвори меню" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Мобилно меню -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="container">
+      <a href="/">Начало</a>
+
+      <div class="nav-dropdown" id="mobileCoursesDropdown">
+        <button class="nav-dropdown-btn" type="button" aria-expanded="false">
+          <span>Курсове</span>
+          <span class="dropdown-arrow">⌄</span>
+        </button>
+
+        <div class="nav-dropdown-menu">
+          <a href="/predmeti/individual_courses.html">Индивидуални уроци</a>
+          <a href="/predmeti/group_courses.html">Групови уроци по БЕЛ и математика</a>
+          <a href="/predmeti/specialni_kursove.html">Специализирани курсове</a>
+          <a href="/predmeti/nvo_kursove.html">Подготовка за НВО след 7. клас</a>
+        </div>
+      </div>
+
+      <a href="/tsenorazpis.html">Ценоразпис</a>
+      <a href="/maturi.html">Пробни изпити</a>
+      <a href="/uchiteli.html">Преподаватели</a>
+
+      <div class="menu-cta">
+        <a href="/kontakti.html" class="btn btn-primary" style="width:100%; justify-content:center;">Свържете се с нас</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const mobileDropdown = document.getElementById("mobileCoursesDropdown");
+    if (mobileDropdown) {
+      const btn = mobileDropdown.querySelector(".nav-dropdown-btn");
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const isOpen = mobileDropdown.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
+  });
+</script>

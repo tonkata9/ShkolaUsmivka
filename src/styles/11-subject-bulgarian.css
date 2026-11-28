@@ -1,0 +1,574 @@
+/* =========================================
+   BULGARIAN LANGUAGE & LITERATURE – RULED NOTEBOOK & LITERARY EDITION
+   ========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap");
+
+.bg-lang-page {
+  --font-display: "Cormorant Garamond", "Lora", Georgia, serif;
+  --font-serif: "Lora", Georgia, serif;
+
+  --bel-paper: #faf7f2;
+  --bel-card-bg: #fffdf9;
+  --bel-ink: #2a161d;
+  --bel-ink-soft: #574149;
+  --bel-burgundy: #8b2635;
+  --bel-burgundy-soft: rgba(139, 38, 53, 0.08);
+  --bel-gold: #a86f28;
+  --bel-rule: rgba(42, 22, 29, 0.14);
+  --bel-rule-strong: rgba(42, 22, 29, 0.28);
+
+  background-color: var(--bel-paper);
+  /* Хоризонтални редове като в учебна тетрадка с широки редове */
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    rgba(139, 38, 53, 0.085) 31px,
+    rgba(139, 38, 53, 0.085) 32px
+  );
+  background-position: 0 12px;
+  color: var(--bel-ink);
+}
+
+/* =========================================
+   1. HERO С ПЛАВАЩИ КИРИЛСКИ БУКВИ
+   ========================================= */
+
+.bel-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 58px 0 52px;
+  border-bottom: 2px solid var(--bel-ink);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 253, 249, 0.88) 0%,
+    rgba(250, 247, 242, 0.5) 100%
+  );
+}
+
+.bel-hero-container {
+  position: relative;
+}
+
+.bel-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+
+.bel-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--bel-burgundy);
+  margin-bottom: 12px;
+}
+
+.bel-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 22px;
+  height: 1.5px;
+  background: var(--bel-burgundy);
+}
+
+.bel-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 5.2vw, 4.35rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+  color: var(--bel-ink);
+}
+
+.bel-hero-subtitle {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-weight: 600;
+  color: var(--bel-ink-soft);
+  padding-top: 12px;
+  border-top: 1px solid var(--bel-rule-strong);
+}
+
+/* Плаващи кирилски типографски плочки горе вдясно (за фон) */
+.bel-floating-letters {
+  position: absolute;
+  top: -16px;
+  right: 0;
+  width: 390px;
+  height: 220px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.bel-letter-tile {
+  position: absolute;
+  width: 70px;
+  height: 76px;
+  background: rgba(255, 253, 249, 0.78);
+  border: 1.5px solid rgba(42, 22, 29, 0.22);
+  border-radius: 4px;
+  box-shadow: 0 6px 16px rgba(42, 22, 29, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.6;
+}
+
+.bel-letter-tile::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(139, 38, 53, 0.14);
+  border-radius: 2px;
+}
+
+.bel-letter-char {
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--bel-burgundy);
+}
+
+.bel-letter-tile--1 {
+  top: 6px;
+  right: 255px;
+  transform: rotate(-8deg);
+}
+
+.bel-letter-tile--2 {
+  top: 2px;
+  right: 130px;
+  transform: rotate(5deg);
+  opacity: 0.74;
+}
+
+.bel-letter-tile--3 {
+  top: 24px;
+  right: 16px;
+  transform: rotate(-6deg);
+}
+
+.bel-letter-tile--4 {
+  top: 108px;
+  right: 194px;
+  transform: rotate(7deg);
+  opacity: 0.5;
+}
+
+.bel-letter-tile--5 {
+  top: 116px;
+  right: 70px;
+  transform: rotate(-5deg);
+  opacity: 0.66;
+}
+
+/* =========================================
+   2. ЗА КУРСА + SIDEBAR КАРТОН
+   ========================================= */
+
+.bel-section {
+  padding: 64px 0 76px;
+}
+
+.bel-overview {
+  display: grid;
+  grid-template-columns: 1.48fr 0.72fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.bel-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin: 0 0 18px;
+  color: var(--bel-ink);
+}
+
+.bel-lead-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.35vw, 1.16rem);
+  line-height: 1.78;
+  color: var(--bel-ink);
+  margin: 0 0 36px;
+  padding: 20px 24px;
+  background: rgba(255, 253, 249, 0.92);
+  border-left: 3px solid var(--bel-burgundy);
+  border-top: 1px solid var(--bel-rule);
+  border-bottom: 1px solid var(--bel-rule);
+}
+
+/* 4-те акцента на курса в 2x2 книжна решетка */
+.bel-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.bel-feature-card {
+  background: rgba(255, 253, 249, 0.95);
+  border: 1px solid var(--bel-rule-strong);
+  border-top: 3px solid var(--bel-burgundy);
+  border-radius: 4px;
+  padding: 24px 24px 22px;
+  box-shadow: 0 3px 12px rgba(42, 22, 29, 0.04);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.bel-feature-card:hover {
+  border-color: var(--bel-burgundy);
+  transform: translateY(-2px);
+}
+
+.bel-feature-card h4 {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: var(--bel-ink);
+}
+
+.bel-feature-card p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.66;
+  color: var(--bel-ink-soft);
+}
+
+/* Sticky Sidebar Картон */
+.bel-sidebar {
+  position: sticky;
+  top: 94px;
+}
+
+.bel-index-card {
+  background: var(--bel-card-bg);
+  border: 1.5px solid var(--bel-ink);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 rgba(42, 22, 29, 0.14);
+}
+
+.bel-index-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background: var(--bel-ink);
+  color: #fffdf9;
+}
+
+.bel-index-card h4 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fffdf9;
+}
+
+.bel-index-code {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13px;
+  color: #e6b877;
+}
+
+.bel-index-card-body {
+  padding: 22px 24px 26px;
+}
+
+.bel-format-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.bel-format-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--bel-rule-strong);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--bel-ink);
+}
+
+.bel-format-list li:last-child {
+  border-bottom: none;
+}
+
+.bel-format-bullet {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--bel-burgundy);
+  flex-shrink: 0;
+}
+
+.bel-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--bel-burgundy);
+  color: #ffffff;
+  border: 1.5px solid var(--bel-burgundy);
+  border-radius: 3px;
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.bel-cta-btn:hover {
+  background: var(--bel-ink);
+  border-color: var(--bel-ink);
+  color: #ffffff;
+}
+
+/* =========================================
+   3. ОСНОВНИ КОМПОНЕНТИ НА КУРСА (ТЪМНА КНИЖНА ЛЕНТА)
+   ========================================= */
+
+.bel-components {
+  padding: 72px 0 80px;
+  background-color: var(--bel-ink);
+  color: #faf7f2;
+  border-top: 2px solid var(--bel-ink);
+  border-bottom: 2px solid var(--bel-ink);
+}
+
+.bel-components .bel-kicker {
+  color: #e6b877;
+}
+
+.bel-components .bel-kicker::before {
+  background: #e6b877;
+}
+
+.bel-components .bel-section-heading {
+  color: #fffdf9;
+  margin-bottom: 36px;
+}
+
+.bel-components-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid rgba(255, 253, 249, 0.22);
+  border-bottom: 1px solid rgba(255, 253, 249, 0.22);
+}
+
+.bel-component-item {
+  padding: 30px 28px;
+  border-bottom: 1px solid rgba(255, 253, 249, 0.18);
+}
+
+.bel-component-item:nth-child(odd) {
+  border-right: 1px solid rgba(255, 253, 249, 0.18);
+  padding-left: 0;
+}
+
+.bel-component-item:nth-child(even) {
+  padding-right: 0;
+}
+
+.bel-component-item:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.bel-component-num {
+  display: block;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #e6b877;
+  margin-bottom: 12px;
+}
+
+.bel-component-item h4 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #fffdf9;
+}
+
+.bel-component-item p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: rgba(250, 247, 242, 0.84);
+}
+
+/* =========================================
+   4. ЗА КОГО Е ПОДХОДЯЩ КУРСЪТ?
+   ========================================= */
+
+.bel-audience {
+  padding: 72px 0 88px;
+}
+
+.bel-audience .bel-section-heading {
+  margin-bottom: 36px;
+}
+
+.bel-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.bel-audience-card {
+  background: rgba(255, 253, 249, 0.95);
+  border: 1px solid var(--bel-rule-strong);
+  border-left: 4px solid var(--bel-gold);
+  border-radius: 4px;
+  padding: 26px 26px;
+  box-shadow: 0 3px 12px rgba(42, 22, 29, 0.04);
+}
+
+.bel-audience-card h4 {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: var(--bel-ink);
+}
+
+.bel-audience-card p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.66;
+  color: var(--bel-ink-soft);
+}
+
+/* =========================================
+   TABLET & MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 960px) {
+  .bel-overview {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .bel-sidebar {
+    position: static;
+  }
+
+  .bel-floating-letters {
+    width: 260px;
+    opacity: 0.65;
+  }
+
+  .bel-letter-tile--1,
+  .bel-letter-tile--4 {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .bel-hero {
+    padding: 38px 0 36px;
+  }
+
+  .bel-floating-letters {
+    width: 160px;
+    height: 145px;
+    top: -10px;
+    opacity: 0.45;
+  }
+
+  .bel-letter-tile {
+    width: 54px;
+    height: 60px;
+  }
+
+  .bel-letter-char {
+    font-size: 1.6rem;
+  }
+
+  .bel-letter-tile--2 {
+    top: 4px;
+    right: 72px;
+  }
+
+  .bel-letter-tile--3 {
+    top: 14px;
+    right: 4px;
+  }
+
+  .bel-letter-tile--5 {
+    top: 82px;
+    right: 32px;
+  }
+
+  .bel-section,
+  .bel-components,
+  .bel-audience {
+    padding: 48px 0;
+  }
+
+  .bel-audience {
+    padding-bottom: 64px;
+  }
+
+  .bel-lead-text {
+    font-size: var(--text-base);
+    padding: 16px 18px;
+    margin-bottom: 26px;
+  }
+
+  .bel-features-grid,
+  .bel-components-grid,
+  .bel-audience-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .bel-components-grid {
+    gap: 0;
+  }
+
+  .bel-component-item {
+    padding: 24px 0;
+  }
+
+  .bel-component-item:nth-child(odd) {
+    border-right: none;
+  }
+
+  .bel-component-item:nth-last-child(-n + 2) {
+    border-bottom: 1px solid rgba(255, 253, 249, 0.18);
+  }
+
+  .bel-component-item:last-child {
+    border-bottom: none;
+  }
+
+  .bel-feature-card,
+  .bel-audience-card {
+    padding: 22px 20px;
+  }
+
+  .bel-index-card-header,
+  .bel-index-card-body {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
