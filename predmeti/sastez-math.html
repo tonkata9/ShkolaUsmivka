@@ -2,138 +2,218 @@
 <html lang="bg">
   <head>
     {{> head
-      title="Състезателна математика – Учебен център Усмивка"
-      description="Състезателна математика – подготовка за олимпиади, турнири и математически състезания."
+      title="Състезателна математика 1–7 клас – Индивидуални уроци"
+      description="Индивидуални уроци по състезателна математика за ученици от 1 до 7 клас – подготовка за олимпиади, турнири и математически състезания."
     }}
   </head>
-  <body>
+  <body class="smath-page">
     {{> navbar }}
-    
+
     <main>
-      <section class="page-hero">
-        <div class="container">
-          <span class="badge-little">Индивидуална състезателна подготовка</span>
-          <h1 class="section-title">Състезателна математика</h1>
-          <p class="section-subtitle">Развиваме математически таланти за олимпиади и турнири</p>
+      <!-- 1. HERO -->
+      <section class="smath-hero">
+        <div class="container smath-hero-grid">
+          <div>
+            <span class="smath-kicker">Индивидуална състезателна подготовка</span>
+            <h1 class="smath-hero-title">Състезателна математика 1–7 клас</h1>
+            <p class="smath-hero-subtitle">Развиваме математически таланти за олимпиади и турнири</p>
+          </div>
+
+          <!-- Геометрично доказателство без думи – Сюенту (лаптоп и таблет; скрито на телефон) -->
+          <div class="smath-hero-figure" aria-hidden="true">
+            <svg class="smath-proof-svg" viewBox="20 20 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Описан външен помощен квадрат (a + b)² като фин чертожен пунктир -->
+              <rect
+                x="45"
+                y="45"
+                width="150"
+                height="150"
+                stroke="#28182b"
+                stroke-opacity="0.22"
+                stroke-width="1.15"
+                stroke-dasharray="4 4"
+              />
+
+              <!-- Помощни оразмерителни дъги в ъглите -->
+              <path d="M 45 63 A 18 18 0 0 0 63 45" stroke="#b5731c" stroke-opacity="0.45" stroke-width="1" />
+              <path d="M 177 45 A 18 18 0 0 0 195 63" stroke="#b5731c" stroke-opacity="0.45" stroke-width="1" />
+              <path d="M 195 177 A 18 18 0 0 0 177 195" stroke="#b5731c" stroke-opacity="0.45" stroke-width="1" />
+              <path d="M 63 195 A 18 18 0 0 0 45 177" stroke="#b5731c" stroke-opacity="0.45" stroke-width="1" />
+
+              <!-- 4 еднакви правоъгълни триъгълника (катети a = 45, b = 105; хипотенуза c) -->
+              <g stroke="#28182b" stroke-width="1.5" stroke-linejoin="round">
+                <!-- Горен триъгълник -->
+                <polygon points="90,45 195,45 195,90" fill="rgba(40, 24, 43, 0.045)" />
+                <!-- Десен триъгълник -->
+                <polygon points="195,90 195,195 150,195" fill="rgba(181, 115, 28, 0.11)" />
+                <!-- Долен триъгълник -->
+                <polygon points="150,195 45,195 45,150" fill="rgba(40, 24, 43, 0.045)" />
+                <!-- Ляв триъгълник -->
+                <polygon points="45,150 45,45 90,45" fill="rgba(181, 115, 28, 0.11)" />
+              </g>
+
+              <!-- Знаци за прав ъгъл във външните върхове на триъгълниците -->
+              <g stroke="#28182b" stroke-opacity="0.55" stroke-width="1.15" stroke-linejoin="round">
+                <polyline points="186,45 186,54 195,54" />
+                <polyline points="195,186 186,186 186,195" />
+                <polyline points="54,195 54,186 45,186" />
+                <polyline points="45,54 54,54 54,45" />
+              </g>
+
+              <!-- Наклоненият квадрат c² (контур от четирите хипотенузи в месинг) -->
+              <polygon
+                points="90,45 195,90 150,195 45,150"
+                fill="none"
+                stroke="#b5731c"
+                stroke-width="2.1"
+                stroke-linejoin="round"
+              />
+
+              <!-- Вътрешният централен квадрат (b − a)² в градинско зелено -->
+              <polygon
+                points="90,90 150,90 150,150 90,150"
+                fill="rgba(59, 99, 84, 0.16)"
+                stroke="#3b6354"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+              />
+
+              <!-- Фини диагонали във вътрешния квадрат -->
+              <g stroke="#3b6354" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2.5 2.5">
+                <line x1="90" y1="90" x2="150" y2="150" />
+                <line x1="150" y1="90" x2="90" y2="150" />
+              </g>
+
+              <!-- Върхове на наклонения квадрат (месингови акценти) -->
+              <g fill="#b5731c" stroke="#fdfbf7" stroke-width="1.1">
+                <circle cx="90" cy="45" r="3.4" />
+                <circle cx="195" cy="90" r="3.4" />
+                <circle cx="150" cy="195" r="3.4" />
+                <circle cx="45" cy="150" r="3.4" />
+              </g>
+
+              <!-- Върхове на вътрешния квадрат и център -->
+              <g fill="#3b6354">
+                <circle cx="90" cy="90" r="2.4" />
+                <circle cx="150" cy="90" r="2.4" />
+                <circle cx="150" cy="150" r="2.4" />
+                <circle cx="90" cy="150" r="2.4" />
+              </g>
+              <circle cx="120" cy="120" r="2.6" fill="#28182b" />
+            </svg>
+          </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 2. ЗА КУРСА + SIDEBAR -->
+      <section class="smath-section">
         <div class="container">
-          <div class="course-overview">
-            <div class="course-main">
-              <h2>За курса</h2>
-              <p class="course-description">
-                Индивидуалните уроци по състезателна математика в учебен център "Усмивка" от 1. до 4. клас са насочени към развиване на математически таланти и подготовка им за участие в олимпиади, турнири и математически състезания. Обучението покрива всички основни типове състезателни задачи, като преди важните състезания се акцентира на задачи от предстоящото състезание.  Състезателната математика развива логическо мислене и творчески подход към математическите проблеми.
+          <div class="smath-overview">
+            <div>
+              <h2 class="smath-section-heading">За курса</h2>
+              <p class="smath-lead-text">
+                Индивидуалните уроци по състезателна математика в учебен център "Усмивка" от 1. до 7. клас са насочени към развиване на математически таланти и подготовка им за участие в олимпиади, турнири и математически състезания. Обучението покрива всички основни типове състезателни задачи, като преди важните състезания се акцентира на задачи от предстоящото състезание. Състезателната математика развива логическо мислене и творчески подход към математическите проблеми.
               </p>
-              
-              <div class="course-features">
-                <div class="feature-item">
-                  <div class="feature-icon">🏆</div>
-                  <div>
-                    <h4>Задачи от олимпиади</h4>
-                    <p>Решаване на задачи от национални и международни олимпиади</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🧩</div>
-                  <div>
-                    <h4>Нестандартни задачи</h4>
-                    <p>Развиване на творческо мислене и нестандартни подходи</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">⚡</div>
-                  <div>
-                    <h4>Бързо решаване</h4>
-                    <p>Техники за бързо и ефективно решаване на състезателни задачи</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🧠</div>
-                  <div>
-                    <h4>Стратегии</h4>
-                    <p>Развиване на стратегическо мислене и планиране на решенията</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">📞</div>
-                  <div>
-                    <h4>Редовна връзка с родителя</h4>
-                    <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
-                  </div>
-                </div>
+
+              <div class="smath-pillars">
+                <article class="smath-pillar">
+                  <h4>Задачи от олимпиади</h4>
+                  <p>Решаване на задачи от национални и международни олимпиади</p>
+                </article>
+
+                <article class="smath-pillar">
+                  <h4>Нестандартни задачи</h4>
+                  <p>Развиване на творческо мислене и нестандартни подходи</p>
+                </article>
+
+                <article class="smath-pillar">
+                  <h4>Бързо решаване</h4>
+                  <p>Техники за бързо и ефективно решаване на състезателни задачи</p>
+                </article>
+
+                <article class="smath-pillar">
+                  <h4>Стратегии</h4>
+                  <p>Развиване на стратегическо мислене и планиране на решенията</p>
+                </article>
+              </div>
+
+              <div class="smath-parent-note">
+                <h4>Редовна връзка с родителя</h4>
+                <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
               </div>
             </div>
-            
-           <div class="course-sidebar">
-              <div class="price-card">
-                <h3>Цени</h3>
-                <div class="price-option">
-                  <div class="price-amount">25€ (48.90 лв)</div>
-                  <div class="price-duration">за 60 минути</div>
+
+            <aside class="smath-sidebar">
+              <div class="smath-index-card">
+                <div class="smath-index-card-header">
+                  <h4>Формат на занятията</h4>
+                  <span class="smath-index-code">1 – 7 кл.</span>
                 </div>
-                <div class="price-option">
-                  <div class="price-amount">35€ (68.45 лв)</div>
-                  <div class="price-duration">за 90 минути</div>
+
+                <div class="smath-index-card-body">
+                  <ul class="smath-format-list">
+                    <li>В центровете ни</li>
+                    <li>Онлайн</li>
+                    <li>В дома на ученика (по договаряне)</li>
+                  </ul>
+
+                  <div class="smath-card-actions">
+                    <a class="smath-cta-btn" href="/kontakti.html">Запиши се</a>
+                    <a class="smath-pricing-btn" href="/tsenorazpis.html#individual-prices">Виж ценоразпис</a>
+                  </div>
                 </div>
-           
-                <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
               </div>
-              
-              <div class="info-card">
-                <h4>Формат на занятията</h4>
-                <ul>
-                  <li>В центровете ни</li>
-                  <li>Онлайн</li>
-                  <li>В дома на ученика (по договаряне)</li>
-                </ul>
-              </div>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 3. ОБЕДИНЕНА СЕКЦИЯ: КОМПОНЕНТИ + ЗА КОГО Е ПОДХОДЯЩ -->
+      <section class="smath-dual-section">
         <div class="container">
-          <h2 class="section-title">Основни компоненти на курса</h2>
-          <div class="methodology-grid">
-            <div class="methodology-item">
-              <h4>Математически понятия</h4>
-              <p>Изучаване на нови математически концепции</p>
-            </div>
-            <div class="methodology-item">
-              <h4>Практически задачи</h4>
-              <p>Решаване на множество състезателни задачи</p>
-            </div>
-            <div class="methodology-item">
-              <h4>Състезателни симулации</h4>
-              <p>Редовни тестове под формата на математически състезания</p>
-            </div>
-         
-          </div>
-        </div>
-      </section>
+          <div class="smath-dual-grid">
+            <div class="smath-comp-panel">
+              <span class="smath-kicker">Методика</span>
+              <h2>Основни компоненти на курса</h2>
 
-      <section class="section">
-        <div class="container">
-          <h2 class="section-title">За кого е подходящ курсът?</h2>
-          <div class="target-audience">
-            <div class="audience-group">
-              <h4>Талантливи ученици</h4>
-              <p>За ученици с природен математически талант и интерес</p>
+              <div class="smath-comp-list">
+                <div class="smath-comp-row">
+                  <h4>Математически понятия</h4>
+                  <p>Изучаване на нови математически концепции</p>
+                </div>
+
+                <div class="smath-comp-row">
+                  <h4>Практически задачи</h4>
+                  <p>Решаване на множество състезателни задачи</p>
+                </div>
+
+                <div class="smath-comp-row">
+                  <h4>Състезателни симулации</h4>
+                  <p>Редовни тестове под формата на математически състезания</p>
+                </div>
+              </div>
             </div>
-            <div class="audience-group">
-              <h4>Състезателни участници</h4>
-              <p>За ученици, които искат да участват в състезания</p>
-            </div>
-            <div class="audience-group">
-              <h4>Мотивирани ученици</h4>
-              <p>За тези, които искат да надградят математическите си умения</p>
+
+            <div class="smath-aud-panel">
+              <span class="smath-kicker">Профил на учениците</span>
+              <h2>За кого е подходящ курсът?</h2>
+
+              <div class="smath-aud-list">
+                <div class="smath-aud-row">
+                  <h4>Талантливи ученици</h4>
+                  <p>За ученици с природен математически талант и интерес</p>
+                </div>
+
+                <div class="smath-aud-row">
+                  <h4>Състезателни участници</h4>
+                  <p>За ученици, които искат да участват в състезания</p>
+                </div>
+
+                <div class="smath-aud-row">
+                  <h4>Мотивирани ученици</h4>
+                  <p>За тези, които искат да надградят математическите си умения</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

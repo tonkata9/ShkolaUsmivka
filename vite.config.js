@@ -24,9 +24,10 @@ export default defineConfig({
 
         // Predmeti pages
         '4-klas-nvo': resolve(__dirname, 'predmeti/4_klas_nvo.html'),
+        '5-klas-bel-mat': resolve(__dirname, 'predmeti/5_klas_bel_mat.html'),
+        '6-klas-bel-mat': resolve(__dirname, 'predmeti/6_klas_bel_mat.html'),
         angliiski: resolve(__dirname, 'predmeti/angliiski.html'),
         bel: resolve(__dirname, 'predmeti/bel.html'),
-        fizika: resolve(__dirname, 'predmeti/fizika.html'),
         'foreign-languages': resolve(__dirname, 'predmeti/foreign-languages.html'),
         'group-courses': resolve(__dirname, 'predmeti/group_courses.html'),
         grupi: resolve(__dirname, 'predmeti/grupi.html'),

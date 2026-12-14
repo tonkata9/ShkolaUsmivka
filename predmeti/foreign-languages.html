@@ -6,110 +6,199 @@
       description="Индивидуални уроци по чужди езици – немски, руски, испански и английски език с фокус върху комуникация."
     }}
   </head>
-  <body>
+  <body class="lang-page">
     {{> navbar }}
 
     <main>
-      <section class="page-hero">
-        <div class="container">
-          <h1 class="section-title">Чужди езици</h1>
-          <p class="section-subtitle">Отваряме врати към световните езици и култури</p>
-        </div>
-      </section>
+      <section class="lang-hero">
+        <div class="container lang-hero-container">
+          <div class="lang-hero-inner">
+            <span class="lang-kicker">Индивидуални уроци · Учебен център „Усмивка“</span>
+            <h1 class="lang-hero-title">Чужди езици</h1>
+            <p class="lang-hero-subtitle">Отваряме врати към световните езици и култури</p>
+          </div>
 
-      <section class="section">
-        <div class="container">
-          <div class="course-overview">
-            <div class="course-main">
-              <h2>За курса</h2>
-              <p class="course-description">
-                Индивидуалните уроци по чужди езици в учебен център "Усмивка" са насочени към развиване на всички езикови умения с фокус върху комуникация и практическо приложение. Нашият подход включва систематично изучаване на граматиката, разширяване на речника и развиване на увереност при говорене.
-              </p>
-
-              <div class="course-features">
-                <div class="feature-item">
-                  <div class="feature-icon">🇬🇧</div>
-                  <div>
-                    <h4><a href="/predmeti/angliiski.html" class="feature-link">Английски език</a></h4>
-                    <p>От A1 до C1, подготовка за международни сертификати, FCE, CAE, IELTS и разговорен английски</p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon">🇩🇪</div>
-                  <div>
-                    <h4><a href="/predmeti/nemski.html" class="feature-link">Немски език</a></h4>
-                    <p>Нива A1-B1, комуникативни умения, граматика и практически задачи за уверена употреба</p>
-                  </div>
-                </div>
-
-                <!-- <div class="feature-item">
-                  <div class="feature-icon">🇷🇺</div>
-                  <div>
-                    <h4><a href="/predmeti/ruski.html" class="feature-link">Руски език</a></h4>
-                    <p>Нива А1–B1, фокус върху граматика и разговорен руски</p>
-                  </div>
-                </div> -->
-
-                <div class="feature-item">
-                  <div class="feature-icon">🇪🇸</div>
-                  <div>
-                    <h4><a href="/predmeti/ispanski.html" class="feature-link">Испански език</a></h4>
-                    <p>Нива A1–B1, развиване на комуникативни умения, граматика и опознаване на испанската култура чрез практически задачи</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="course-sidebar">
-              <div class="price-card">
-                <h3>Цени</h3>
-                <div class="price-option">
-                  <div class="price-amount">23€ (44.98 лв)</div>
-                  <div class="price-duration">за 60 минути</div>
-                </div>
-                <div class="price-option">
-                  <div class="price-amount">34.5€ (67.48 лв)</div>
-                  <div class="price-duration">за 90 минути</div>
-                </div>
-
-                <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
-              </div>
-
-              <div class="info-card">
-                <h4>Формат на занятията</h4>
-                <ul>
-                  <li>В центровете ни</li>
-                  <li>Онлайн</li>
-                  <li>В дома на ученика (по договаряне)</li>
-                </ul>
-              </div>
-            </div>
+          <!-- Плаващи думи на различни езици горе вдясно -->
+          <div class="lang-floating-words" aria-hidden="true">
+            <span class="lang-word lang-word--1">Hello</span>
+            <span class="lang-word lang-word--2">Guten Tag</span>
+            <span class="lang-word lang-word--3">Hola</span>
+            <span class="lang-word lang-word--4">Welcome</span>
+            <span class="lang-word lang-word--5">Willkommen</span>
+            <span class="lang-word lang-word--6">Gracias</span>
+            <span class="lang-word lang-word--7">Speak</span>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="lang-section">
         <div class="container">
-          <h2 class="section-title">Нива на обучение</h2>
-          <div class="methodology-grid">
-            <div class="methodology-item">
-              <h4>A1 - Начинаещо</h4>
+          <div class="lang-overview">
+            <div class="lang-main">
+              <h2 class="lang-section-heading">За курса</h2>
+              <p class="lang-lead-text">
+                Индивидуалните уроци по чужди езици в учебен център „Усмивка“ са насочени към развиване на всички езикови умения с фокус върху комуникация и практическо приложение. Нашият подход включва систематично изучаване на граматиката, разширяване на речника и развиване на увереност при говорене.
+              </p>
+
+              <div class="lang-tracks">
+                <a href="/predmeti/angliiski.html" class="lang-track-card">
+                  <div class="lang-track-stamp">
+                    <span class="lang-track-iso">EN</span>
+                    <span class="lang-track-cefr">A1 – C1</span>
+                  </div>
+                  <div class="lang-track-body">
+                    <h4>Английски език</h4>
+                    <p>От A1 до C1, подготовка за международни сертификати, FCE, CAE, IELTS и разговорен английски</p>
+                  </div>
+                  <span class="lang-track-arrow">Виж курса →</span>
+                </a>
+
+                <a href="/predmeti/nemski.html" class="lang-track-card">
+                  <div class="lang-track-stamp">
+                    <span class="lang-track-iso">DE</span>
+                    <span class="lang-track-cefr">A1 – B1</span>
+                  </div>
+                  <div class="lang-track-body">
+                    <h4>Немски език</h4>
+                    <p>Нива A1-B1, комуникативни умения, граматика и практически задачи за уверена употреба</p>
+                  </div>
+                  <span class="lang-track-arrow">Виж курса →</span>
+                </a>
+
+                <!--
+                <a href="/predmeti/ruski.html" class="lang-track-card">
+                  <div class="lang-track-stamp">
+                    <span class="lang-track-iso">RU</span>
+                    <span class="lang-track-cefr">A1 – B1</span>
+                  </div>
+                  <div class="lang-track-body">
+                    <h4>Руски език</h4>
+                    <p>Нива А1–B1, фокус върху граматика и разговорен руски</p>
+                  </div>
+                  <span class="lang-track-arrow">Виж курса →</span>
+                </a>
+                -->
+
+                <a href="/predmeti/ispanski.html" class="lang-track-card">
+                  <div class="lang-track-stamp">
+                    <span class="lang-track-iso">ES</span>
+                    <span class="lang-track-cefr">A1 – B1</span>
+                  </div>
+                  <div class="lang-track-body">
+                    <h4>Испански език</h4>
+                    <p>Нива A1–B1, развиване на комуникативни умения, граматика и опознаване на испанската култура чрез практически задачи</p>
+                  </div>
+                  <span class="lang-track-arrow">Виж курса →</span>
+                </a>
+              </div>
+            </div>
+
+            <aside class="lang-sidebar">
+              <div class="lang-index-card">
+                <div class="lang-index-card-header">
+                  <h4>Формат на занятията</h4>
+                </div>
+                <div class="lang-index-card-body">
+                  <ul class="lang-format-list">
+                    <li>
+                      <span>В центровете ни</span>
+                    </li>
+                    <li>
+                      <span>Онлайн</span>
+                    </li>
+                    <li>
+                      <span>В дома на ученика (по договаряне)</span>
+                    </li>
+                  </ul>
+                  <div class="lang-card-actions">
+                    <a class="lang-cta-btn" href="/kontakti.html">Запиши се</a>
+                    <a class="lang-pricing-btn" href="/tsenorazpis.html#individual-prices">Виж ценоразпис</a>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="lang-levels-section">
+        <div class="container">
+          <span class="lang-kicker">Европейска езикова рамка · CEFR</span>
+          <h2 class="lang-section-heading">Нива на обучение</h2>
+
+          <div class="lang-cefr-scale">
+            <div class="lang-cefr-step">
+              <div class="lang-cefr-top">
+                <span class="lang-cefr-badge">A1</span>
+                <div class="lang-cefr-dots" aria-hidden="true">
+                  <span class="is-active"></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <h4>Начинаещо</h4>
               <p>Основни фрази, представяне, числа, цветове. Способност за прости ежедневни разговори</p>
             </div>
-            <div class="methodology-item">
-              <h4>A2 - Елементарно</h4>
+
+            <div class="lang-cefr-step">
+              <div class="lang-cefr-top">
+                <span class="lang-cefr-badge">A2</span>
+                <div class="lang-cefr-dots" aria-hidden="true">
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <h4>Елементарно</h4>
               <p>Разширяване на речника, прости граматични структури. Описание на ежедневни ситуации</p>
             </div>
-            <div class="methodology-item">
-              <h4>B1 - Средно</h4>
+
+            <div class="lang-cefr-step">
+              <div class="lang-cefr-top">
+                <span class="lang-cefr-badge">B1</span>
+                <div class="lang-cefr-dots" aria-hidden="true">
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <h4>Средно</h4>
               <p>Независима комуникация, сложни граматични структури. Способност за изразяване на мнения</p>
             </div>
-            <div class="methodology-item">
-              <h4>B2 - Горно средно</h4>
+
+            <div class="lang-cefr-step">
+              <div class="lang-cefr-top">
+                <span class="lang-cefr-badge">B2</span>
+                <div class="lang-cefr-dots" aria-hidden="true">
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span></span>
+                </div>
+              </div>
+              <h4>Горно средно</h4>
               <p>Свободна комуникация в различни контексти. Подготовка за международни изпити</p>
             </div>
-            <div class="methodology-item">
-              <h4>C1 - Напреднало</h4>
+
+            <div class="lang-cefr-step">
+              <div class="lang-cefr-top">
+                <span class="lang-cefr-badge">C1</span>
+                <div class="lang-cefr-dots" aria-hidden="true">
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                  <span class="is-active"></span>
+                </div>
+              </div>
+              <h4>Напреднало</h4>
               <p>Високо ниво на владеене на езика. Способност за сложни академични и професионални задачи</p>
             </div>
           </div>

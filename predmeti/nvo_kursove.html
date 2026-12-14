@@ -6,103 +6,123 @@
       description="Подготовка за НВО по математика и БЕЛ – целогодишни курсове за 7. клас с малки групи, практически задачи и пробни изпити в Банишора."
     }}
   </head>
-  <body>
+  <body class="nvo7-page">
     {{> navbar }}
 
     <main>
-      <!-- HERO -->
-      <section class="page-hero nvo-hero">
+      <!-- 1. HERO -->
+      <section class="nvo7-hero">
         <div class="container">
-          <h1 class="section-title">Подготовка за НВО по математика и БЕЛ</h1>
-          <div class="nvo-hero-badges">
-            <span class="nvo-trust-badge"><span class="nvo-check">✓</span> Малки групи от 3-6 души</span>
+          <div class="nvo7-breadcrumbs">Начало / Групови уроци / НВО 7. клас</div>
+          <h1 class="nvo7-hero-title">Подготовка за НВО по математика и БЕЛ</h1>
+          <div class="nvo7-hero-meta">
+            <span>Учебна 2026–2027 година</span>
+            <span class="nvo7-meta-sep" aria-hidden="true">·</span>
+            <span>Малки групи от 3-6 души</span>
           </div>
         </div>
       </section>
 
-      <!-- SECTION 2: Записване -->
-      <section class="section nvo-register-section" id="zapisvane">
+      <!-- 2. ЗАПИСВАНЕ, СТЪПКИ И ГРАФИК -->
+      <section class="nvo7-section" id="zapisvane">
         <div class="container">
-          <div class="nvo-register-intro">
-            <h2 class="section-title nvo-title-left">Записване</h2>
-            <p class="course-description nvo-desc-no-margin">Можете да се запишете за нашите курсове за 7. клас за новата учебна 2026–2027 година чрез телефон, имейл или електронния формуляр.</p>
+          <div class="nvo7-section-intro">
+            <h2 class="nvo7-heading">Записване</h2>
+            <p class="nvo7-lead">
+              Можете да се запишете за нашите курсове за 7. клас за новата учебна 2026–2027 година чрез телефон, имейл или електронния формуляр.
+            </p>
           </div>
 
-          <div class="nvo-register-flow">
-            <div class="nvo-timeline">
-              <div class="nvo-step-card card">
-                <div class="nvo-step-number">1</div>
-                <div class="nvo-step-icon nvo-icon-blue" aria-hidden="true">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                </div>
-                <h3>Изберете група</h3>
-                <p>Вижте свободните места по-долу и изберете най-удобната група според ден, час и локация.</p>
+          <!-- 3-те стъпки в академична таблица -->
+          <div class="nvo7-steps-table">
+            <article class="nvo7-step-cell">
+              <span class="nvo7-step-num">I.</span>
+              <h3>Изберете група</h3>
+              <p>Вижте свободните места по-долу и изберете най-удобната група според ден, час и локация.</p>
+            </article>
+
+            <article class="nvo7-step-cell">
+              <span class="nvo7-step-num">II.</span>
+              <h3>Попълнете формуляра</h3>
+              <p>
+                Попълнете електронния формуляр за около 2 минути или се свържете с нас на
+                <a href="tel:024277333" class="nvo7-phone-link">088 632 7582</a>.
+              </p>
+              <a
+                class="nvo7-step-btn"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header"
+                target="_blank"
+                rel="noopener"
+              >Попълнете формуляра</a>
+            </article>
+
+            <article class="nvo7-step-cell">
+              <span class="nvo7-step-num">III.</span>
+              <h3>Потвърждение до 24 часа</h3>
+              <p>В работни дни ще получите имейл с потвърждение, информация за групата и инструкции за плащането.</p>
+            </article>
+          </div>
+
+          <!-- График + Входящ тест -->
+          <div class="nvo7-schedule-layout">
+            <div class="nvo7-schedule-sheet">
+              <div class="nvo7-schedule-header">
+                <h3>График</h3>
+                <span class="nvo7-schedule-sub">Учебна 2026–2027 г.</span>
               </div>
 
-              <div class="nvo-step-card card">
-                <div class="nvo-step-number">2</div>
-                <div class="nvo-step-icon nvo-icon-blue" aria-hidden="true">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <!-- Локация 1 -->
+              <div class="nvo7-location-group">
+                <div class="nvo7-location-title">
+                  <strong>Провеждане:</strong> ул. Софроний Врачански 62
                 </div>
-                <h3><a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header" target="_blank" rel="noopener">Попълнете формуляра </a></h3>
-                <p>Попълнете електронния формуляр за около 2 минути или се свържете с нас на <a href="tel:024277333" class="nvo-phone">088 632 7582</a>.</p>
-              </div>
-
-              <div class="nvo-step-card card">
-                <div class="nvo-step-number">3</div>
-                <div class="nvo-step-icon nvo-icon-green" aria-hidden="true">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                </div>
-                <h3>Потвърждение до 24 часа</h3>
-                <p>В работни дни ще получите имейл с потвърждение, информация за групата и инструкции за плащането.</p>
-              </div>
-            </div>
-
-            <div class="nvo-schedule-card card">
-              <h3 class="nvo-schedule-title">График</h3>
-              <p class="nvo-schedule-location"><span aria-hidden="true">📍</span> <strong>Провеждане:</strong> ул. Софроний Врачански 62</p>
-
-              <div class="nvo-schedule-grid">
-                <div class="nvo-schedule-item card tinted-blue">
-                  <div class="nvo-schedule-subject">Математика</div>
-                  <div class="nvo-schedule-day">Събота</div>
-                  <div class="nvo-schedule-time">9:00 – 11:00</div>
-                </div>
-                <div class="nvo-schedule-item card tinted-green">
-                  <div class="nvo-schedule-subject">БЕЛ</div>
-                  <div class="nvo-schedule-day">Събота</div>
-                  <div class="nvo-schedule-time">11:30 – 13:30</div>
-                </div>
-              </div>
-
-              <p class="nvo-schedule-location"><span aria-hidden="true">📍</span> <strong>Провеждане:</strong> бул. Евлоги и Христо Георгиеви 169</p>
-              <div class="nvo-schedule-grid">
-                <div class="nvo-schedule-item card tinted-blue">
-                  <div class="nvo-schedule-subject">БЕЛ</div>
-                  <div class="nvo-schedule-day">Събота</div>
-                  <div class="nvo-schedule-time">9:00 – 11:00</div>
-                </div>
-                <div class="nvo-schedule-item card tinted-green">
-                  <div class="nvo-schedule-subject">Математика</div>
-                  <div class="nvo-schedule-day">Събота</div>
-                  <div class="nvo-schedule-time">11:30 – 13:30</div>
+                <div class="nvo7-schedule-rows">
+                  <div class="nvo7-schedule-row">
+                    <span class="nvo7-row-subject">Математика</span>
+                    <span class="nvo7-row-day">Събота</span>
+                    <span class="nvo7-row-time">9:00 – 11:00</span>
+                  </div>
+                  <div class="nvo7-schedule-row">
+                    <span class="nvo7-row-subject">БЕЛ</span>
+                    <span class="nvo7-row-day">Събота</span>
+                    <span class="nvo7-row-time">11:30 – 13:30</span>
+                  </div>
                 </div>
               </div>
 
-              <p class="note info nvo-schedule-note">
-                <span class="nvo-schedule-note-title">📌 Важно при ранно записване</span>
-                <span class="nvo-schedule-note-text">
+              <!-- Локация 2 -->
+              <div class="nvo7-location-group">
+                <div class="nvo7-location-title">
+                  <strong>Провеждане:</strong> бул. Евлоги и Христо Георгиеви 169
+                </div>
+                <div class="nvo7-schedule-rows">
+                  <div class="nvo7-schedule-row">
+                    <span class="nvo7-row-subject">БЕЛ</span>
+                    <span class="nvo7-row-day">Събота</span>
+                    <span class="nvo7-row-time">9:00 – 11:00</span>
+                  </div>
+                  <div class="nvo7-schedule-row">
+                    <span class="nvo7-row-subject">Математика</span>
+                    <span class="nvo7-row-day">Събота</span>
+                    <span class="nvo7-row-time">11:30 – 13:30</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Бележка при ранно записване -->
+              <div class="nvo7-early-note">
+                <h4>Важно при ранно записване</h4>
+                <p>
                   Можете да посочите <strong>предпочитан ден и час</strong>, различни от тези в графика.
                   При достатъчно желаещи ще <strong>сформираме група в удобно за Вас време</strong>.
-                </span>
-              </p>
+                </p>
+              </div>
             </div>
 
-            <div class="nvo-entry-test-card">
-              <div class="nvo-entry-test-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-              </div>
-              <div class="nvo-entry-test-body">
+            <!-- Странична бележка: Онлайн тест за входящо ниво -->
+            <aside class="nvo7-entry-aside">
+              <div class="nvo7-entry-card">
+                <span class="nvo7-kicker">Преди старта</span>
                 <h3>Онлайн тест за входящо ниво</h3>
                 <p>
                   Преди старта на учебната година всеки записан ученик преминава кратък и <strong>безплатен онлайн тест</strong>.
@@ -111,34 +131,44 @@
                   увереност — решението винаги се обсъжда с Вас.
                 </p>
               </div>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
 
-      <!-- SECTION 3: Формат на курса -->
-      <section class="section">
+      <!-- 3. ФОРМАТ НА КУРСА -->
+      <section class="nvo7-section nvo7-section--alt">
         <div class="container">
-          <div class="section-header">
-            <h2 class="section-title">Формат на курса</h2>
-          </div>
-          <div class="nvo-format-split">
-            <aside class="nvo-format-aside">
-              <div class="nvo-stats-card card tinted-blue">
-                <div class="nvo-stat"><strong>216</strong> учебни часа</div>
-                <div class="nvo-stat"><strong>4</strong> модула</div>
-                <div class="nvo-stat nvo-text-green"><strong>Безплатни</strong> пробни изпити</div>
-                <div class="nvo-stat"><strong>Малки</strong> групи от 3 до 6 души</div>
+          <h2 class="nvo7-heading">Формат на курса</h2>
+
+          <div class="nvo7-format-grid">
+            <aside class="nvo7-stats-panel">
+              <div class="nvo7-stat-row">
+                <strong>216</strong>
+                <span>учебни часа</span>
+              </div>
+              <div class="nvo7-stat-row">
+                <strong>4</strong>
+                <span>модула</span>
+              </div>
+              <div class="nvo7-stat-row is-accent">
+                <strong>Безплатни</strong>
+                <span>пробни изпити</span>
+              </div>
+              <div class="nvo7-stat-row">
+                <strong>Малки</strong>
+                <span>групи от 3 до 6 души</span>
               </div>
             </aside>
-            <div class="nvo-format-body">
-              <ul class="nvo-format-bullets">
+
+            <div class="nvo7-format-list-wrap">
+              <ul class="nvo7-format-list">
                 <li>Общо за учебната година са предвидени <strong>216 учебни часа</strong> по БЕЛ и Математика.</li>
                 <li>Курсът е разделен на <strong>четири модула</strong> (108 учебни часа за всеки предмет).</li>
                 <li>Занятията се провеждат <strong>веднъж седмично</strong>.</li>
                 <li>По време на всяка среща се вземат по <strong>3 учебни часа</strong> (2 астрономически часа) по всеки предмет.</li>
                 <li>След всеки модул учениците полагат <strong>пробни изпити</strong> във формата на НВО.</li>
-                <li>Пробните изпити са <strong class="nvo-text-green">безплатни</strong> за всички ученици, записани в курса.</li>
+                <li>Пробните изпити са <strong class="nvo7-green-text">безплатни</strong> за всички ученици, записани в курса.</li>
                 <li>Курсовете започват в <strong>началото на учебната година</strong>.</li>
               </ul>
             </div>
@@ -146,117 +176,148 @@
         </div>
       </section>
 
-      <!-- SECTION 4: Кампании -->
-      <section class="section">
+      <!-- 4. КАМПАНИИ ЗА ЗАПИСВАНЕ -->
+      <section class="nvo7-section">
         <div class="container">
-          <div class="section-header">
-            <h2 class="section-title">Кампании за записване</h2>
+          <h2 class="nvo7-heading">Кампании за записване</h2>
+
+          <div class="nvo7-campaigns-grid">
+            <!-- Първа ЛЯТНА кампания -->
+            <article class="nvo7-campaign-box is-featured">
+              <div class="nvo7-campaign-top">
+                <span class="nvo7-campaign-tag">Най-изгодно</span>
+                <h3>Първа ЛЯТНА кампания</h3>
+                <p class="nvo7-campaign-date">до 31 август 2026 г.</p>
+              </div>
+
+              <div class="nvo7-price-rows">
+                <div class="nvo7-price-row">
+                  <div class="nvo7-price-subject">Един предмет</div>
+                  <div class="nvo7-price-values">
+                    <div class="nvo7-price-once">
+                      <strong>860€</strong>
+                      <span>на една вноска</span>
+                    </div>
+                    <div class="nvo7-price-inst">
+                      <span>На 4 вноски</span>
+                      <strong>230€<small>/вноска</small></strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="nvo7-price-row is-combo">
+                  <div class="nvo7-price-subject">БЕЛ + МАТ</div>
+                  <div class="nvo7-price-values">
+                    <div class="nvo7-price-once">
+                      <strong>1600€</strong>
+                      <span>на една вноска</span>
+                    </div>
+                    <div class="nvo7-price-inst">
+                      <span>На 4 вноски</span>
+                      <strong>450€<small>/вноска</small></strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="nvo7-campaign-details">
+                <p class="nvo7-details-title">При записване през лятната кампания можете да изберете:</p>
+                <ul class="nvo7-check-list">
+                  <li>предпочитан ден</li>
+                  <li>предпочитан час</li>
+                  <li>предпочитана локация</li>
+                </ul>
+              </div>
+
+              <div class="nvo7-campaign-discount">
+                <span class="nvo7-discount-label">Отстъпки</span>
+                <p>„Доведи приятел и получавате 5% намаление на цената на курса"</p>
+              </div>
+
+              <div class="nvo7-campaign-footer">
+                <span class="nvo7-status-tag is-best">Най-добра цена</span>
+              </div>
+            </article>
+
+            <!-- Втора ЕСЕННА кампания -->
+            <article class="nvo7-campaign-box">
+              <div class="nvo7-campaign-top">
+                <span class="nvo7-campaign-tag is-neutral">Редовно записване</span>
+                <h3>Втора ЕСЕННА кампания</h3>
+                <p class="nvo7-campaign-date">след 1 септември 2026 г.</p>
+              </div>
+
+              <div class="nvo7-price-rows">
+                <div class="nvo7-price-row">
+                  <div class="nvo7-price-subject">Един предмет</div>
+                  <div class="nvo7-price-values">
+                    <div class="nvo7-price-once">
+                      <strong>1020€</strong>
+                      <span>на една вноска</span>
+                    </div>
+                    <div class="nvo7-price-inst">
+                      <span>На 4 вноски</span>
+                      <strong>290€<small>/вноска</small></strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="nvo7-price-row is-combo">
+                  <div class="nvo7-price-subject">БЕЛ + МАТ</div>
+                  <div class="nvo7-price-values">
+                    <div class="nvo7-price-once">
+                      <strong>1850€</strong>
+                      <span>на една вноска</span>
+                    </div>
+                    <div class="nvo7-price-inst">
+                      <span>На 4 вноски</span>
+                      <strong>490€<small>/вноска</small></strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="nvo7-campaign-details">
+                <p class="nvo7-campaign-note">
+                  През тази кампания се попълват останалите свободни места при стандартните условия за записване.
+                </p>
+              </div>
+
+              <div class="nvo7-campaign-discount">
+                <span class="nvo7-discount-label">Отстъпки</span>
+                <p>„Доведи приятел и получавате 5% намаление на цената на курса"</p>
+              </div>
+
+              <div class="nvo7-campaign-footer">
+                <span class="nvo7-status-tag is-limited">Ограничени места</span>
+              </div>
+            </article>
           </div>
 
-          <div class="nvo-campaigns">
-            <div class="nvo-campaign-card nvo-campaign-summer card">
-              <span class="highlight nvo-campaign-badge-amber">Най-изгодно</span>
-              <h3>Първа ЛЯТНА кампания</h3>
-              <p class="nvo-campaign-period">до 31 август 2026 г.</p>
-
-              <div class="nvo-price-group">
-                <p class="nvo-price-group-label">Един предмет</p>
-                <div class="nvo-campaign-price">
-                  <div class="nvo-price-main">860€</div>
-                  <div class="nvo-price-bgn">на една вноска</div>
-                  <div class="price-alternative">
-                    <span class="alt-label">На 4 вноски</span>
-                    <span class="alt-price">230€<small>/вноска</small></span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="nvo-price-group nvo-price-group-combo">
-                <p class="nvo-price-group-label nvo-price-group-label-combo">БЕЛ + МАТ</p>
-                <div class="nvo-campaign-price nvo-campaign-price-combo">
-                  <div class="nvo-price-main">1600€</div>
-                  <div class="nvo-price-bgn">на една вноска</div>
-                  <div class="price-alternative">
-                    <span class="alt-label">На 4 вноски</span>
-                    <span class="alt-price">450€<small>/вноска</small></span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="nvo-campaign-benefits">
-                <p>При записване през лятната кампания можете да изберете:</p>
-                <ul>
-                  <li><span class="nvo-check-green">✓</span> предпочитан ден</li>
-                  <li><span class="nvo-check-green">✓</span> предпочитан час</li>
-                  <li><span class="nvo-check-green">✓</span> предпочитана локация</li>
-                </ul>
-              </div>
-
-              <div class="nvo-campaign-discounts">
-                <p class="nvo-discounts-label">Отстъпки</p>
-                <ul>
-                  <li><span class="nvo-check-green">✔</span> „Доведи приятел и получавате 5% намаление на цената на курса"</li>
-                </ul>
-              </div>
-
-              <span class="highlight nvo-badge-green">Най-добра цена</span>
-            </div>
-
-            <div class="nvo-campaign-card nvo-campaign-autumn card">
-              <h3>Втора ЕСЕННА кампания</h3>
-              <p class="nvo-campaign-period">след 1 септември 2026 г.</p>
-
-              <div class="nvo-price-group">
-                <p class="nvo-price-group-label">Един предмет</p>
-                <div class="nvo-campaign-price">
-                  <div class="nvo-price-main">1020€</div>
-                  <div class="nvo-price-bgn">на една вноска</div>
-                  <div class="price-alternative">
-                    <span class="alt-label">На 4 вноски</span>
-                    <span class="alt-price">290€<small>/вноска</small></span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="nvo-price-group nvo-price-group-combo">
-                <p class="nvo-price-group-label nvo-price-group-label-combo">БЕЛ + МАТ</p>
-                <div class="nvo-campaign-price nvo-campaign-price-combo">
-                  <div class="nvo-price-main">1850€</div>
-                  <div class="nvo-price-bgn">на една вноска</div>
-                  <div class="price-alternative">
-                    <span class="alt-label">На 4 вноски</span>
-                    <span class="alt-price">490€<small>/вноска</small></span>
-                  </div>
-                </div>
-              </div>
-
-              <p class="nvo-campaign-desc">През тази кампания се попълват останалите свободни места при стандартните условия за записване.</p>
-
-              <div class="nvo-campaign-discounts">
-                <p class="nvo-discounts-label">Отстъпки</p>
-                <ul>
-                  <li><span class="nvo-check-green">✔</span> „Доведи приятел и получавате 5% намаление на цената на курса"</li>
-                </ul>
-              </div>
-
-              <span class="status limited">Ограничени места</span>
-            </div>
-          </div>
-
-          <div class="center nvo-campaign-cta">
-            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header" target="_blank" rel="noopener">Запиши се сега</a>
+          <div class="nvo7-campaigns-action">
+            <a
+              class="nvo7-btn-primary"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header"
+              target="_blank"
+              rel="noopener"
+            >Запиши се сега</a>
           </div>
         </div>
       </section>
 
-      <!-- Финален CTA -->
-      <section class="nvo-final-cta">
-        <div class="container center">
-          <h2 class="section-title">Запишете се за учебната 2026–2027 година</h2>
-          <p class="section-subtitle">Местата в групите са ограничени. Изберете удобна група и резервирайте своето място още днес.</p>
-          <div class="nvo-final-actions">
-            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header" target="_blank" rel="noopener">Запиши се</a>
-            <a class="btn nvo-btn-light" href="tel:024277333">Обади се</a>
+      <!-- 5. ФИНАЛЕН CTA -->
+      <section class="nvo7-final-cta">
+        <div class="container">
+          <h2>Запишете се за учебната 2026–2027 година</h2>
+          <p>Местата в групите са ограничени. Изберете удобна група и резервирайте своето място още днес.</p>
+          <div class="nvo7-final-buttons">
+            <a
+              class="nvo7-btn-primary"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header"
+              target="_blank"
+              rel="noopener"
+            >Запиши се</a>
+            <a class="nvo7-btn-outline" href="tel:024277333">Обади се</a>
           </div>
         </div>
       </section>

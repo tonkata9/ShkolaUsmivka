@@ -2,143 +2,194 @@
 <html lang="bg">
   <head>
     {{> head
-      title="Математика 4 клас – Индивидуални уроци"
-      description="Индивидуални уроци по математика за 4 клас – подготовка за НВО и изграждане на математически умения."
+      title="Състезателна математика 3–4 клас – Групови уроци"
+      description="Състезателна математика за 3–4 клас в малки групи от 3–5 ученици – подготовка за олимпиади, турнири и математически състезания."
     }}
   </head>
-  <body>
+  <body class="cmath-page">
     {{> navbar }}
-    
+
     <main>
-      <section class="page-hero">
+      <!-- 1. HERO -->
+      <section class="cmath-hero">
         <div class="container">
-          <span class="badge-little">Групови уроци</span>
-          <h1 class="section-title">Състезателна математика 3-4 клас</h1>
-          <p class="section-subtitle">малки групи от 3-5 ученици</p>
+          <div class="cmath-hero-content">
+            <span class="cmath-kicker">Групови уроци · Учебен център „Усмивка“</span>
+            <h1 class="cmath-hero-title">Състезателна математика <br> 3-4 клас</h1>
+            <div class="cmath-hero-meta">
+              <span>Малки групи от 3-5 ученици</span>
+              <span class="cmath-hero-sep" aria-hidden="true">·</span>
+              <span>Олимпиади и турнири</span>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 2. ЗА КУРСА + 4 МОДУЛА + SIDEBAR -->
+      <section class="cmath-section">
         <div class="container">
-          <div class="course-overview">
-            <div class="course-main">
-              <h2>За курса</h2>
-              <p class="course-description">
+          <div class="cmath-overview">
+            <div>
+              <h2 class="cmath-section-heading">За курса</h2>
+              <p class="cmath-lead-text">
                 Състезателните уроци по математика за 3-4 клас в учебен център "Усмивка" са насочени към развиване на математически таланти и подготовка за участие в олимпиади, турнири и математически състезания. Нашият подход включва решаване на нестандартни задачи, развиване на логическо мислене и творчески подход към математическите проблеми.
               </p>
-              
-              <div class="module-info">
-                <h4>📚 Структура на курса:</h4>
-                <p>Курсът е разделен на 4 модула,като всеки модул има по 9 групови урока. Всеки модул покрива различни математически теми и техники за решаване на състезателни задачи.</p>
-              </div>
-              
-              
-              
-              <div class="course-features">
-                <div class="feature-item">
-                  <div class="feature-icon">🏆</div>
-                  <div>
-                    <h4> Задачи от олимпиади</h4>
-                    <p>Решаване на задачи от национални и международни олимпиади за 3. - 4. клас</p>
-                  </div>
+
+              <!-- Структура на курса -->
+              <div class="cmath-modules-box">
+                <div class="cmath-modules-head">
+                  <h4>Структура на курса</h4>
+                  <span class="cmath-modules-badge">4 модула × 9 урока</span>
                 </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🧩</div>
-                  <div>
-                    <h4>Нестандартни задачи</h4>
-                    <p>Развиване на творческо мислене и нестандартни подходи към математиката</p>
+                <p class="cmath-modules-desc">
+                  Курсът е разделен на 4 модула, като всеки модул има по 9 групови урока. Всеки модул покрива различни математически теми и техники за решаване на състезателни задачи.
+                </p>
+
+                <div class="cmath-modules-track" aria-hidden="true">
+                  <div class="cmath-module-step">
+                    <span class="cmath-module-num">Модул I</span>
+                    <span class="cmath-module-lessons">9 групови урока</span>
                   </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">⚡</div>
-                  <div>
-                    <h4>Бързо решаване</h4>
-                    <p>Техники за бързо и ефективно решаване на състезателни задачи</p>
+                  <div class="cmath-module-step">
+                    <span class="cmath-module-num">Модул II</span>
+                    <span class="cmath-module-lessons">9 групови урока</span>
                   </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🎯</div>
-                  <div>
-                    <h4>Стратегии</h4>
-                    <p>Развиване на стратегическо мислене и планиране на решенията</p>
+                  <div class="cmath-module-step">
+                    <span class="cmath-module-num">Модул III</span>
+                    <span class="cmath-module-lessons">9 групови урока</span>
+                  </div>
+                  <div class="cmath-module-step">
+                    <span class="cmath-module-num">Модул IV</span>
+                    <span class="cmath-module-lessons">9 групови урока</span>
                   </div>
                 </div>
               </div>
-            </div>
-            
-            <div class="course-sidebar">
-              <div class="price-card">
-                <h3>Цени</h3>
-             
-                <div class="price-option">
-                  <div class="price-amount">500 лв (255.65€)</div>
-                  <div class="price-duration">за модул (9 групови урока)</div>
-                </div>
-            
-                <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header" target="_blank">Запиши се</a>
-                <p class="registration-note">📧 След записването очаквайте имейл потвърждение от нас в рамките на 24 часа.</p>
-              </div>
-              
-              <div class="info-card">
-                <h4>Формат на занятията</h4>
-                <ul>
-                  <li>В центровете ни</li>
-                  <li>Онлайн</li>
-                  <li>В дома на ученика (по договаряне)</li>
-                </ul>
+
+              <!-- 4 акцента на подготовката -->
+              <div class="cmath-matrix">
+                <article class="cmath-matrix-cell">
+                  <span class="cmath-cell-roman">I. Състезателен опит</span>
+                  <h4>Задачи от олимпиади</h4>
+                  <p>Решаване на задачи от национални и международни олимпиади за 3. - 4. клас</p>
+                </article>
+
+                <article class="cmath-matrix-cell">
+                  <span class="cmath-cell-roman">II. Логика и анализ</span>
+                  <h4>Нестандартни задачи</h4>
+                  <p>Развиване на творческо мислене и нестандартни подходи към математиката</p>
+                </article>
+
+                <article class="cmath-matrix-cell">
+                  <span class="cmath-cell-roman">III. Ефективност</span>
+                  <h4>Бързо решаване</h4>
+                  <p>Техники за бързо и ефективно решаване на състезателни задачи</p>
+                </article>
+
+                <article class="cmath-matrix-cell">
+                  <span class="cmath-cell-roman">IV. Подход</span>
+                  <h4>Стратегии</h4>
+                  <p>Развиване на стратегическо мислене и планиране на решенията</p>
+                </article>
               </div>
             </div>
+
+            <!-- Десен картон: Цени и записване -->
+            <aside class="cmath-sidebar">
+              <div class="cmath-index-card">
+                <div class="cmath-index-card-header">
+                  <h3>Цени</h3>
+                  <span class="cmath-index-code">3–5 ученици</span>
+                </div>
+
+                <div class="cmath-index-card-body">
+                  <div class="cmath-price-box">
+                    <div class="cmath-price-amount">270€</div>
+                    <div class="cmath-price-duration">за модул (9 групови урока)</div>
+                  </div>
+
+                  <a
+                    class="cmath-cta-btn"
+                    href="https://docs.google.com/forms/d/e/1FAIpQLSeHyb0oQ56IS-Fw8FXI1skiqiDpkR61EdL43wm0lvUTDXL6CQ/viewform?usp=header"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Запиши се</a>
+
+                  <p class="cmath-reg-note">
+                    След записването очаквайте имейл потвърждение от нас в рамките на 24 часа.
+                  </p>
+                </div>
+              </div>
+            </aside>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 3. ОСНОВНИ КОМПОНЕНТИ НА КУРСА -->
+      <section class="cmath-components">
         <div class="container">
-          <h2 class="section-title">Основни компоненти на курса</h2>
-          <div class="methodology-grid">
-            <div class="methodology-item">
+          <span class="cmath-kicker">Методика на подготовка</span>
+          <h2 class="cmath-section-heading">Основни компоненти на курса</h2>
+
+          <div class="cmath-components-grid">
+            <article class="cmath-comp-item">
+              <span class="cmath-comp-num">01</span>
               <h4>Теоретична подготовка</h4>
               <p>Изучаване на математически концепции и теореми за състезания</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="cmath-comp-item">
+              <span class="cmath-comp-num">02</span>
               <h4>Практически задачи</h4>
               <p>Решаване на множество състезателни задачи с анализ</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="cmath-comp-item">
+              <span class="cmath-comp-num">03</span>
               <h4>Състезателни симулации</h4>
               <p>Редовни симулации на математически състезания</p>
-            </div>
-            <div class="methodology-item">
+            </article>
+
+            <article class="cmath-comp-item">
+              <span class="cmath-comp-num">04</span>
               <h4>Стратегии и техники</h4>
               <p>Научаване на техники за решаване на нестандартни задачи</p>
-            </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 4. ЗА КОГО Е ПОДХОДЯЩ КУРСЪТ? -->
+      <section class="cmath-audience">
         <div class="container">
-          <h2 class="section-title">За кого е подходящ курсът?</h2>
-          <div class="target-audience">
-            <div class="audience-group">
+          <div class="cmath-audience-head">
+            <span class="cmath-kicker">Профил на учениците</span>
+            <h2 class="cmath-section-heading">За кого е подходящ курсът?</h2>
+          </div>
+
+          <div class="cmath-audience-grid">
+            <article class="cmath-audience-item">
+              <span class="cmath-audience-tag">01 · Потенциал</span>
               <h4>Талантливи ученици</h4>
               <p>За ученици с природен математически талант и интерес към състезанията</p>
-            </div>
-            <div class="audience-group">
+            </article>
+
+            <article class="cmath-audience-item">
+              <span class="cmath-audience-tag">02 · Олимпиади</span>
               <h4>Олимпиадни участници</h4>
               <p>За тези, които искат да участват в математически олимпиади и турнири</p>
-            </div>
-            <div class="audience-group">
+            </article>
+
+            <article class="cmath-audience-item">
+              <span class="cmath-audience-tag">03 · Турнири</span>
               <h4>Състезателни участници</h4>
               <p>За ученици, които искат да участват в различни математически състезания</p>
-            </div>
-            <div class="audience-group">
+            </article>
+
+            <article class="cmath-audience-item">
+              <span class="cmath-audience-tag">04 · Надграждане</span>
               <h4>Мотивирани ученици</h4>
               <p>За тези, които искат да надградят математическите си умения и да се развиват</p>
-            </div>
+            </article>
           </div>
         </div>
       </section>

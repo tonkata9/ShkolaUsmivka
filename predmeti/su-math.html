@@ -6,172 +6,108 @@
       description="Подготовка за университетска математика – кандидатстудентски изпити и специфични университетски програми."
     }}
   </head>
-  <body>
+  <body class="sumath-page">
     {{> navbar }}
-    
+
     <main>
-      <section class="page-hero">
+      <!-- 1. HERO -->
+      <section class="sumath-hero">
         <div class="container">
-          <span class="badge-little">Подготовка за университет</span>
-          <h1 class="section-title">Кандидатстудентска математика</h1>
+          <div class="sumath-hero-inner">
+            <h1 class="sumath-hero-title">Кандидатстудентска математика</h1>
+            <p class="sumath-hero-subtitle">Систематична подготовка за кандидатстудентски изпити и университетски програми</p>
+          </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 2. ЗА КУРСА + SIDEBAR -->
+      <section class="sumath-section">
         <div class="container">
-          <div class="course-overview">
-            <div class="course-main">
-              <h2>За курса</h2>
-              <p class="course-description">
-                Специализираната подготовка за университетска математика в учебен център "Усмивка" е насочена към систематично изучаване на всички теми от средното образование и подготовка за специфичните изпити за различни университетски специалности. Нашият подход включва задълбочено изучаване на математическите концепции с фокус върху университетските изисквания.
+          <div class="sumath-overview">
+            <div>
+              <h2 class="sumath-section-heading">За курса</h2>
+              <p class="sumath-lead-text">
+                Специализираната подготовка за университетска математика в учебен център "Усмивка" е насочена към систематично изучаване на материала от средното образование и подготовка за специфичните кандидатстудентски изпити. Нашият подход включва задълбочено усвояване на математическите концепции с фокус върху университетските изисквания.
               </p>
-              
-              <div class="course-features">
-                <div class="feature-item">
-                  <div class="feature-icon">📚</div>
-                  <div>
-                    <h4>Пълно покритие на програмата</h4>
-                    <p><span style="color: #3b82f6; font-weight: 600;">Числа и уравнения</span> – естествени, цели, рационални, реални; коренуване; уравнения и неравенства.<br>
 
-                      <span style="color: #10b981; font-weight: 600;">Функции и редици</span> – линейни, квадратни, полиноми; аритметична и геометрична прогресия; проценти и лихви.<br>
-                      
-                      <span style="color: #f59e0b; font-weight: 600;">Тригонометрия и логаритми</span> – функции, графики, тъждества; степен и логаритъм.<br>
-                      
-                      <span style="color: #8b5cf6; font-weight: 600;">Геометрия и стереометрия</span> – триъгълници, четириъгълници, окръжности; Питагор, синусова и косинусова теорема; обеми и повърхнини на тела.<br> 
-                      
-                      <span style="color: #ef4444; font-weight: 600;">Аналитична геометрия и вектори</span> – координати, равнини, графики, задачи с вектори.<br> 
-                      
-                      <span style="color: #06b6d4; font-weight: 600;">Комбинаторика и вероятности</span> – пермутации, вариации, комбинации; вероятности и статистика.</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">📚</div>
-                  <div>
-                    <h4>Специфични изпити</h4>
-                    <p>Подготовка за кандидатстудентски изпити по математика</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">📊</div>
-                  <div>
-                    <h4>Разширени теми</h4>
-                    <p>Изучаване на по-сложни математически концепции</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">🧠</div>
-                  <div>
-                    <h4>Стратегии за решаване</h4>
-                    <p>Техники за решаване на сложни университетски задачи</p>
-                  </div>
-                </div>
-                
-                <div class="feature-item">
-                  <div class="feature-icon">📞</div>
-                  <div>
-                    <h4>Редовна връзка с родителя</h4>
-                    <p>Информираме родителите за напредъка на учениците и предлагаме съвети за подобряване на учебния процес.</p>
-                  </div>
-                </div>
+              <div class="sumath-pillars">
+                <article class="sumath-pillar-cell">
+                  <span class="sumath-pillar-num">01</span>
+                  <h4>Специфични изпити</h4>
+                  <p>Целенасочена подготовка за кандидатстудентски изпити по математика.</p>
+                </article>
+
+                <article class="sumath-pillar-cell">
+                  <span class="sumath-pillar-num">02</span>
+                  <h4>Изпитни симулации</h4>
+                  <p>Редовни симулации на кандидатстудентски изпити в реална среда.</p>
+                </article>
+
+                <article class="sumath-pillar-cell">
+                  <span class="sumath-pillar-num">03</span>
+                  <h4>Стратегии за решаване</h4>
+                  <p>Техники и подходи за решаване на сложни университетски задачи.</p>
+                </article>
+
+                <article class="sumath-pillar-cell">
+                  <span class="sumath-pillar-num">04</span>
+                  <h4>Редовна връзка с родителя</h4>
+                  <p>Информираме родителите за напредъка и предлагаме насоки за учебния процес.</p>
+                </article>
               </div>
             </div>
-            
-            <div class="course-sidebar">
-              <div class="price-card">
-                <h3>Цени</h3>
-                <div class="price-option">
-                  <div class="price-amount">28€ (54,76 лв)</div>
-                  <div class="price-duration">за 60 минути</div>
+
+            <aside class="sumath-sidebar">
+              <div class="sumath-index-card">
+                <div class="sumath-index-card-header">
+                  <h4>Формат на занятията</h4>
+                  <span class="sumath-index-code">Индивидуално</span>
                 </div>
-                <div class="price-option">
-                  <div class="price-amount">40€ (78,23 лв)</div>
-                  <div class="price-duration">за 90 минути</div>
+
+                <div class="sumath-index-card-body">
+                  <ul class="sumath-format-list">
+                    <li>
+                      <span>В центровете ни</span>
+                    </li>
+                    <li>
+                      <span>Онлайн</span>
+                    </li>
+                    <li>
+                      <span>В дома на ученика (по договаряне)</span>
+                    </li>
+                  </ul>
+
+                  <div class="sumath-card-actions">
+                    <a class="sumath-cta-btn" href="/kontakti.html">Запиши се</a>
+                    <a class="sumath-pricing-btn" href="/tsenorazpis.html#individual-prices">Виж ценоразпис</a>
+                  </div>
                 </div>
-            
-                <a class="btn btn-primary" href="/kontakti.html">Запиши се</a>
               </div>
-              
-              <div class="info-card">
-                <h4>Формат на занятията</h4>
-                <ul>
-                  <li>В центровете ни</li>
-                  <li>Онлайн</li>
-                  <li>В дома на ученика (по договаряне)</li>
-                </ul>
-              </div>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- 3. ПРИЛОЖНИ ОБЛАСТИ -->
+      <section class="sumath-fields">
         <div class="container">
-          <h2 class="section-title">Основни компоненти на подготовката</h2>
-          <div class="methodology-grid">
-            <div class="methodology-item">
-              <h4>Теоретична подготовка</h4>
-              <p>Систематично повторение на всички теми от средното образование</p>
+          <div class="sumath-fields-layout">
+            <div class="sumath-fields-head">
+              <span class="sumath-kicker">Университетски специалности</span>
+              <h2>Приложни области</h2>
+              <p>Подходящо за кандидат-студенти в специалности с приемен изпит по математика.</p>
             </div>
-          
-            <div class="methodology-item">
-              <h4>Изпитни симулации</h4>
-              <p>Редовни симулации на кандидатстудентски изпити</p>
-            </div>
-            <div class="methodology-item">
-              <h4>Разширени теми</h4>
-              <p>Изучаване на по-сложни математически концепции</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <section class="section">
-        <div class="container">
-          <h2 class="section-title">Приложни области</h2>
-          <div class="fields-grid">
-            <div class="field-item">
-              <div class="field-icon">🏥</div>
-              <h4>Медицина</h4>
-              <p>Медицинска информатика, биоинженерство</p>
-            </div>
-            <div class="field-item">
-              <div class="field-icon">💊</div>
-              <h4>Фармация</h4>
-              <p>Фармацевтични науки, химия</p>
-            </div>
-            <div class="field-item">
-              <div class="field-icon">🧬</div>
-              <h4>Биотехнологии</h4>
-              <p>Генна инженерия, микробиология</p>
-            </div>
-            <div class="field-item">
-              <div class="field-icon">⚙️</div>
-              <h4>Инженерство</h4>
-              <p>Електроника, строителство</p>
-            </div>
-            <div class="field-item">
-              <div class="field-icon">💻</div>
-              <h4>Компютърни науки</h4>
-              <p>Информатика, софтуерно инженерство</p>
-            </div>
-            <div class="field-item">
-              <div class="field-icon">📊</div>
-              <h4>Икономика и финанси</h4>
-              <p>Статистика, анализ на данни</p>
-            </div>
-            <div class="field-item">
-              <div class="field-icon">🌌</div>
-              <h4>Физика и астрономия</h4>
-              <p>Астрофизика, приложна физика</p>
-            </div>
-            <div class="field-item">
-              <div class="field-icon">📐</div>
-              <h4>Математика</h4>
-              <p>Актуарни науки, математическо моделиране</p>
-            </div>
+            <ul class="sumath-fields-tags">
+              <li>Медицина</li>
+              <li>Фармация</li>
+              <li>Биотехнологии</li>
+              <li>Инженерство</li>
+              <li>Компютърни науки</li>
+              <li>Икономика и финанси</li>
+              <li>Физика и астрономия</li>
+              <li>Математика</li>
+            </ul>
           </div>
         </div>
       </section>

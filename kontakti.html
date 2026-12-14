@@ -1,85 +1,386 @@
 <!doctype html>
 <html lang="bg">
-   <head>
+  <head>
     {{> head
       title="Контакти – Учебен център Усмивка"
-      description="Информаця за контакт с Учебен център Усмивка"
+      description="Информация за контакт и учебни бази на Учебен център Усмивка в София."
     }}
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
   </head>
-  <body>
-   {{> navbar }}
+  <body class="contact-page">
+    {{> navbar }}
 
     <main>
-      <section class="page-hero">
+      <!-- 1. ЗАГЛАВНА ЧАСТ -->
+      <section class="cnt-hero">
         <div class="container">
-          <h1 class="section-title">Контакти</h1>
-          <div class="breadcrumbs">Начало / Контакти</div>
+          <div class="cnt-breadcrumbs">Начало / Контакти</div>
+          <h1 class="cnt-hero-title">Контакти</h1>
+          <p class="cnt-hero-subtitle">
+            Свържете се с нас за въпроси, консултация или записване в някоя от трите ни бази в София.
+          </p>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container contact-wrap">
-          <form class="form" id="contactForm">
-            <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 14px;">
-              <input class="input" type="text" name="name" placeholder="Име и фамилия" required />
-              <input class="input" type="tel" name="phone" placeholder="Телефон" />
-            </div>
-            <input class="input" type="email" name="email" placeholder="Имейл" />
-            <select class="input" name="course">
-              <option value="">Интересува ме курс...</option>
-              <optgroup label="Индивидуални">
-                <option>Математика</option>
-                <option>Български език и литература</option>
-                <option>Английски език</option>
-                <option>Немски език</option>
-                <option>Испански език</option>
-                <option>Химия</option>
-                <option>Физика</option>
-                <option>Руски език</option>
-                <option>Подготовка за Медицински</option>
-                <option>Кандидатстудентски за Математика (СУ)</option>
-                <option>Състезателна математика 1–4 клас</option>
-              </optgroup>
-              <optgroup label="Групови">
-                <option>БЕЛ – НВО 7. клас</option>
-                <option>Математика – НВО 7. клас</option>
-                <option>Английски език – A1</option>
-                <option>Английски език – A2</option>
-                <option>Немски език – A1</option>
-                <option>Немски език – A2</option>
-                <option>Състезателна математика – 3 клас</option>
-                <option>Състезателна математика – 4 клас</option>
-              </optgroup>
-            </select>
-            <textarea class="textarea" name="message" placeholder="Как можем да помогнем?"></textarea>
-            <button class="btn btn-primary" type="submit">Изпрати запитване</button>
-            <div id="formMsg" class="muted"></div>
-          </form>
-          <div class="card">
-           
-            <div class="contact-info">
-              <p>
-                <span class="lbl">Телефон за въпроси и записване:</span>
-                <a href="tel:0886327582" class="contact-phone"><strong><h3>088 632 7582</h3></strong>
-</a>
-              </p>
-              <h3 style="margin-top:1.5em;">Нашите офиси</h3>
-            </div>
-            <div class="hr"></div>
-            <ul class="schedule" style="margin:0;">
-              <li><span class="lbl">1.</span> <span class="time">София, ул. Софроний Врачански 62</span></li>
-              <li><span class="lbl">2.</span> <span class="time">София, бул. Евлоги и Христо Георгиеви 169 (в близост до метростанция "Театрална")</span></li>
-              <li><span class="lbl">3.</span> <span class="time">София, ул. Твърдишки проход 93В ( ж.к. Стрелбище, до Втора английска гимназия)</span></li>
+      <!-- 2. ФОРМА ЗА ЗАПИТВАНЕ И ДАННИ ЗА КОНТАКТ -->
+      <section class="cnt-section">
+        <div class="container">
+          <div class="cnt-grid">
+            <!-- Лява колона: Изчистена форма -->
+            <div class="cnt-form-box">
+              <h2 class="cnt-box-title">Изпратете запитване</h2>
+              <p class="cnt-box-desc">Попълнете формата и ще се свържем с вас за уточняване на подробностите.</p>
 
-            </ul>
+              <form class="cnt-form" id="contactForm">
+                <div class="cnt-row">
+                  <div class="cnt-field">
+                    <label for="cnt-name">Име и фамилия <span>*</span></label>
+                    <input
+                      id="cnt-name"
+                      class="cnt-input"
+                      type="text"
+                      name="name"
+                      placeholder="Име и фамилия"
+                      required
+                    />
+                  </div>
+
+                  <div class="cnt-field">
+                    <label for="cnt-phone">Телефон</label>
+                    <input
+                      id="cnt-phone"
+                      class="cnt-input"
+                      type="tel"
+                      name="phone"
+                      placeholder="Телефон"
+                    />
+                  </div>
+                </div>
+
+                <div class="cnt-row">
+                  <div class="cnt-field">
+                    <label for="cnt-email">Имейл</label>
+                    <input
+                      id="cnt-email"
+                      class="cnt-input"
+                      type="email"
+                      name="email"
+                      placeholder="Имейл"
+                    />
+                  </div>
+
+                  <div class="cnt-field">
+                    <label for="cnt-course">Курс</label>
+                    <select id="cnt-course" class="cnt-input cnt-select" name="course">
+                      <option value="">Интересува ме курс...</option>
+                      <optgroup label="Индивидуални">
+                        <option>Математика</option>
+                        <option>Български език и литература</option>
+                        <option>Английски език</option>
+                        <option>Немски език</option>
+                        <option>Испански език</option>
+                        <option>Химия</option>
+                        <option>Състезателна математика 1–7 клас</option>
+                      </optgroup>
+                      <optgroup label="Групови">
+                        <option>БЕЛ и математика – НВО 7. клас</option>
+                       <option>БЕЛ и математика 4. клас</option>
+                       <option>БЕЛ и математика 5. клас</option>
+                       <option>БЕЛ и математика 6. клас</option>
+                        <option>Състезателна математика – 3 клас</option>
+                        <option>Състезателна математика – 4 клас</option>
+                      </optgroup>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="cnt-field">
+                  <label for="cnt-message">Съобщение</label>
+                  <textarea
+                    id="cnt-message"
+                    class="cnt-input cnt-textarea"
+                    name="message"
+                    rows="4"
+                    placeholder="Как можем да помогнем?"
+                  ></textarea>
+                </div>
+
+                <div class="cnt-actions">
+                  <button class="cnt-submit-btn" type="submit">Изпрати запитване</button>
+                  <div id="formMsg" class="cnt-form-msg" role="status" aria-live="polite"></div>
+                </div>
+              </form>
+            </div>
+
+            <!-- Дясна колона: Телефон и офиси -->
+            <aside class="cnt-info-box">
+              <div class="cnt-phone-block">
+                <span class="cnt-label">Телефон за въпроси и записване</span>
+                <a href="tel:0886327582" class="cnt-phone">088 632 7582</a>
+              </div>
+
+              <div class="cnt-offices-block">
+                <h3>Нашите офиси</h3>
+                <ul class="cnt-offices-list">
+                  <li data-office-index="0">
+                    <span class="cnt-num">1.</span>
+                    <span>София, ул. Софроний Врачански 62</span>
+                  </li>
+                  <li data-office-index="1">
+                    <span class="cnt-num">2.</span>
+                    <span>София, бул. Евлоги и Христо Георгиеви 169 (в близост до метростанция "Театрална")</span>
+                  </li>
+                  <li data-office-index="2">
+                    <span class="cnt-num">3.</span>
+                    <span>София, ул. Твърдишки проход 93В (ж.к. Стрелбище, до Втора английска гимназия)</span>
+                  </li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. GOOGLE MAPS КАРТА С ТРИТЕ ЛОКАЦИИ -->
+      <section class="cnt-map-section" id="locations-map">
+        <div class="container">
+          <div class="cnt-map-header">
+            <h2>Нашите локации на картата</h2>
+
+            <div class="cnt-map-controls" role="tablist" aria-label="Избор на локация на картата">
+              <button type="button" class="cnt-map-btn is-active" data-focus="all">
+                Всички (3)
+              </button>
+              <button type="button" class="cnt-map-btn" data-focus="0">
+                1. ул. Софроний Врачански 62
+              </button>
+              <button type="button" class="cnt-map-btn" data-focus="1">
+                2. бул. Евлоги и Христо Георгиеви 169
+              </button>
+              <button type="button" class="cnt-map-btn" data-focus="2">
+                3. ул. Твърдишки проход 93В
+              </button>
+            </div>
+          </div>
+
+          <div class="cnt-map-frame">
+            <!-- Изглед с трите самостоятелни пина (за "Всички (3)") -->
+            <div id="smileGoogleMap" class="cnt-google-map" aria-label="Google Maps – трите локации на Учебен център Усмивка"></div>
+
+            <!-- Индивидуален Google Maps изглед за конкретна локация -->
+            <iframe
+              id="smileFallbackMap"
+              class="cnt-fallback-iframe"
+              title="Google Maps – Учебен център Усмивка"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D1%83%D0%BB.+%D0%A1%D0%BE%D1%84%D1%80%D0%BE%D0%BD%D0%B8%D0%B9+%D0%92%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B8+62&t=&z=12&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+          </div>
+
+          <div class="cnt-map-links">
+            <a
+              class="cnt-map-link-item"
+              href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D1%83%D0%BB.+%D0%A1%D0%BE%D1%84%D1%80%D0%BE%D0%BD%D0%B8%D0%B9+%D0%92%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B8+62"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <strong>1. София, ул. Софроний Врачански 62</strong>
+              <span>Отвори в Google Maps</span>
+            </a>
+
+            <a
+              class="cnt-map-link-item"
+              href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D0%B1%D1%83%D0%BB.+%D0%95%D0%B2%D0%BB%D0%BE%D0%B3%D0%B8+%D0%B8+%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE+%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B8+169"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <strong>2. София, бул. Евлоги и Христо Георгиеви 169</strong>
+              <span>Отвори в Google Maps</span>
+            </a>
+
+            <a
+              class="cnt-map-link-item"
+              href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D1%83%D0%BB.+%D0%A2%D0%B2%D1%8A%D1%80%D0%B4%D0%B8%D1%88%D0%BA%D0%B8+%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4+93%D0%92"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <strong>3. София, ул. Твърдишки проход 93В</strong>
+              <span>Отвори в Google Maps</span>
+            </a>
           </div>
         </div>
       </section>
     </main>
 
     {{> footer }}
- 
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script>
+      (function () {
+        const OFFICES = [
+          {
+            id: "1",
+            title: "Офис 1 · ж.к. Банишора",
+            address: "София, ул. Софроний Врачански 62",
+            lat: 42.7077,
+            lng: 23.3168,
+            embedQuery: "София, ул. Софроний Врачански 62",
+            mapsUrl:
+              "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D1%83%D0%BB.+%D0%A1%D0%BE%D1%84%D1%80%D0%BE%D0%BD%D0%B8%D0%B9+%D0%92%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B8+62"
+          },
+          {
+            id: "2",
+            title: "Офис 2 · Оборище",
+            address: 'София, бул. Евлоги и Христо Георгиеви 169 (в близост до метростанция "Театрална")',
+            lat: 42.6956,
+            lng: 23.3447,
+            embedQuery: "София, бул. Евлоги и Христо Георгиеви 169",
+            mapsUrl:
+              "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D0%B1%D1%83%D0%BB.+%D0%95%D0%B2%D0%BB%D0%BE%D0%B3%D0%B8+%D0%B8+%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE+%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B8+169"
+          },
+          {
+            id: "3",
+            title: "Офис 3 · ж.к. Стрелбище",
+            address: "София, ул. Твърдишки проход 93В (ж.к. Стрелбище, до Втора английска гимназия)",
+            lat: 42.6735,
+            lng: 23.2987,
+            embedQuery: "София, ул. Твърдишки проход 93В",
+            mapsUrl:
+              "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%BE%D1%84%D0%B8%D1%8F%2C+%D1%83%D0%BB.+%D0%A2%D0%B2%D1%8A%D1%80%D0%B4%D0%B8%D1%88%D0%BA%D0%B8+%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4+93%D0%92"
+          }
+        ];
+
+        const mapEl = document.getElementById("smileGoogleMap");
+        const fallbackEl = document.getElementById("smileFallbackMap");
+        const buttons = document.querySelectorAll(".cnt-map-btn");
+        const officeRows = document.querySelectorAll(".cnt-offices-list li");
+
+        let allPinsMap = null;
+        let allPinsBounds = null;
+
+        function setActiveButton(focusVal) {
+          buttons.forEach((btn) => {
+            btn.classList.toggle("is-active", btn.dataset.focus === String(focusVal));
+          });
+        }
+
+        function initAllPinsMap() {
+          if (!mapEl || typeof L === "undefined") return false;
+
+          allPinsMap = L.map(mapEl, {
+            scrollWheelZoom: false
+          });
+
+          // Стандартен Google Maps слой на български език
+          L.tileLayer("https://mt1.google.com/vt/lyrs=m&hl=bg&x={x}&y={y}&z={z}", {
+            maxZoom: 20,
+            attribution: "&copy; Google Maps"
+          }).addTo(allPinsMap);
+
+          allPinsBounds = L.latLngBounds();
+
+          OFFICES.forEach((office, index) => {
+            const pinIcon = L.divIcon({
+              className: "cnt-gmap-pin",
+              html: `
+                <div style="position:relative;width:36px;height:46px;filter:drop-shadow(0 2px 5px rgba(0,0,0,0.35));">
+                  <svg viewBox="0 0 36 46" width="36" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 1C8.61 1 1 8.61 1 18C1 30.75 18 45 18 45C18 45 35 30.75 35 18C35 8.61 27.39 1 18 1Z" fill="#EA4335" stroke="#ffffff" stroke-width="2"/>
+                  </svg>
+                  <span style="position:absolute;top:7px;left:0;width:36px;text-align:center;color:#ffffff;font-family:Arial,sans-serif;font-weight:700;font-size:14px;line-height:1;">${office.id}</span>
+                </div>
+              `,
+              iconSize: [36, 46],
+              iconAnchor: [18, 45],
+              popupAnchor: [0, -40]
+            });
+
+            const marker = L.marker([office.lat, office.lng], { icon: pinIcon }).addTo(allPinsMap);
+
+            marker.bindPopup(
+              `<div style="font-family:inherit;padding:4px 2px;max-width:240px;">
+                <strong style="display:block;font-size:14px;color:#16263b;margin-bottom:4px;">${office.title}</strong>
+                <span style="display:block;font-size:13px;color:#52637a;line-height:1.4;margin-bottom:6px;">${office.address}</span>
+                <button type="button" data-zoom-office="${index}" style="padding:0;border:0;background:none;font-size:12px;font-weight:600;color:#2563eb;text-decoration:underline;cursor:pointer;">Приближи тази локация</button>
+              </div>`
+            );
+
+            allPinsBounds.extend([office.lat, office.lng]);
+          });
+
+          mapEl.addEventListener("click", (e) => {
+            const zoomBtn = e.target.closest("[data-zoom-office]");
+            if (zoomBtn) {
+              focusLocation(zoomBtn.dataset.zoomOffice);
+            }
+          });
+
+          return true;
+        }
+
+        function focusLocation(focusVal) {
+          setActiveButton(focusVal);
+
+          // 1) Режим "Всички (3)" -> показва трите самостоятелни пина на Google картата без път
+          if (focusVal === "all") {
+            if (allPinsMap && mapEl) {
+              fallbackEl.style.display = "none";
+              mapEl.style.display = "block";
+              allPinsMap.closePopup();
+              allPinsMap.invalidateSize();
+              allPinsMap.fitBounds(allPinsBounds, { padding: [55, 55], maxZoom: 13 });
+            }
+            return;
+          }
+
+          // 2) Режим за конкретна школа -> показва Google Maps embed за съответния адрес
+          const office = OFFICES[Number(focusVal)];
+          if (office && fallbackEl) {
+            if (mapEl) mapEl.style.display = "none";
+            fallbackEl.style.display = "block";
+            fallbackEl.src = `https://maps.google.com/maps?q=${encodeURIComponent(
+              office.embedQuery
+            )}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
+          }
+        }
+
+        buttons.forEach((btn) => {
+          btn.addEventListener("click", () => focusLocation(btn.dataset.focus));
+        });
+
+        officeRows.forEach((row) => {
+          row.addEventListener("click", () => {
+            focusLocation(row.dataset.officeIndex);
+            document.getElementById("locations-map").scrollIntoView({
+              behavior: "smooth",
+              block: "nearest"
+            });
+          });
+        });
+
+        function boot() {
+          if (initAllPinsMap()) {
+            focusLocation("all");
+            setTimeout(() => {
+              if (allPinsMap && mapEl.style.display === "block") {
+                allPinsMap.invalidateSize();
+                allPinsMap.fitBounds(allPinsBounds, { padding: [55, 55], maxZoom: 13 });
+              }
+            }, 150);
+          }
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", boot);
+        } else {
+          boot();
+        }
+      })();
+    </script>
   </body>
-  </html>
-
-
+</html>

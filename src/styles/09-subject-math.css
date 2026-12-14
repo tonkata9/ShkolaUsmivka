@@ -50,17 +50,24 @@
 }
 
 /* =========================================
-   1. HERO
+1. HERO
    ========================================= */
 
 .math-hero {
-  padding: 56px 0 48px;
+  padding: 54px 0 48px;
   border-bottom: 2px solid var(--math-ink);
   background: linear-gradient(
     180deg,
-    rgba(255, 253, 248, 0.78) 0%,
+    rgba(255, 253, 248, 0.82) 0%,
     rgba(247, 244, 235, 0.35) 100%
   );
+}
+
+.math-hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 32px;
+  align-items: center;
 }
 
 .math-hero-inner {
@@ -108,8 +115,41 @@
   border-bottom: 1px solid var(--math-rule-strong);
 }
 
+/* Типографска емблема с π и знаците вдясно (само за десктоп > 960px) */
+.math-hero-mark {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 22px;
+  user-select: none;
+  pointer-events: none;
+}
+
+.math-mark-pi {
+  font-family: var(--font-display);
+  font-size: 7.2rem;
+  font-weight: 600;
+  line-height: 0.85;
+  color: var(--math-ink);
+  opacity: 0.16;
+}
+
+.math-mark-ops {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0;
+  border-top: 1px solid var(--math-rule-strong);
+  border-bottom: 1px solid var(--math-rule-strong);
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--math-crimson);
+  letter-spacing: 0.05em;
+}
+
 /* =========================================
-   2. ЗА КУРСА (АКАДЕМИЧНА ТАБЛИЦА + КАРТОН)
+2. ЗА КУРСА (АКАДЕМИЧНА ТАБЛИЦА + КАРТОН)
    ========================================= */
 
 .math-section {
@@ -143,7 +183,7 @@
   border-bottom: 1px solid var(--math-rule-strong);
 }
 
-/* 2x2 Разграфена матрица вместо еднакви бели кутии */
+/* 2x2 Разграфена матрица */
 .math-matrix {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -184,14 +224,6 @@
   font-weight: 600;
   letter-spacing: 0.06em;
   color: var(--math-crimson);
-}
-
-.math-symbol {
-  font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 1;
-  color: var(--math-ink);
 }
 
 .math-matrix-cell h4 {
@@ -240,17 +272,10 @@
   color: var(--math-ink);
 }
 
-.math-index-code {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 13px;
-  color: var(--math-crimson);
-}
-
 .math-format-list {
   list-style: none;
   padding: 0;
-  margin: 0 0 26px;
+  margin: 0 0 24px;
 }
 
 .math-format-list li {
@@ -264,16 +289,22 @@
   color: var(--math-ink);
 }
 
+.math-format-list li::before {
+  content: "—";
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--math-crimson);
+  flex-shrink: 0;
+}
+
 .math-format-list li:last-child {
   border-bottom: none;
 }
 
-.math-format-bullet {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 14px;
-  color: var(--math-crimson);
-  flex-shrink: 0;
+.math-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .math-cta-btn {
@@ -289,7 +320,8 @@
   font-size: var(--text-base);
   font-weight: 700;
   letter-spacing: 0.02em;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .math-cta-btn:hover {
@@ -298,8 +330,30 @@
   color: #ffffff;
 }
 
+.math-pricing-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: var(--math-ink);
+  border: 1.5px solid var(--math-ink);
+  border-radius: 2px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.math-pricing-btn:hover {
+  background: var(--math-ink);
+  color: #fffdf8;
+}
+
 /* =========================================
-   3. МЕТОДИКА НА ОБУЧЕНИЕ (ТЪМНОСИНЯ ЧЕРТОЖНА ДЪСКА)
+3. МЕТОДИКА НА ОБУЧЕНИЕ (ТЪМНОСИНЯ ЧЕРТОЖНА ДЪСКА)
    ========================================= */
 
 .math-methodology {
@@ -383,7 +437,17 @@
   }
 }
 
+/* Под 960px (таблет и телефон) скриваме емблемата в Hero секцията */
 @media (max-width: 960px) {
+  .math-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .math-hero-mark {
+    display: none;
+  }
+
   .math-overview {
     grid-template-columns: 1fr;
     gap: 32px;

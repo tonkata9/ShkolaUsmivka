@@ -1,0 +1,413 @@
+/* =========================================
+   UNIVERSITY / CANDIDATE MATH PAGE – CLEAN EDITORIAL EDITION
+   ========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap");
+
+.sumath-page {
+  --font-display: "Cormorant Garamond", "Lora", Georgia, serif;
+  --font-serif: "Lora", Georgia, serif;
+
+  --sumath-paper: #f6f4ee;
+  --sumath-card-bg: #fcfbf8;
+  --sumath-ink: #13233a;
+  --sumath-ink-soft: #435268;
+  --sumath-terracotta: #9e3b24;
+  --sumath-rule: rgba(19, 35, 58, 0.15);
+  --sumath-rule-strong: rgba(19, 35, 58, 0.3);
+
+  background-color: var(--sumath-paper);
+  background-image:
+    linear-gradient(to right, rgba(19, 35, 58, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(19, 35, 58, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--sumath-ink);
+}
+
+/* =========================================
+   1. HERO
+   ========================================= */
+
+.sumath-hero {
+  padding: 56px 0 48px;
+  border-bottom: 2px solid var(--sumath-ink);
+  background: linear-gradient(
+    180deg,
+    rgba(252, 251, 248, 0.9) 0%,
+    rgba(246, 244, 238, 0.45) 100%
+  );
+}
+
+.sumath-hero-inner {
+  max-width: 780px;
+}
+
+.sumath-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--sumath-terracotta);
+  margin-bottom: 14px;
+}
+
+.sumath-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1.5px;
+  background: var(--sumath-terracotta);
+}
+
+.sumath-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 5.4vw, 4.4rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+  color: var(--sumath-ink);
+}
+
+.sumath-hero-subtitle {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.5vw, 1.18rem);
+  font-weight: 600;
+  color: var(--sumath-ink-soft);
+  padding-top: 12px;
+  border-top: 1px solid var(--sumath-rule-strong);
+  margin: 0;
+}
+
+/* =========================================
+   2. ЗА КУРСА + SIDEBAR
+   ========================================= */
+
+.sumath-section {
+  padding: 68px 0 80px;
+}
+
+.sumath-overview {
+  display: grid;
+  grid-template-columns: 1.48fr 0.72fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.sumath-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin: 0 0 20px;
+  color: var(--sumath-ink);
+}
+
+.sumath-lead-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.35vw, 1.16rem);
+  line-height: 1.78;
+  color: var(--sumath-ink);
+  margin: 0 0 38px;
+  padding: 20px 24px;
+  background: rgba(252, 251, 248, 0.94);
+  border-left: 3px solid var(--sumath-terracotta);
+  border-top: 1px solid var(--sumath-rule);
+  border-bottom: 1px solid var(--sumath-rule);
+}
+
+/* 2x2 Разграфена решетка */
+.sumath-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1.5px solid var(--sumath-ink);
+  border-bottom: 1.5px solid var(--sumath-ink);
+  background: rgba(252, 251, 248, 0.88);
+}
+
+.sumath-pillar-cell {
+  padding: 26px 24px;
+  border-bottom: 1px solid var(--sumath-rule-strong);
+  transition: background-color 0.2s ease;
+}
+
+.sumath-pillar-cell:nth-child(odd) {
+  border-right: 1px solid var(--sumath-rule-strong);
+}
+
+.sumath-pillar-cell:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.sumath-pillar-cell:hover {
+  background: #ffffff;
+}
+
+.sumath-pillar-num {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sumath-terracotta);
+  margin-bottom: 8px;
+}
+
+.sumath-pillar-cell h4 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--sumath-ink);
+}
+
+.sumath-pillar-cell p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--sumath-ink-soft);
+}
+
+/* Sticky Sidebar Картон */
+.sumath-sidebar {
+  position: sticky;
+  top: 94px;
+}
+
+.sumath-index-card {
+  background: var(--sumath-card-bg);
+  border: 1.5px solid var(--sumath-ink);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 rgba(19, 35, 58, 0.13);
+}
+
+.sumath-index-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background: var(--sumath-ink);
+  color: #fcfbf8;
+}
+
+.sumath-index-card-header h4 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fcfbf8;
+}
+
+.sumath-index-code {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13px;
+  color: #eab364;
+}
+
+.sumath-index-card-body {
+  padding: 20px 24px 26px;
+}
+
+.sumath-format-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.sumath-format-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--sumath-rule-strong);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--sumath-ink);
+}
+
+.sumath-format-list li::before {
+  content: "—";
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--sumath-terracotta);
+  flex-shrink: 0;
+}
+
+.sumath-format-list li:last-child {
+  border-bottom: none;
+}
+
+.sumath-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sumath-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--sumath-terracotta);
+  color: #ffffff;
+  border: 1.5px solid var(--sumath-terracotta);
+  border-radius: 3px;
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.sumath-cta-btn:hover {
+  background: var(--sumath-ink);
+  border-color: var(--sumath-ink);
+  color: #ffffff;
+}
+
+.sumath-pricing-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: var(--sumath-ink);
+  border: 1.5px solid var(--sumath-ink);
+  border-radius: 3px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sumath-pricing-btn:hover {
+  background: var(--sumath-ink);
+  color: #fcfbf8;
+}
+
+/* =========================================
+   3. ПРИЛОЖНИ ОБЛАСТИ (КОМПАКТНА ЛЕНТА)
+   ========================================= */
+
+.sumath-fields {
+  padding: 60px 0 76px;
+  background: var(--sumath-card-bg);
+  border-top: 1.5px solid var(--sumath-ink);
+}
+
+.sumath-fields-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.sumath-fields-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  color: var(--sumath-ink);
+}
+
+.sumath-fields-head p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--sumath-ink-soft);
+}
+
+.sumath-fields-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sumath-fields-tags li {
+  padding: 10px 18px;
+  background: var(--sumath-paper);
+  border: 1px solid var(--sumath-rule-strong);
+  border-radius: 3px;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sumath-ink);
+}
+
+/* =========================================
+   TABLET & MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 960px) {
+  .sumath-overview,
+  .sumath-fields-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .sumath-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .sumath-hero {
+    padding: 40px 0 36px;
+  }
+
+  .sumath-section,
+  .sumath-fields {
+    padding: 48px 0 60px;
+  }
+
+  .sumath-lead-text {
+    font-size: var(--text-base);
+    padding: 16px 18px;
+    margin-bottom: 28px;
+  }
+
+  .sumath-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .sumath-pillar-cell {
+    padding: 20px 18px;
+  }
+
+  .sumath-pillar-cell:nth-child(odd) {
+    border-right: none;
+  }
+
+  .sumath-pillar-cell:nth-last-child(-n + 2) {
+    border-bottom: 1px solid var(--sumath-rule-strong);
+  }
+
+  .sumath-pillar-cell:last-child {
+    border-bottom: none;
+  }
+
+  .sumath-index-card-header,
+  .sumath-index-card-body {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .sumath-fields-tags li {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+}

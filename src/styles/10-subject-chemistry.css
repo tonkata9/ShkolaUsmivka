@@ -381,6 +381,34 @@
   color: #ffffff;
 }
 
+.chem-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chem-pricing-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: var(--chem-ink);
+  border: 1.5px solid var(--chem-ink);
+  border-radius: 4px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.chem-pricing-btn:hover {
+  background: var(--chem-ink);
+  color: var(--chem-card-bg);
+}
+
 /* =========================================
    TABLET & MOBILE RESPONSIVE
    ========================================= */

@@ -1,0 +1,522 @@
+/* =========================================
+   NVO GROUP COURSES (4TH, 5TH, 6TH GRADE) – EDITORIAL ACADEMIC EDITION
+   ========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap");
+
+.nvo-group-page {
+  --font-display: "Cormorant Garamond", "Lora", Georgia, serif;
+  --font-serif: "Lora", Georgia, serif;
+
+  --nvo-paper: #f9f7f2;
+  --nvo-card-bg: #ffffff;
+  --nvo-ink: #162942;
+  --nvo-ink-soft: #435369;
+  --nvo-accent: #9e3729;
+  --nvo-accent-soft: #faf3ee;
+  --nvo-teal: #215952;
+  --nvo-rule: rgba(22, 41, 66, 0.14);
+  --nvo-rule-strong: rgba(22, 41, 66, 0.28);
+
+  background-color: var(--nvo-paper);
+  color: var(--nvo-ink);
+}
+
+/* =========================================
+1. HERO
+   ========================================= */
+
+.nvo-hero {
+  padding: 50px 0 44px;
+  background: var(--nvo-card-bg);
+  border-bottom: 2px solid var(--nvo-ink);
+}
+
+.nvo-breadcrumbs {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--nvo-ink-soft);
+  margin-bottom: 14px;
+}
+
+.nvo-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5vw, 4.15rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+  color: var(--nvo-ink);
+}
+
+.nvo-hero-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-serif);
+  font-size: clamp(0.98rem, 1.4vw, 1.12rem);
+  font-weight: 600;
+  color: var(--nvo-ink-soft);
+  padding-top: 12px;
+  border-top: 1px solid var(--nvo-rule-strong);
+}
+
+.nvo-meta-sep {
+  color: var(--nvo-accent);
+}
+
+/* =========================================
+2. ЗА КУРСА + СТРУКТУРА + ГРАФИК + SIDEBAR
+   ========================================= */
+
+.nvo-section {
+  padding: 64px 0 76px;
+}
+
+.nvo-overview {
+  display: grid;
+  grid-template-columns: 1.48fr 0.72fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.nvo-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.4vw, 2.65rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin: 0 0 18px;
+  color: var(--nvo-ink);
+}
+
+.nvo-lead-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.04rem, 1.35vw, 1.15rem);
+  line-height: 1.78;
+  color: var(--nvo-ink);
+  margin: 0 0 28px;
+}
+
+/* Структура на курса */
+.nvo-structure-box {
+  padding: 24px 26px;
+  margin-bottom: 22px;
+  background: var(--nvo-card-bg);
+  border: 1px solid var(--nvo-rule-strong);
+  border-left: 4px solid var(--nvo-teal);
+  border-radius: 3px;
+}
+
+.nvo-structure-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.nvo-structure-head h3 {
+  font-family: var(--font-serif);
+  font-size: 1.16rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--nvo-ink);
+}
+
+.nvo-structure-badge {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--nvo-teal);
+}
+
+.nvo-structure-box p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: var(--nvo-ink-soft);
+}
+
+/* График на занятията */
+.nvo-schedule-box {
+  padding: 22px 26px;
+  margin-bottom: 32px;
+  background: var(--nvo-accent-soft);
+  border: 1px solid rgba(158, 55, 41, 0.28);
+  border-left: 4px solid var(--nvo-accent);
+  border-radius: 3px;
+}
+
+.nvo-schedule-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid rgba(22, 41, 66, 0.14);
+}
+
+.nvo-schedule-head h3 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--nvo-ink);
+}
+
+.nvo-schedule-location {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--nvo-accent);
+}
+
+.nvo-schedule-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.nvo-schedule-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 0;
+  border-bottom: 1px dashed rgba(22, 41, 66, 0.16);
+  font-size: 15.5px;
+  color: var(--nvo-ink);
+}
+
+.nvo-schedule-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.nvo-schedule-label {
+  font-weight: 700;
+}
+
+.nvo-schedule-time {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--nvo-ink-soft);
+}
+
+/* Основни предмети */
+.nvo-pillars {
+  border-top: 1.5px solid var(--nvo-ink);
+  border-bottom: 1.5px solid var(--nvo-ink);
+  background: var(--nvo-card-bg);
+}
+
+.nvo-pillar-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 12px;
+  padding: 22px 24px;
+  border-bottom: 1px solid var(--nvo-rule);
+}
+
+.nvo-pillar-row:last-child {
+  border-bottom: none;
+}
+
+.nvo-pillar-num {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--nvo-accent);
+}
+
+.nvo-pillar-row h4 {
+  font-family: var(--font-serif);
+  font-size: 1.14rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+  color: var(--nvo-ink);
+}
+
+.nvo-pillar-row p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.64;
+  color: var(--nvo-ink-soft);
+}
+
+/* Sticky Sidebar Картон */
+.nvo-sidebar {
+  position: sticky;
+  top: 94px;
+}
+
+.nvo-index-card {
+  background: var(--nvo-card-bg);
+  border: 1.5px solid var(--nvo-ink);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 rgba(22, 41, 66, 0.12);
+}
+
+.nvo-index-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background: var(--nvo-ink);
+  color: #ffffff;
+}
+
+.nvo-index-card-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 0;
+  color: #ffffff;
+}
+
+.nvo-index-code {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 13px;
+  color: #e6b877;
+}
+
+.nvo-index-card-body {
+  padding: 24px 24px 26px;
+}
+
+.nvo-price-option {
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px dashed var(--nvo-rule-strong);
+}
+
+.nvo-price-option:last-of-type {
+  margin-bottom: 20px;
+}
+
+.nvo-price-amount {
+  font-family: var(--font-display);
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--nvo-ink);
+}
+
+.nvo-price-duration {
+  margin-top: 4px;
+  font-family: var(--font-serif);
+  font-size: 14.5px;
+  color: var(--nvo-ink-soft);
+}
+
+.nvo-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--nvo-accent);
+  color: #ffffff;
+  border: 1.5px solid var(--nvo-accent);
+  border-radius: 3px;
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.nvo-cta-btn:hover {
+  background: var(--nvo-ink);
+  border-color: var(--nvo-ink);
+  color: #ffffff;
+}
+
+.nvo-reg-note {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px dashed var(--nvo-rule-strong);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--nvo-ink-soft);
+}
+
+/* =========================================
+3. ЗА КОГО Е ПОДХОДЯЩ КУРСЪТ?
+   ========================================= */
+
+.nvo-audience {
+  padding: 68px 0 84px;
+  background: var(--nvo-card-bg);
+  border-top: 2px solid var(--nvo-ink);
+}
+
+.nvo-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--nvo-accent);
+  margin-bottom: 12px;
+}
+
+.nvo-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 22px;
+  height: 1.5px;
+  background: var(--nvo-accent);
+}
+
+.nvo-audience-head {
+  margin-bottom: 34px;
+}
+
+.nvo-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1.5px solid var(--nvo-ink);
+  border-bottom: 1.5px solid var(--nvo-ink);
+}
+
+.nvo-audience-item {
+  padding: 30px 26px;
+  border-right: 1px solid var(--nvo-rule-strong);
+}
+
+.nvo-audience-item:first-child {
+  padding-left: 0;
+}
+
+.nvo-audience-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.nvo-audience-num {
+  display: block;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--nvo-teal);
+  margin-bottom: 14px;
+}
+
+.nvo-audience-item h4 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: var(--nvo-ink);
+}
+
+.nvo-audience-item p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--nvo-ink-soft);
+}
+
+/* =========================================
+   ЦВЕТОВА ГАМА ЗА 5. КЛАС (.nvo-grade-5)
+   ========================================= */
+
+.nvo-group-page.nvo-grade-5 {
+  --nvo-paper: #f6f8f5;
+  --nvo-card-bg: #ffffff;
+  --nvo-ink: #17332d;
+  --nvo-ink-soft: #425c56;
+  --nvo-accent: #b86e14;
+  --nvo-accent-soft: #fbf5ec;
+  --nvo-teal: #1f5c4d;
+  --nvo-rule: rgba(23, 51, 45, 0.14);
+  --nvo-rule-strong: rgba(23, 51, 45, 0.28);
+}
+
+/* =========================================
+   ЦВЕТОВА ГАМА ЗА 6. КЛАС (.nvo-grade-6)
+   ========================================= */
+
+.nvo-group-page.nvo-grade-6 {
+  --nvo-paper: #f8f6f9;
+  --nvo-card-bg: #ffffff;
+  --nvo-ink: #2d1b36;
+  --nvo-ink-soft: #54435e;
+  --nvo-accent: #a84b2b;
+  --nvo-accent-soft: #fbf3ef;
+  --nvo-teal: #4c335e;
+  --nvo-rule: rgba(45, 27, 54, 0.14);
+  --nvo-rule-strong: rgba(45, 27, 54, 0.28);
+}
+
+/* =========================================
+   TABLET & MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 960px) {
+  .nvo-overview {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .nvo-sidebar {
+    position: static;
+  }
+
+  .nvo-audience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nvo-audience-item {
+    padding: 24px 0;
+    border-right: none;
+    border-bottom: 1px solid var(--nvo-rule-strong);
+  }
+
+  .nvo-audience-item:last-child {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .nvo-hero {
+    padding: 36px 0 34px;
+  }
+
+  .nvo-section,
+  .nvo-audience {
+    padding: 46px 0 60px;
+  }
+
+  .nvo-structure-box,
+  .nvo-schedule-box {
+    padding: 18px 18px;
+  }
+
+  .nvo-pillar-row {
+    grid-template-columns: 34px 1fr;
+    padding: 18px 16px;
+  }
+
+  .nvo-index-card-header,
+  .nvo-index-card-body {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}

@@ -1,0 +1,612 @@
+/* =========================================
+   FOREIGN LANGUAGES PAGE – PHILOLOGICAL ATLAS & DICTIONARY
+   ========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap");
+
+.lang-page {
+  --font-display: "Cormorant Garamond", "Lora", Georgia, serif;
+  --font-serif: "Lora", Georgia, serif;
+
+  --lang-paper: #f8f5ef;
+  --lang-card-bg: #fdfbf7;
+  --lang-ink: #1b2538;
+  --lang-ink-soft: #485468;
+  --lang-burgundy: #8c2d38;
+  --lang-gold: #b07d2b;
+  --lang-rule: rgba(27, 37, 56, 0.16);
+  --lang-rule-strong: rgba(27, 37, 56, 0.3);
+
+  background-color: var(--lang-paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%231b2538' stroke-opacity='0.075' stroke-width='1'%3E%3Cpath d='M0 60 H120 M60 0 V120'/%3E%3Ccircle cx='60' cy='60' r='44' stroke-dasharray='3 4'/%3E%3C/g%3E%3Cg fill='%238c2d38' fill-opacity='0.18'%3E%3Ccircle cx='60' cy='60' r='1.8'/%3E%3Ccircle cx='0' cy='0' r='1.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
+  color: var(--lang-ink);
+}
+
+/* =========================================
+   1. HERO С ПЛАВАЩИ ДУМИ НА РАЗЛИЧНИ ЕЗИЦИ
+   ========================================= */
+
+.lang-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 58px 0 52px;
+  border-bottom: 2px solid var(--lang-ink);
+  background: linear-gradient(
+    180deg,
+    rgba(253, 251, 247, 0.88) 0%,
+    rgba(248, 245, 239, 0.45) 100%
+  );
+}
+
+.lang-hero-container {
+  position: relative;
+}
+
+.lang-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+}
+
+.lang-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--lang-burgundy);
+  margin-bottom: 12px;
+}
+
+.lang-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 22px;
+  height: 1.5px;
+  background: var(--lang-burgundy);
+}
+
+.lang-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.9rem, 5.5vw, 4.6rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+  color: var(--lang-ink);
+}
+
+.lang-hero-subtitle {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-weight: 600;
+  color: var(--lang-ink-soft);
+  padding-top: 12px;
+  border-top: 1px solid var(--lang-rule-strong);
+  margin: 0;
+}
+
+/* Плаващи думи на различни езици горе вдясно (за фон) */
+.lang-floating-words {
+  position: absolute;
+  top: -12px;
+  right: 0;
+  width: 440px;
+  height: 220px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.lang-word {
+  position: absolute;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.lang-word--1 {
+  top: 8px;
+  right: 295px;
+  font-size: 1.85rem;
+  font-style: italic;
+  color: rgba(140, 45, 56, 0.22);
+  transform: rotate(-7deg);
+}
+
+.lang-word--2 {
+  top: 6px;
+  right: 125px;
+  font-size: 1.75rem;
+  color: rgba(27, 37, 56, 0.18);
+  transform: rotate(4deg);
+}
+
+.lang-word--3 {
+  top: 22px;
+  right: 14px;
+  font-size: 1.95rem;
+  font-style: italic;
+  color: rgba(140, 45, 56, 0.24);
+  transform: rotate(-5deg);
+}
+
+.lang-word--4 {
+  top: 76px;
+  right: 215px;
+  font-size: 1.45rem;
+  color: rgba(27, 37, 56, 0.15);
+  transform: rotate(6deg);
+}
+
+.lang-word--5 {
+  top: 84px;
+  right: 52px;
+  font-size: 1.55rem;
+  font-style: italic;
+  color: rgba(27, 37, 56, 0.2);
+  transform: rotate(-4deg);
+}
+
+.lang-word--6 {
+  top: 138px;
+  right: 265px;
+  font-size: 1.5rem;
+  font-style: italic;
+  color: rgba(140, 45, 56, 0.18);
+  transform: rotate(-6deg);
+}
+
+.lang-word--7 {
+  top: 144px;
+  right: 105px;
+  font-size: 1.65rem;
+  color: rgba(27, 37, 56, 0.16);
+  transform: rotate(5deg);
+}
+
+/* =========================================
+   2. ЗА КУРСА + ЕЗИЦИ + SIDEBAR КАРТОН
+   ========================================= */
+
+.lang-section {
+  padding: 64px 0 80px;
+}
+
+.lang-overview {
+  display: grid;
+  grid-template-columns: 1.48fr 0.72fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.lang-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin: 0 0 18px;
+  color: var(--lang-ink);
+}
+
+.lang-lead-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.35vw, 1.16rem);
+  line-height: 1.78;
+  color: var(--lang-ink);
+  margin: 0 0 36px;
+  padding: 20px 24px;
+  background: rgba(253, 251, 247, 0.92);
+  border-left: 3px solid var(--lang-burgundy);
+  border-top: 1px solid var(--lang-rule);
+  border-bottom: 1px solid var(--lang-rule);
+}
+
+/* Езикови програми като филологически записи */
+.lang-tracks {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lang-track-card {
+  display: grid;
+  grid-template-columns: 74px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 26px;
+  background: rgba(253, 251, 247, 0.96);
+  border: 1px solid var(--lang-rule-strong);
+  border-left: 4px solid var(--lang-ink);
+  border-radius: 5px;
+  text-decoration: none;
+  color: var(--lang-ink);
+  box-shadow: 0 3px 12px rgba(27, 37, 56, 0.04);
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.lang-track-card:hover {
+  border-color: var(--lang-burgundy);
+  border-left-color: var(--lang-burgundy);
+  background: #ffffff;
+  transform: translateX(4px);
+}
+
+.lang-track-stamp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 74px;
+  height: 74px;
+  border: 1.5px solid var(--lang-rule-strong);
+  border-radius: 4px;
+  background: var(--lang-paper);
+  text-align: center;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.lang-track-card:hover .lang-track-stamp {
+  border-color: var(--lang-burgundy);
+  background: #fdf6f6;
+}
+
+.lang-track-iso {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--lang-ink);
+}
+
+.lang-track-cefr {
+  margin-top: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--lang-burgundy);
+}
+
+.lang-track-body h4 {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--lang-ink);
+  transition: color 0.18s ease;
+}
+
+.lang-track-card:hover .lang-track-body h4 {
+  color: var(--lang-burgundy);
+}
+
+.lang-track-body p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.64;
+  color: var(--lang-ink-soft);
+}
+
+.lang-track-arrow {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--lang-burgundy);
+  white-space: nowrap;
+  transition: transform 0.2s ease;
+}
+
+.lang-track-card:hover .lang-track-arrow {
+  transform: translateX(4px);
+}
+
+/* Картон вдясно (Sidebar – Формат на занятията) */
+.lang-sidebar {
+  position: sticky;
+  top: 94px;
+}
+
+.lang-index-card {
+  background: var(--lang-card-bg);
+  border: 1.5px solid var(--lang-ink);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 rgba(27, 37, 56, 0.12);
+}
+
+.lang-index-card-header {
+  padding: 18px 24px;
+  background: var(--lang-ink);
+  color: #fdfbf7;
+}
+
+.lang-index-card-header h4 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fdfbf7;
+}
+
+.lang-index-card-body {
+  padding: 20px 24px 26px;
+}
+
+.lang-format-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.lang-format-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--lang-rule-strong);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--lang-ink);
+}
+
+.lang-format-list li::before {
+  content: "—";
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--lang-burgundy);
+  flex-shrink: 0;
+}
+
+.lang-format-list li:last-child {
+  border-bottom: none;
+}
+
+.lang-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lang-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--lang-burgundy);
+  color: #ffffff;
+  border: 1.5px solid var(--lang-burgundy);
+  border-radius: 4px;
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.lang-cta-btn:hover {
+  background: var(--lang-ink);
+  border-color: var(--lang-ink);
+  color: #ffffff;
+}
+
+.lang-pricing-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: var(--lang-ink);
+  border: 1.5px solid var(--lang-ink);
+  border-radius: 4px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-pricing-btn:hover {
+  background: var(--lang-ink);
+  color: #fdfbf7;
+}
+
+/* =========================================
+   3. НИВА НА ОБУЧЕНИЕ (CEFR СКАЛА A1 – C1)
+   ========================================= */
+
+.lang-levels-section {
+  padding: 72px 0 88px;
+  background-color: var(--lang-ink);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: #f8f5ef;
+  border-top: 2px solid var(--lang-ink);
+}
+
+.lang-levels-section .lang-kicker {
+  color: #eab364;
+}
+
+.lang-levels-section .lang-kicker::before {
+  background: #eab364;
+}
+
+.lang-levels-section .lang-section-heading {
+  color: #fdfbf7;
+  margin-bottom: 36px;
+}
+
+.lang-cefr-scale {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid rgba(253, 251, 247, 0.25);
+  border-bottom: 1px solid rgba(253, 251, 247, 0.25);
+}
+
+.lang-cefr-step {
+  padding: 28px 20px;
+  border-right: 1px solid rgba(253, 251, 247, 0.18);
+  display: flex;
+  flex-direction: column;
+}
+
+.lang-cefr-step:first-child {
+  padding-left: 0;
+}
+
+.lang-cefr-step:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.lang-cefr-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.lang-cefr-badge {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #eab364;
+}
+
+.lang-cefr-dots {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.lang-cefr-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(253, 251, 247, 0.22);
+}
+
+.lang-cefr-dots span.is-active {
+  background: #eab364;
+}
+
+.lang-cefr-step h4 {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #fdfbf7;
+}
+
+.lang-cefr-step p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: rgba(248, 245, 239, 0.8);
+}
+
+/* =========================================
+   TABLET & MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .lang-cefr-scale {
+    grid-template-columns: 1fr;
+  }
+
+  .lang-cefr-step {
+    padding: 22px 0;
+    border-right: none;
+    border-bottom: 1px solid rgba(253, 251, 247, 0.18);
+  }
+
+  .lang-cefr-step:last-child {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .lang-overview {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .lang-sidebar {
+    position: static;
+  }
+
+  .lang-floating-words {
+    width: 250px;
+    opacity: 0.75;
+  }
+
+  .lang-word--1,
+  .lang-word--4,
+  .lang-word--6 {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .lang-hero {
+    padding: 38px 0 36px;
+  }
+
+  .lang-floating-words {
+    display: none;
+  }
+
+  .lang-section,
+  .lang-levels-section {
+    padding: 46px 0 64px;
+  }
+
+  .lang-lead-text {
+    font-size: var(--text-base);
+    padding: 16px 18px;
+    margin-bottom: 26px;
+  }
+
+  .lang-track-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 20px 18px;
+  }
+
+  .lang-track-stamp {
+    flex-direction: row;
+    width: auto;
+    height: auto;
+    padding: 6px 12px;
+    gap: 10px;
+    justify-self: start;
+  }
+
+  .lang-track-iso {
+    font-size: 1.35rem;
+  }
+
+  .lang-track-cefr {
+    margin-top: 0;
+  }
+
+  .lang-index-card-header,
+  .lang-index-card-body {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}

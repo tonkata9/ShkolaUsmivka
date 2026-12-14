@@ -339,6 +339,34 @@
   color: #ffffff;
 }
 
+.bel-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bel-pricing-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: var(--bel-ink);
+  border: 1.5px solid var(--bel-ink);
+  border-radius: 3px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.bel-pricing-btn:hover {
+  background: var(--bel-ink);
+  color: var(--bel-card-bg);
+}
+
 /* =========================================
    3. ОСНОВНИ КОМПОНЕНТИ НА КУРСА (ТЪМНА КНИЖНА ЛЕНТА)
    ========================================= */
